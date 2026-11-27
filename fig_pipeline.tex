@@ -1,0 +1,55 @@
+% ============================================================
+% Figure: Mapping pipeline and evaluation levels used in this review
+% Requires in preamble: \usepackage{tikz}
+%                       \usetikzlibrary{positioning,arrows.meta,decorations.pathreplacing,calc}
+% ============================================================
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=1.05cm,
+              text width=1.4cm, inner sep=2pt},
+  proc/.style={box, fill=blue!8},
+  io/.style={box, fill=gray!10},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  brace/.style={decorate, decoration={brace, amplitude=4pt, mirror}, thick}
+]
+\node[io]   (text) {Clinical\\free text};
+\node[proc, right=0.32cm of text] (ner)  {Phenotype\\recognition};
+\node[proc, right=0.32cm of ner]  (norm) {Concept\\normalization};
+\node[io,   right=0.32cm of norm] (use)  {Downstream\\use};
+
+\draw[arr] (text) -- (ner);
+\draw[arr] (ner)  -- (norm);
+\draw[arr] (norm) -- (use);
+
+% example
+\node[below=0.12cm of text, text width=1.55cm, align=center, font=\sffamily\tiny\itshape]
+  {``small head, short fingers''};
+\node[below=0.12cm of ner, text width=1.55cm, align=center, font=\sffamily\tiny\itshape]
+  {small head; short fingers};
+\node[below=0.12cm of norm, text width=1.6cm, align=center, font=\sffamily\tiny]
+  {HP:0000252\\HP:0001156};
+\node[below=0.12cm of use, text width=1.55cm, align=center, font=\sffamily\tiny]
+  {diagnosis, registry, classification};
+
+% methods above the boxes
+\node[above=0.08cm of $(ner.north)!0.5!(norm.north)$, align=center, font=\sffamily\tiny]
+  {traditional NLP \,|\, machine learning \,|\, LLM};
+
+% evaluation levels
+\draw[brace] ([yshift=-0.75cm]ner.south west) -- ([yshift=-0.75cm]norm.south east)
+  node[midway, below=5pt, align=center, text width=3.6cm]
+  {\textbf{Mapping evaluation}\\
+   Direct: P/R/F1 vs.\ reference\\
+   Indirect: sample review, expert rating};
+\draw[brace] ([yshift=-0.75cm]use.south west) -- ([yshift=-0.75cm]use.south east)
+  node[midway, below=5pt, align=center, text width=1.7cm]
+  {\textbf{Downstream only}\\ no mapping evaluation};
+\end{tikzpicture}
+\caption{Steps of automated phenotype mapping and the levels of evaluation
+used to classify the included studies. Example terms are mapped to the HPO
+concepts \textit{Microcephaly} (HP:0000252) and \textit{Brachydactyly}
+(HP:0001156).}
+\label{fig:pipeline}
+\end{figure}

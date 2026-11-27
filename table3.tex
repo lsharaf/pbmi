@@ -1,0 +1,45 @@
+% ============================================================
+% Table 3: Studies assessing downstream or clinical utility (n = 8)
+% Requires in preamble: \usepackage{booktabs,tabularx,array}
+% ============================================================
+\begin{table*}[!t]
+\centering
+\caption{Studies assessing the downstream or clinical utility of automatically mapped phenotypes (n = 8)}
+\label{tab:downstream}
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.7cm}
+                              >{\raggedright\arraybackslash}p{2.0cm}
+                              >{\raggedright\arraybackslash}p{2.9cm}
+                              >{\raggedright\arraybackslash}p{2.2cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Application} & \textbf{Use of mapped phenotypes} & \textbf{Outcome measures} & \textbf{Key findings} & \textbf{Relevance for mapping} \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Genetic diagnosis}} \\
+\midrule
+Parikh 2021 & Gene prioritization (Exomiser) & HPO terms from EHR notes (Clinithink CLiX), filtered by frequency, ontology depth and diversity & AUC; sensitivity top-5/10/20/50 genes; cases replaceable & Manual vs.\ unfiltered NLP terms: AUC 0.85 vs.\ 0.73. NLP yielded a median of 340 vs.\ 15 manual terms per patient ($\approx$21\,\% estimated false positives). Filtered NLP terms replaced manual curation in 11/12 test cases (92\,\%) vs.\ 9/12 unfiltered & Noise and over-extraction, not missed terms, limited diagnostic use; 82\,\% of manual terms were also found by NLP \\
+De La Vega 2021 & Genome interpretation (Fabric GEM) & HPO terms from EHR notes (CLiX ENRICH) vs.\ manually curated vs.\ randomly permuted terms & Causal gene rank; gene score; AUC & NLP produced on average 177 vs.\ 4 manual terms per patient; causal gene rank did not differ significantly between NLP and manual terms; permuted terms lowered scores, but 98\,\% of causal genes stayed in the top 10 & Downstream tool tolerant of noisy input; diagnostic benefit does not indicate mapping accuracy \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Patient identification and similarity}} \\
+\midrule
+Chen 2023 & Patient similarity networks (ciliopathies) & HPO concepts (dictionary + biGRU-CRF) split into positive, negated and family-history modalities & Rand index, adjusted Rand index vs.\ expert-validated classes & Adding negated phenotypes significantly improved clustering; adding family-history phenotypes worsened it & Context attributes (negation, experiencer) carry clinically useful information \\
+Faviez 2024 & Patient classification (NPHP1 ciliopathy) & UMLS concepts (Dr Warehouse) mapped to HPO; semantic similarity features & Sensitivity at 90\,\% specificity; AUROC; AUPRC & XGBoost with restricted hierarchical similarity: sensitivity 86\,\%, AUROC 0.96, AUPRC 0.35; 10 of 40 reviewed false-positive controls had ciliopathy-spectrum phenotypes & Ontology hierarchy improves use of mapped phenotypes; terms absent from UMLS were missed \\
+Faviez 2025 & Patient classification (Jeune syndrome) & Standard UMLS vs.\ enriched UMLS+ concepts mapped to HPO & Sensitivity at 90\,\% specificity; AUROC & UMLS+ increased phenotype mentions by 18\,\%; Random Forest sensitivity 49\,\% $\rightarrow$ 95\,\%, AUROC 0.77 $\rightarrow$ 0.98; 27 of 39 reviewed false positives had other skeletal disorders & Terminology coverage directly affects downstream performance \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Phenotype characterization and coding}} \\
+\midrule
+Faviez 2022~\cite{faviezEnrichingUMLSBasedPhenotyping2022} & Terminology enrichment (Jeune syndrome) & UMLS extended with French terms found by biGRU-CRF and mapped manually (UMLS+) & Number of distinct terms, occurrences and CUIs & Skeletal abnormalities detected on test set: 34 $\rightarrow$ 67 distinct terms, 2.5-fold more occurrences; key French terms missing from UMLS & Coverage gaps of non-English terminologies; correctness of matches not assessed \\
+Lo Barco 2024~\cite{lobarcoNaturalHistoryRare2024} & Natural history (Dravet syndrome) & UMLS concepts from EHR reports (Dr Warehouse) over time & Hazard ratios; FDR-corrected significance; age at first appearance & 174 distinct concepts; 76 more prevalent than in both control cohorts; chronology of concepts matched the known natural history of the disease & Mapped phenotypes reproduce clinical knowledge, but extraction errors were not quantified \\
+Magielski 2024~\cite{magielskiClinicalGeneticSpectrum2025} & Visibility of diagnoses in ICD-10 codes & HPO terms from notes (cTAKES) compared with structured ICD-10 codes & Visibility index (ICD-10 cases / HPO cases) & Visibility index: speech apraxia 0.74, aphasia 0.52, stuttering 0.12 (about 1 coded case per 8 cases found in free text) & Free text reveals under-coded phenotypes; NLP output used as reference without validation \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize
+AUC = area under the receiver operating characteristic curve; AUROC = area under the ROC curve; AUPRC = area under the precision-recall curve; CUI = UMLS concept unique identifier; FDR = false discovery rate; NLP = natural language processing.
+\end{minipage}
+\end{table*}

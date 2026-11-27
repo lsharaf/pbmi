@@ -8,49 +8,52 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: PBMI.bib
+Warning--I didn't find a database entry for "weissenbacherAutomaticGeneticPhenotype2025"
+Warning--I didn't find a database entry for "magielskiClinicalGeneticSpectrum2025"
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
 
 Done.
-You've used 24 entries,
+You've used 38 entries,
             4087 wiz_defined-function locations,
-            983 strings with 18600 characters,
-and the built_in function-call counts, 27056 in all, are:
-= -- 1874
-> -- 1403
-< -- 155
-+ -- 719
-- -- 320
-* -- 1388
-:= -- 3495
-add.period$ -- 48
-call.type$ -- 24
-change.case$ -- 24
-chr.to.int$ -- 297
-cite$ -- 24
-duplicate$ -- 1912
-empty$ -- 1849
-format.name$ -- 341
-if$ -- 6348
+            1082 strings with 24086 characters,
+and the built_in function-call counts, 41794 in all, are:
+= -- 2995
+> -- 2063
+< -- 252
++ -- 1059
+- -- 467
+* -- 2123
+:= -- 5509
+add.period$ -- 76
+call.type$ -- 38
+change.case$ -- 38
+chr.to.int$ -- 471
+cite$ -- 38
+duplicate$ -- 2966
+empty$ -- 2841
+format.name$ -- 502
+if$ -- 9809
 int.to.chr$ -- 0
-int.to.str$ -- 24
-missing$ -- 480
-newline$ -- 95
-num.names$ -- 21
-pop$ -- 1211
+int.to.str$ -- 38
+missing$ -- 722
+newline$ -- 137
+num.names$ -- 35
+pop$ -- 1787
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 1985
+skip$ -- 3121
 stack$ -- 0
-substring$ -- 829
-swap$ -- 1740
-text.length$ -- 56
+substring$ -- 1315
+swap$ -- 2679
+text.length$ -- 95
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 24
+type$ -- 38
 warning$ -- 0
-while$ -- 73
-width$ -- 26
-write$ -- 263
+while$ -- 118
+width$ -- 40
+write$ -- 414
+(There were 2 warnings)
