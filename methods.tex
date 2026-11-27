@@ -1,0 +1,147 @@
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Literature Search}
+This systematic review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines~\cite{pagePRISMA2020Statement2021}. The web-based collaboration software Covidence (Veritas Health Innovation, Melbourne, Australia) was used to streamline and manage the review process, from study screening to data extraction ~\cite{covidence2026}.
+After identifying the topic of interest, a preliminary research question was formulated. A literature search was conducted in the PubMed database on 3 November 2026. The search strategy combined Medical Subject Headings (MeSH) and free-text terms related to rare diseases, machine learning and natural language processing, and standardized clinical terminologies and phenotype extraction. The final search strategy was as follows:
+\begin{quote}
+    \small
+    \ttfamily
+    ("Rare Diseases"[MeSH] OR "Undiagnosed Diseases"[MeSH] 
+    OR "rare disease*"[tiab] OR "orphan disease*"[tiab] 
+    OR "rare genetic"[tiab] OR "Orphanet"[tiab] 
+    OR "Human Phenotype Ontology"[tiab]) 
+    
+    AND 
+    
+    ("Machine Learning"[MeSH] OR "Natural Language Processing"[MeSH] 
+    OR "Deep Learning"[MeSH] OR "machine learning"[tiab] 
+    OR "deep learning"[tiab] OR "natural language processing"[tiab] 
+    OR "NLP"[tiab] OR "text mining"[tiab] 
+    OR "named entity recognition"[tiab] 
+    OR "information extraction"[tiab] 
+    OR "language model"[tiab] OR "language models"[tiab] 
+    OR "large language model"[tiab] 
+    OR "large language models"[tiab] 
+    OR "LLM"[tiab] OR "LLMs"[tiab] 
+    OR "ChatGPT"[tiab] OR "BERT"[tiab]) 
+    
+    AND 
+    
+    ("HPO"[tiab] OR "ORPHAcode*"[tiab] 
+    OR "ORPHA code*"[tiab] OR "ORDO"[tiab] 
+    OR "OMIM"[tiab] OR "SNOMED"[tiab] OR "UMLS"[tiab] 
+    OR "ontolog*"[tiab] OR "terminolog*"[tiab] 
+    OR "concept recognition"[tiab] 
+    OR "concept normalization"[tiab] 
+    OR "concept extraction"[tiab] OR "entity linking"[tiab] 
+    OR "phenotyping"[tiab] OR "deep phenotyping"[tiab] 
+    OR "phenotype extraction"[tiab] 
+    OR "phenotype recognition"[tiab] 
+    OR "phenotype annotation"[tiab] 
+    OR "symptom recognition"[tiab] 
+    OR "symptom extraction"[tiab] 
+    OR "symptom detection"[tiab] 
+    OR "symptom identification"[tiab] 
+    OR "symptom normalization"[tiab] 
+    OR "signs and symptoms"[tiab] 
+    OR "clinical feature extraction"[tiab]).
+    \end{quote}
+The search results were restricted to articles published within the last ten years. Based on the findings of the literature search, the preliminary research question was refined and subsequently finalized.
+
+\subsection{Inclusion and exclusion criteria}
+
+Studies were eligible for inclusion if they applied an automated 
+method for the identification and mapping of symptoms or phenotypic 
+features associated with rare diseases from clinical free text to 
+a standardized clinical terminology, ontology, or coding system, 
+such as the Human Phenotype Ontology (HPO), ORPHAcodes, or the 
+Unified Medical Language System (UMLS). Clinical free text was 
+defined as unstructured written or dictated narrative information 
+generated within healthcare or medical environments, including 
+clinical notes, medical reports, and narrative sections of 
+electronic health records (EHRs). Unlike structured EHR fields 
+or coded data, clinical free text captures qualitative and 
+contextual information about patients and their clinical 
+presentation.
+
+Eligible methodological approaches were categorized into three 
+groups: (1) traditional natural language processing (NLP) tools 
+based on dictionaries, rules, and linguistic patterns 
+(e.g., cTAKES, MetaMapLite, and NCBO Annotator); 
+(2) machine learning (ML) approaches, including conditional 
+random fields (CRFs), convolutional and recurrent neural 
+networks (e.g., biGRU-CRF), embedding-based concept matching, 
+and transformer-based models such as BERT; and 
+(3) approaches based on large language models (LLMs). 
+Hybrid approaches combining multiple methodological components 
+were also eligible and were classified according to the component 
+responsible for mapping clinical concepts to a standardized 
+terminology. Machine learning was understood in a broad sense, 
+encompassing both conventional and more recent learning-based 
+approaches.
+
+Studies were excluded if they did not address rare diseases, 
+did not employ an eligible methodological approach, or did not 
+perform mapping to a standardized terminology, ontology, or 
+coding system. Studies relying exclusively on structured EHR 
+data, non-textual input modalities, or preprocessed, isolated 
+clinical terms rather than clinical free text were excluded. 
+Furthermore, studies that did not focus on symptoms or 
+phenotypic features were considered ineligible.
+
+Only publications written in English were considered eligible. 
+Review articles were excluded, and publications for which the 
+full text could not be retrieved were not considered for further 
+assessment. Duplicate records were removed. If a preprint and 
+a subsequently published version of the same study were 
+available, only the published version was considered for 
+inclusion.
+
+\subsection{Study screening and data extraction}
+
+Study screening was conducted in two stages using Covidence: 
+title and abstract screening, followed by full-text screening. 
+Initially, a calibration exercise was performed in which 
+23 articles were screened independently by all four reviewers. 
+The subsequent discussion of discrepancies served to refine 
+the inclusion and exclusion criteria and establish a common 
+understanding of their application among the reviewers. 
+The remaining articles were distributed among the four 
+reviewers, with each article being independently assessed 
+by two reviewers. The same dual-reviewer approach was applied 
+during full-text screening. Duplicate articles were 
+automatically identified and removed by Covidence. Additional 
+duplicates that were not detected automatically were 
+identified and removed manually during the screening process.
+
+For data extraction, a standardized extraction template was 
+developed based on the existing Covidence template and adapted 
+to the objectives and research question of this systematic 
+review. The template comprised five main domains: general 
+study characteristics, population and dataset characteristics, 
+methodological characteristics, evaluation, and strengths 
+and limitations. General study characteristics included the 
+year of publication, type of evidence source, and study aim. 
+Population and dataset characteristics included the rare 
+disease investigated, source of clinical text, number of 
+datasets, sample size (number of patients, documents, and 
+phenotype mentions), data source heterogeneity, and the 
+inclusion and exclusion criteria used to define the study 
+population. Methodological characteristics included the 
+approaches used for phenotype extraction and mapping, as well 
+as the target terminologies and coding systems. 
+Evaluation-related data included evaluation methods, 
+performance metrics (e.g., precision, recall, F1-score, 
+and mapping rate), the reporting of accuracy, and key 
+findings. Furthermore, study strengths, limitations, and 
+implications for future research were extracted.
+
+As in the screening process, data from each included study 
+were independently extracted by two of the four reviewers. 
+Throughout study screening and data extraction, disagreements 
+between reviewers were resolved through discussion until 
+consensus was reached. 
+
+The complete data extraction template is provided in 
+Appendix~\ref{app:data_extraction}.
