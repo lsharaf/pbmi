@@ -1,0 +1,95 @@
+\section{Introduction}
+\label{sec:introduction}
+
+\subsection{Rare Diseases and the Diagnostic Odyssey}
+In the European Union, a disease is considered rare when it affects no more
+than five in 10,000 people~\cite{RareDiseasesPublic}. More than 6,000 rare
+diseases together affect an estimated 263 to 446 million people worldwide, 
+of which about 72\,\% are genetic and about 70\,\% begin in
+childhood~\cite{nguengangwakapEstimatingCumulativePoint2020}. Patients often wait years for a diagnosis~\cite{fayeTimeDiagnosisDeterminants2024},
+yet typical features are frequently documented in health records long
+before a rare disease is first
+suspected~\cite{tinkerrjDriversDiagnosticDelay2026}.
+
+\subsection{Phenotypic Information in Clinical Free Text}
+This information is largely documented in unstructured texts such as
+physician letters, discharge summaries or electronic health records~\cite{garcelonnNextGenerationPhenotyping2018}, which use varying
+expressions and abbreviations and contain negated findings and family
+history. The ICD codes that are used routinely describe are more for describing diagnoses instead of
+phenotypes and provide specific codes for only a small fraction of rare
+diseases~\cite{aymeRareDiseasesICD112015}. The assessment of automated ICD coding showed that it struggles to learn reliable representations
+of rarely occurring codes from data alone~\cite{catlingAutomatedClinicalCoding2018}.
+Phenotype terminologies such as the HPO, in contrast, are rarely coded in
+routine documentation.
+
+\subsection{Standardized Terminologies and Data Reuse}
+To be exchanged and reused, phenotypes must be expressed in standardized
+terminologies. The Human Phenotype Ontology (HPO) is the de facto standard
+for describing rare disease
+phenotypes~\cite{garganoHumanPhenotypeOntology2024}. At the disease level,
+ORPHAcodes identify rare diseases more precisely than
+ICD~\cite{Orphanet,zochTransitionDatabaseRare2024}.
+
+Such standardized data are the basis of registries, which are central to
+rare disease research~\cite{EuropeanPlatformRare}, but whose manual
+curation is slow and
+resource-intensive~\cite{shenlMSeqDRPMDVRExpertCurated2026,paolidOpportunitiesChallengesAutomated2026}.
+Routine clinical data could complement registries, as pursued by the German
+Medical Informatics
+Initiative~\cite{schepersMedizininformatikInitiativeUndSeltene2022}, and
+make patients and phenotypes easier to find across
+institutions~\cite{braunIncreasedDiscoverabilityRare2025,liuOARDOpenAnnotations2022}.
+Both require that phenotypes documented in free text are mapped accurately
+to the target terminology.
+
+\subsection{State of the Art}
+Manual annotation is time-consuming and varies between
+annotators~\cite{nixonTermviewerWebApplication2022a}, which has motivated
+the automated processing of clinical text with natural language processing
+(NLP)~\cite{kerslootNaturalLanguageProcessing2020}. Most NLP pipelines
+combine two steps: the recognition of a phenotype mention and its
+normalization to a concept identifier. Early tools such as EHR-Phenolyzer
+and ClinPhen relied on dictionaries and
+rules~\cite{sonjhDeepPhenotypingElectronic2018,deisserothcaClinPhenExtractsPrioritizes2019a}.
+Later tools used machine learning, often combined with dictionaries in
+hybrid systems, and transformer models such as BERT (Bidirectional Encoder
+Representations from Transformers)~\cite{luolPhenoTaggerHybridMethod2021a,fengyPhenoBERTCombinedDeep2023},
+and the most recent approaches use large language models
+(LLMs)~\cite{amorimArtificialIntelligenceRare2025}.
+
+\subsection{Open Challenges}
+Clinical descriptions often differ from terminology labels, either because
+synonyms are missing~\cite{taboadamNewSynonymsubstitutionMethod2017} or
+because descriptions are more specific or more general than the available
+concepts. Coverage is also uneven across languages, as about 71\,\% of UMLS
+terms are English~\cite{chenMappingChineseMedical2023}. Although LLMs
+extract phenotype mentions well, they map them poorly to ontology
+identifiers, which are arbitrary
+codes~\cite{pericharlasMemorizationGeneralizationFinetuning2026}: ChatGPT-3.5,
+for example, identified the correct HPO identifier for only about 20\,\% of
+terms~\cite{wangaFinetuningLargeLanguage2024}. Finally, results are
+difficult to compare, as studies evaluate different tasks on different
+datasets and often without external
+validation~\cite{kerslootNaturalLanguageProcessing2020}. Many tools were
+also developed and evaluated on abstracts of the biomedical literature
+rather than on texts describing individual
+patients~\cite{luolPhenoTaggerHybridMethod2021a,fengyPhenoBERTCombinedDeep2023}.
+
+\subsection{Related Reviews and Research Gap}
+Kersloot et al.\ reviewed NLP methods for mapping clinical text to ontology
+concepts, but without a focus on rare diseases and before the arise of
+LLMs~\cite{kerslootNaturalLanguageProcessing2020} (more than five years ago). Recent reviews addressed
+automated ICD coding with LLMs~\cite{gershonAutomaticICDCoding2025} or NLP
+for diagnosing rare diseases, focusing on diagnostic utility rather than
+mapping accuracy~\cite{kimsApplyingNaturalLanguage2026}. To our knowledge,
+no review has systematically assessed how accurately machine learning
+methods, including LLMs, map symptoms of rare diseases from clinical text to
+standardized terminologies.
+
+\subsection{Objective}
+This systematic review addresses the following question: \emph{How
+accurately do machine learning methods map symptoms of rare diseases from clinical text
+to standardized terminologies, and what are their strengths and
+limitations?} Following the definition in Section~\ref{sec:methods}, this
+includes hybrid systems in which dictionary-based recognition is combined
+with a learned component.

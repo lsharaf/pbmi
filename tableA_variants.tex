@@ -1,0 +1,114 @@
+% ------------------------------------------------------------
+% APPENDIX TABLE: all extracted model variants and comparators
+% ------------------------------------------------------------
+\begin{table*}[!t]
+\centering
+\caption{All extracted results of model variants and comparators in the studies with direct accuracy metrics}
+\label{tab:variants}
+\scriptsize
+\renewcommand{\arraystretch}{1.0}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.1cm}
+                              >{\raggedright\arraybackslash}p{4.2cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}p{1.6cm}
+                              >{\raggedleft\arraybackslash}p{0.7cm}
+                              >{\raggedleft\arraybackslash}p{0.7cm}
+                              >{\raggedleft\arraybackslash}p{0.7cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Test data; level} & \textbf{Method} & \textbf{Role} & \textbf{P} & \textbf{R} & \textbf{F1} \\
+\midrule
+Arbabi 2019 & UDP, 39 clinical reports; document, micro & NCR-HN & selected & .255 & .272 & .264 \\
+ & & NCR (original model) & variant & .245 & .272 & .258 \\
+ & & NCR-N & variant & .243 & .285 & .262 \\
+ & & NCR-H & variant & .251 & .268 & .259 \\
+ & & BioLarK & comparator & .276 & .210 & .239 \\
+ & & cTAKES & further & .315 & .189 & .236 \\
+ & & OBO Annotator & further & .268 & .205 & .232 \\
+ & & NCBO Annotator & further & .334 & .169 & .225 \\
+\midrule
+Liu 2019 & NYP/CUIMC, 40 clinical notes; document & ML ensemble & selected & .812 & .519 & .632 \\
+ & & Union ensemble & comparator & .701 & .580 & .634 \\
+ & & Majority vote & further & .833 & .497 & .622 \\
+ & & MedLEE (best single system) & further & .853 & .457 & .595 \\
+ & Mayo, 10 clinical notes; document & ML ensemble & other dataset & .701 & .461 & .539 \\
+ & & Majority vote & further & .745 & .565 & .642 \\
+ & & cTAKES (best single system) & further & .735 & .530 & .615 \\
+ & PubMed, 50 case report abstracts; document & ML ensemble & other dataset & .800 & .620 & .696 \\
+ & & Majority vote & further & .761 & .681 & .719 \\
+ & & MetaMapLite (best single system) & further & .869 & .578 & .694 \\
+\midrule
+Groza 2024 & BIOC-GS, 454 exam entries; mention & GPT-4, prompt 4 & selected & .43 & .46 & .44 \\
+ & & GPT-4, prompt 7$^{a}$ & excluded$^{a}$ & .77 & .64 & .70 \\
+ & & GPT-3.5, prompt 7$^{a}$ & excluded$^{a}$ & .54 & .49 & .51 \\
+ & & PhenoTagger & comparator & .74 & .52 & .61 \\
+ & & NCBO Annotator & further & .78 & .41 & .54 \\
+ & & ClinPhen & further & .47 & .57 & .52 \\
+ & & Monarch Annotator & further & .47 & .46 & .46 \\
+ & & Doc2HPO & further & .84 & .29 & .43 \\
+ & BIOC-GS; document & GPT-4, prompt 7$^{a}$ & excluded$^{a}$ & .78 & .73 & .75 \\
+\midrule
+Yang 2024 & ID-68, 68 clinical notes & PhenoBCBERT & selected & .912 & .923 & .872$^{b}$ \\
+ & & PhenoGPT (GPT-3) & variant & .818 & .814 & .816 \\
+ & & PhenoGPT (LLaMA) & variant & .719 & .926 & .809 \\
+ & & PhenoGPT (Falcon) & variant & .738 & .881 & .803 \\
+ & & PhenoGPT (GPT-J) & variant & .723 & .758 & .740 \\
+ & & PhenoBERT & comparator & .943 & .781 & .854 \\
+ & & PhenoTagger & further & .898 & .755 & .820 \\
+ & & NeuralCR & further & .786 & .776 & .781 \\
+ & & NCBO Annotator & further & .874 & .660 & .752 \\
+ & & Doc2HPO & further & .844 & .575 & .684 \\
+ & & MetaMapLite & further & .804 & .591 & .682 \\
+ & & ClinPhen & further & .749 & .615 & .675 \\
+\midrule
+RDguru 2025 & 102 published case texts; present phenotypes & NCR + FastContext & selected & .45 & .70 & .548$^{c}$ \\
+ & & NCBO Annotator + FastContext & comparator & .77 & .68 & .73 \\
+ & & Doc2HPO & further & .65 & .67 & .66 \\
+\midrule
+Weissenbacher 2025 & CHOP, 966 observations; normalization & GPT-4 + stem matching (Soysal \& Roberts) & selected & .842 & .799 & .820 \\
+ & & BERT ensemble (Qi et al.) & comparator & -- & -- & .763 \\
+ & & Fine-tuned ChatGPT + BioSyn & further & -- & -- & .745 \\
+ & & FLAN-T5 + RoBERTa similarity & further & -- & -- & .723 \\
+ & & PhenoTagger/PhenoBERT ensemble & further & -- & -- & .644 \\
+ & & PhenoTagger (baseline) & further & .587 & .687 & .633 \\
+\midrule
+Garcia 2025 & 112 published case reports; case mean & RAG-HPO (LLaMA-3.1 70B) & selected & .81 & .76 & .78 \\
+ & & FastHPOCR & comparator & -- & -- & .49 \\
+ & & Doc2HPO & further & -- & -- & .47 \\
+ & & ClinPhen & further & -- & -- & .45 \\
+\midrule
+Cai 2026 & 101 real-world EHR records; end-to-end & LEAP (L6FT) & selected & .72 & -- & .72 \\
+ & & LEAP (L12FT) & variant & .68 & -- & .71 \\
+ & & LEAP (mpnetFT) & variant & -- & -- & .63 \\
+ & & ClinPhen & comparator & -- & -- & .50 \\
+ & & Doc2HPO & further & -- & -- & .44 \\
+ & 116 published case reports; end-to-end & LEAP (L12FT) & other dataset & .78 & .66 & .71 \\
+ & & LEAP (L6FT) & other dataset & -- & -- & .69 \\
+ & & LEAP (mpnetFT) & other dataset & -- & -- & .65 \\
+\midrule
+Zhai 2026 & 109 Chinese EHR records; overall, micro & PhenoRareAI-CHPONER & selected & -- & -- & .274 \\
+ & & Sunday string matching & comparator & -- & -- & .270 \\
+ & & PhenoPro + BioMedical-CBERT & further & -- & -- & .268 \\
+ & & Qwen3 + BioMedical-CBERT & further & -- & -- & .227 \\
+ & & HuatuoGPT2 + BioMedical-CBERT & further & -- & -- & .163 \\
+ & & PhenoPro & further & -- & -- & .117$^{d}$ \\
+ & 109 records; normalization only & PhenoRareAI-CHPONER & other level & -- & .268 & .154 \\
+ & & PhenoPro + BioMedical-CBERT & other level & -- & -- & .210 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize
+Selected: result shown in Table~\ref{tab:accuracy}; comparator: result
+shown in Table~\ref{tab:reference}; variants: other configurations of the
+selected model; further: other methods evaluated in the same study.
+Evaluations on general biomedical literature were not extracted.
+P = precision; R = recall; -- = not reported.
+$^{a}$The prompt contained the labels and identifiers of all HPO concepts
+occurring in the reference standard; excluded from selection.
+$^{b}$Published values; F1 does not match the harmonic mean of P and R.
+$^{c}$Calculated from the reported P and R.
+$^{d}$As reported in the results section; the abstract reports .114.
+\end{minipage}
+\end{table*}

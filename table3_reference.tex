@@ -1,0 +1,43 @@
+% ------------------------------------------------------------
+% TABLE III (single column): reference standards and comparators
+% Comparator: best-performing other method reported by the same study on
+% the same dataset and evaluation level, excluding variants of the
+% selected model.
+% ------------------------------------------------------------
+\begin{table}[!t]
+\centering
+\caption{Reference standards and within-study comparators}
+\label{tab:reference}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.5cm}
+                               >{\raggedright\arraybackslash}X
+                               >{\raggedright\arraybackslash}p{2.2cm}
+                               >{\raggedleft\arraybackslash}p{0.6cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Reference standard} & \textbf{Comparator} & \textbf{F1} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & Clinicians' HPO findings, recorded independently of the text$^{a}$ & BioLarK (R) & .239 \\
+Liu 2019~\cite{liuEnsemblesNaturalLanguage2019} & Clinician annotation with consensus & Union ensemble (R) & .634 \\
+Groza 2024~\cite{grozaEvaluationGPTModels2024} & BIOC-GS annotated corpus & PhenoTagger (H) & .61 \\
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & Annotated ID-68 corpus & PhenoBERT (T) & .854 \\
+RDguru 2025~\cite{yangRDguruConversationalIntelligent2025} & 1,018 annotated present phenotypes & NCBO + FastContext (R) & .730 \\
+Weissenb.\ 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025a} & Expert annotation; agreement .844 on 890 double-annotated observations & Qi et al., BERT ensemble (T) & .763 \\
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & Expert consensus, 1,792 HPO terms & FastHPOCR (R) & .490 \\
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & Consensus of three clinical experts & ClinPhen (R) & .500 \\
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & Manual annotation; agreement not reported & Sunday string matching (R) & .270 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\columnwidth}
+\scriptsize
+Comparator: best-performing other method reported by the same study on the
+same test data and evaluation level as in Table~\ref{tab:accuracy},
+excluding variants of the selected model; further comparators are listed in
+Table~\ref{tab:variants}. Method family: R = rule- or dictionary-based;
+H = hybrid; T = transformer.
+$^{a}$Reference findings may not appear verbatim in the text.
+\end{minipage}
+\end{table}

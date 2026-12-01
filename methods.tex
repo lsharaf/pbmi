@@ -3,51 +3,8 @@
 
 \subsection{Literature Search}
 This systematic review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines~\cite{pagePRISMA2020Statement2021}. The web-based collaboration software Covidence (Veritas Health Innovation, Melbourne, Australia) was used to streamline and manage the review process, from study screening to data extraction ~\cite{covidence2026}.
-After identifying the topic of interest, a preliminary research question was formulated. A literature search was conducted in the PubMed database on 3 November 2026. The search strategy combined Medical Subject Headings (MeSH) and free-text terms related to rare diseases, machine learning and natural language processing, and standardized clinical terminologies and phenotype extraction. The final search strategy was as follows:
-\begin{quote}
-    \small
-    \ttfamily
-    ("Rare Diseases"[MeSH] OR "Undiagnosed Diseases"[MeSH] 
-    OR "rare disease*"[tiab] OR "orphan disease*"[tiab] 
-    OR "rare genetic"[tiab] OR "Orphanet"[tiab] 
-    OR "Human Phenotype Ontology"[tiab]) 
-    
-    AND 
-    
-    ("Machine Learning"[MeSH] OR "Natural Language Processing"[MeSH] 
-    OR "Deep Learning"[MeSH] OR "machine learning"[tiab] 
-    OR "deep learning"[tiab] OR "natural language processing"[tiab] 
-    OR "NLP"[tiab] OR "text mining"[tiab] 
-    OR "named entity recognition"[tiab] 
-    OR "information extraction"[tiab] 
-    OR "language model"[tiab] OR "language models"[tiab] 
-    OR "large language model"[tiab] 
-    OR "large language models"[tiab] 
-    OR "LLM"[tiab] OR "LLMs"[tiab] 
-    OR "ChatGPT"[tiab] OR "BERT"[tiab]) 
-    
-    AND 
-    
-    ("HPO"[tiab] OR "ORPHAcode*"[tiab] 
-    OR "ORPHA code*"[tiab] OR "ORDO"[tiab] 
-    OR "OMIM"[tiab] OR "SNOMED"[tiab] OR "UMLS"[tiab] 
-    OR "ontolog*"[tiab] OR "terminolog*"[tiab] 
-    OR "concept recognition"[tiab] 
-    OR "concept normalization"[tiab] 
-    OR "concept extraction"[tiab] OR "entity linking"[tiab] 
-    OR "phenotyping"[tiab] OR "deep phenotyping"[tiab] 
-    OR "phenotype extraction"[tiab] 
-    OR "phenotype recognition"[tiab] 
-    OR "phenotype annotation"[tiab] 
-    OR "symptom recognition"[tiab] 
-    OR "symptom extraction"[tiab] 
-    OR "symptom detection"[tiab] 
-    OR "symptom identification"[tiab] 
-    OR "symptom normalization"[tiab] 
-    OR "signs and symptoms"[tiab] 
-    OR "clinical feature extraction"[tiab]).
-    \end{quote}
-The search results were restricted to articles published within the last ten years. Based on the findings of the literature search, the preliminary research question was refined and subsequently finalized.
+After identifying the topic of interest, a preliminary research question was formulated. A literature search was conducted in the PubMed database on 3 November 2026. The search strategy combined Medical Subject Headings (MeSH) and free-text terms related to rare diseases, machine learning and natural language processing, and standardized clinical terminologies and phenotype extraction. The full search string is provided
+in Appendix~\ref{app:search}. The search results were restricted to articles published within the last ten years. Based on the findings of the literature search, the preliminary research question was refined and subsequently finalized.
 
 \subsection{Inclusion and exclusion criteria}
 
@@ -142,6 +99,25 @@ were independently extracted by two of the four reviewers.
 Throughout study screening and data extraction, disagreements 
 between reviewers were resolved through discussion until 
 consensus was reached. 
+
+% ============================================================
+% METHODS – add after the data extraction paragraph
+% ============================================================
+\paragraph*{Selection of results}
+For each study with direct accuracy metrics, one result was selected for
+Table~\ref{tab:accuracy} according to three hierarchical rules: (1)
+evaluations on clinical texts were preferred over evaluations on published
+case reports; (2) the study's primary evaluation of the complete mapping
+task was used, at the mention level if several levels were reported; and
+(3) among the ML models evaluated under these conditions, the
+best-performing model was selected, excluding settings in which the model
+had access to the reference annotations. As comparator, the best-performing
+other method reported by the same study on the same test data and at the
+same evaluation level was selected, excluding variants of the selected
+model. All other extracted results are reported in
+Table~\ref{tab:variants}. As the studies differed in tasks, reference
+standards and matching criteria, results were synthesized narratively and
+not pooled.
 
 The complete data extraction template is provided in 
 Appendix~\ref{app:data_extraction}.

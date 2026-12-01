@@ -1,0 +1,50 @@
+% ------------------------------------------------------------
+% TABLE III (single column)
+% ------------------------------------------------------------
+\begin{table}[!t]
+\centering
+\caption{Reference standards and within-study comparators}
+\label{tab:reference}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.45cm}
+                               >{\raggedright\arraybackslash}X
+                               >{\raggedright\arraybackslash}p{2.75cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Reference standard} & \textbf{Comparators (F1)} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & Clinicians' HPO findings, recorded independently of the text$^{1}$ & BioLarK .239 \\
+\addlinespace
+Liu 2019 & Clinician annotation; consensus at NYP/CUIMC; generic concepts & Union .634 (NYP), majority vote .642 (Mayo), .719 (PubMed) \\
+\addlinespace
+Groza 2024 & BIOC-GS corpus; span boundaries not evaluated$^{2}$ & PhenoTagger .61 \\
+\addlinespace
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & Annotated ID-68 corpus & PhenoBERT .854 \\
+\addlinespace
+RDguru 2025 & 102 annotated cases; present phenotypes only & NCBO + FastContext .73; Doc2HPO .66 \\
+\addlinespace
+Weissenb.\ 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025} & Expert annotation; 890 double-annotated (agreement .844); 2,427 decoys & Best non-LLM system .763$^{f}$; PhenoTagger .633 \\
+\addlinespace
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & Expert consensus on 112 published cases & FastHPOCR .49; Doc2HPO .47; ClinPhen .45 \\
+\addlinespace
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & Consensus of three clinical experts; external set from Garcia 2025$^{3}$ & ClinPhen .50 (EHR) \\
+\addlinespace
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & Manual annotation; agreement not reported & PhenoPro .114$^{5}$; variant .210 (norm.)$^{4}$ \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\columnwidth}
+\scriptsize
+Comparators are rule-based systems or baselines evaluated on the same
+dataset. norm.\ = normalization only.
+$^{1}$Reference findings may not appear verbatim in the text.
+$^{2}$For GPT-4 prompt 7, the concept inventory of the reference was
+provided in the prompt.
+$^{3}$Not independent of Garcia 2025.
+$^{4}$PhenoPro + BioMedical-CBERT, exceeding the selected system (.154).
+$^{5}$As reported in the abstract; the results section reports .117.
+%$^{6}$Ensemble of BERT-based recognizers with Bioformer- and dictionary-based normalization, evaluated on the same test set.
+\end{minipage}
+\end{table}

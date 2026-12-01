@@ -1,0 +1,247 @@
+% ============================================================
+% RESULTS (consolidated) – replaces ALL previous Results text
+% Files needed in the project folder:
+%   table1.tex, table2_accuracy.tex, table3_reference.tex,
+%   table4_downstream.tex, table5_synthesis.tex, fig_prisma.tex,
+%   fig_methods.tex, fig_f1.tex
+% Floats are \input in the order of their first mention, so that
+% LaTeX numbers them Table I-IV and Fig. 1-3 in reading order.
+% ============================================================
+
+\section{Results}
+\label{sec:results}
+
+% ------------------------------------------------------------
+\subsection{Study Selection}
+The PubMed search concluded on 3 November 2026 resulted in 230 papers
+(Fig.~\ref{fig:prisma}). After removal of three duplicates, 227 titles and
+abstracts were screened, and 151 records were excluded. All 76 remaining
+reports were retrieved and screened in full text. During the screening process, 57 were
+excluded, since 16 did not study a rare disease population, 13 used no
+machine learning component in their methods, 11 did not map to a standardized
+terminology, nine did not analyse clinical free text, six did not address
+symptoms, one was a preprint and one was published in a
+language other than English or German. This resulted in nineteen studies being included.
+
+A few papers discussing HPO concept recognition tools were excluded at the
+full-text stage, because the mapping did not use methods with ML componets like ClinPhen~\cite{deisserothcaClinPhenExtractsPrioritizes2019a}, or PhenoTagger
+because it was evaluated literature rather than clinical
+text~\cite{luolPhenoTaggerHybridMethod2021a}, or PhenoBERT because the main focus was not on rare diseases~\cite{fengyPhenoBERTCombinedDeep2023}.
+
+A study was borderline with respect to our previously defined ML-definition. De La Vega et
+al.\ \cite{delavegaArtificialIntelligenceEnables2021} extracted phenotypes with a commercial clinical NLP system whose method
+is not described, but the evaluated diagnostic tool uses a naive Bayes
+approach with parameters estimated from data, so the study was included and
+contributes only downstream evidence. 
+Studies based on the Dr Warehouse system were eligible only if its
+machine learning-based detection of negation and subject was
+applied~\cite{lobarcoNaturalHistoryRare2024}; the earlier, purely
+dictionary- and rule-based version was not eligible.
+% TODO: add \cite for Faviez 2024 (uses Dr Warehouse ML module, ref. Vincent 2022)
+% TODO: add \cite for De La Vega 2021 once in Zotero
+
+\input{fig_prisma}
+
+% ------------------------------------------------------------
+\subsection{Study Characteristics}
+The characteristics of the included studies are summarized in
+Table~\ref{tab:characteristics}. The studies were published between 2019 and
+2026, and 13 of the 19 appeared in 2024 or later. Nine studies reported
+direct accuracy metrics for the mapping step, two evaluated it indirectly
+through manual review or expert rating, and eight used automatically mapped
+phenotypes for a downstream task and assessed only its outcome.
+
+\input{table1}
+
+Eight studies focused on a single disease or disease group, such as Jeune
+syndrome, Dravet syndrome or dystrophic epidermolysis bullosa, whilethe others
+addressed rare or genetic diseases in general. Seventeen studies processed
+texts derived from electronic health records (EHRs), six of them in
+combination with published case reports or benchmark corpora, and two relied
+exclusively on published case reports (free text). The language of most text sources was English, however, six
+studies analysed French and two Chinese records. All six French studies
+originated from the same clinical data warehouse (Necker Children's
+Hospital, Paris). The Human Phenotype Ontology (HPO) was the target terminology in 17
+studies, often combined with the UMLS. Disease-level terminologies (Orphanet,
+OMIM) were used only for diagnostic ranking, ICD-10 only as a comparator, and
+no study mapped free text directly to ORPHAcodes.
+
+The methods ranged from hybrid systems, which combine dictionary-based
+recognition with a learned component, through early machine learning and
+transformer models to LLM-based pipelines (Fig.~\ref{fig:methods}). No
+study before 2024 used an LLM; from 2024 on, LLMs were part of most new
+approaches.
+
+\input{fig_methods}
+
+% ------------------------------------------------------------
+\subsection{Accuracy of Recognition and Mapping}
+To assess the accuracy of the recognition and mapping steps, the studies
+were grouped by the type of evaluation: nine studies reported direct
+accuracy metrics for the mapping step, two evaluated it indirectly through
+manual review or expert rating, and eight used automatically mapped
+phenotypes for a downstream task and assessed only its outcome. This
+section covers the first two groups; the downstream studies are described
+in Section~\ref{sec:downstream}.
+
+Nine studies reported precision, recall or F1-scores for phenotype
+recognition or normalization (Table~\ref{tab:accuracy},
+Fig.~\ref{fig:f1}). Results are presented separately for each evaluation
+dataset and metric level, as several studies evaluated multiple datasets or
+used different scoring approaches, including mention-level and
+document-level recognition, case-averaged HPO assignment and
+normalization-specific evaluation. Since the studies differed in their
+tasks, reference standards and matching criteria, the values were summarized
+descriptively rather than pooled. All direct accuracy values referred to
+the HPO as target terminology; for the UMLS, accuracy was assessed only
+indirectly or through downstream tasks, and no study evaluated mapping to
+ORPHAcodes, SNOMED CT or ICD-11.
+
+\input{table2_accuracy}
+
+Table~\ref{tab:reference} describes the reference standards, evaluation
+criteria and within-study comparators. The reference annotations were
+established differently across datasets, which affects the interpretation of
+the scores. For example, the HPO findings used as reference for the clinical
+reports in Arbabi et al.\ were not necessarily documented explicitly in the
+text~\cite{arbabiIdentifyingClinicalTerms2019}, and the external dataset of
+Cai et al.\ was based on the dataset of Garcia et
+al.~\cite{garciaImprovingAutomatedDeep2025,caiBridgingClinicalNarratives2026}.
+Comparisons with baseline methods are therefore reported within each study.
+
+\input{table3_reference}
+\input{fig_f1}
+
+\subsubsection{Hybrid Systems and Early Machine Learning}
+On published texts, hybrid systems and early machine learning models
+reached F1-scores of about 0.6 to 0.7. Arbabi et al.\ reported a micro F1 of
+0.70 for their neural concept recognizer on PubMed abstracts, compared with
+0.68 for the best dictionary-based comparator~\cite{arbabiIdentifyingClinicalTerms2019}.
+Liu et al.\ compared four established systems and their ML-based ensemble on
+clinical notes from two institutions and on case reports; the best
+exact-match F1 ranged from 0.63 to 0.72, and each system performed best on data from the institution for which
+it had been developed. Learned recognition models tended to achieve higher
+recall and dictionary-based components higher precision: in RDguru, the
+dictionary-based NCBO Annotator with context detection reached a precision of
+0.77 and an F1 of 0.73, whereas the neural NCR reached the highest recall
+(0.70) at a precision of 0.45.
+
+\subsubsection{Transformer and LLM-Based Approaches}
+LLMs achieved the highest values when their output was constrained by the
+ontology. In BioCreative VIII, the best system, in which GPT-4 generated HPO
+term names that were then matched to identifiers, reached an F1 of 0.82,
+close to the inter-annotator agreement of 0.84 and above the PhenoTagger
+baseline of 0.63~\cite{weissenbacherAutomaticGeneticPhenotype2025}. RAG-HPO
+achieved an F1 of 0.78 on 112 case
+reports~\cite{garciaImprovingAutomatedDeep2025}, LEAP 0.72 on real-world
+EHRs~\cite{caiBridgingClinicalNarratives2026}, and fine-tuned GPT- and
+BERT-based models 0.83 to 0.87 on benchmark
+corpora~\cite{yangEnhancingPhenotypeRecognition2024}. In contrast, LLMs that
+had to produce identifiers themselves performed poorly: without in-context
+examples, GPT-3.5 and GPT-4 reached a mention-level F1 of at most 0.44 (Groza
+2024).
+
+\subsubsection{Influence of Text Source and Language}
+Performance was consistently lower on real clinical documents than on
+published texts. Arbabi et al.\ obtained an F1 of 0.26 on clinical reports
+compared with 0.70 on PubMed abstracts~\cite{arbabiIdentifyingClinicalTerms2019}.
+The lowest values were reported for Chinese EHRs, with an overall micro F1 of
+0.27~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026}.
+
+\subsubsection{Recognition Versus Normalization}
+Where studies reported the two steps separately, errors arose more often in
+assigning the correct concept than in recognizing the phenotype mention. In
+Chinese EHRs, the F1 for normalization alone was
+0.15~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026}, and in French
+reports only 40\,\% of the recognized phenotypes could be mapped to a UMLS
+or HPO concept at all~\cite{batailleChallengesOntologyBasedConcept2026}.
+LLMs that normalized without access to the ontology produced invalid or
+fabricated identifiers: RAG-HPO returned invalid HPO identifiers in
+18.8\,\% of predictions on real-world EHRs, whereas LEAP, which matches
+extracted phrases to the ontology by embedding similarity, returned
+none~\cite{caiBridgingClinicalNarratives2026}, and fine-tuning reduced
+incorrect identifiers in GPT-based
+models~\cite{yangEnhancingPhenotypeRecognition2024}. Even the best
+BioCreative system most often failed by selecting a more general parent
+term rather than by missing the
+mention~\cite{weissenbacherAutomaticGeneticPhenotype2025}.
+
+\subsubsection{Indirect Evaluation}
+Two studies evaluated the mapping without a complete reference standard. In
+French reports of patients with dystrophic epidermolysis bullosa, only
+40\,\% of extracted phenotypes could be mapped to a UMLS or HPO concept; of
+these, 84\,\% were correct in a manually reviewed
+sample~\cite{batailleChallengesOntologyBasedConcept2026}. In DeepRare,
+physicians rated the HPO output against a manual reference: direct prompting
+of an LLM was incorrect in 58.4\,\% of cases, compared with 13.1\,\% when LLM
+extraction was combined with embedding-based mapping (Zhao 2026).
+% TODO: add \cite for Groza 2024 and Zhao 2026 once in Zotero
+
+% ------------------------------------------------------------
+\subsection{Downstream and Clinical Utility}
+\label{sec:downstream}
+Eight studies assessed downstream tasks without evaluating the mapping
+itself (Table~\ref{tab:downstream}). In gene prioritization, automated
+extraction produced far more HPO terms than manual curation (median 340
+vs.\ 15 and mean 177 vs.\ 4 terms per patient), yet filtered NLP-derived
+terms could replace manual curation in 11 of 12 prospective cases, and
+causal gene ranks did not differ significantly from those obtained with
+manual terms. Three studies used mapped phenotypes to identify or group
+patients and reported AUROC values of up to 0.98; enriching the terminology
+with French expressions increased sensitivity from 49\,\% to 95\,\% at
+90\,\% specificity (Faviez 2025). Mapped phenotypes also reproduced the
+known natural history of Dravet
+syndrome~\cite{lobarcoNaturalHistoryRare2024} and revealed phenotypes rarely
+captured by ICD-10 codes, such as stuttering, which was coded in only about
+one in eight cases documented in the
+notes~\cite{magielskiClinicalGeneticSpectrum2025}.
+
+\input{table4_downstream}
+
+% ------------------------------------------------------------
+\subsection{Strengths, Limitations and Sources of Error}
+Table~\ref{tab:synthesis} summarizes the strengths and limitations of each
+method family as reported in the included studies. Dictionary-based recognition in hybrid systems
+reached the highest precision but missed non-canonical phrasings, whereas
+early machine learning models achieved higher recall at lower precision
+(RDguru: precision 0.77 vs.\ 0.45). Fine-tuned transformer models reached the
+highest F1-scores, but only on published benchmark
+corpora~\cite{yangEnhancingPhenotypeRecognition2024}. LLMs performed poorly
+when they had to generate identifiers themselves and best when their output
+was grounded in the
+ontology~\cite{weissenbacherAutomaticGeneticPhenotype2025,caiBridgingClinicalNarratives2026}.
+
+The studies also reported practical strengths and limitations. Commercial
+LLMs were associated with high costs, non-deterministic outputs, low
+reproducibility and limited context windows (Groza 2024), and GPT-based
+models required considerably more computing resources than a fine-tuned
+BERT model~\cite{yangEnhancingPhenotypeRecognition2024}. Two LLM-based
+pipelines could be run with locally deployed open-source models, which
+avoids transferring patient data to cloud
+services~\cite{garciaImprovingAutomatedDeep2025,caiBridgingClinicalNarratives2026};
+the precision of retrieval-based approaches, however, depended on the
+quality of the underlying vector database, and processing speed was
+reported as a
+limitation~\cite{garciaImprovingAutomatedDeep2025}. For hybrid systems,
+enriching the lexicon required time-consuming manual
+normalization~\cite{faviezEnrichingUMLSBasedPhenotyping2022}, whereas NCR
+required no annotated training corpus, was released as open source and was
+integrated into a clinical phenotyping
+tool~\cite{arbabiIdentifyingClinicalTerms2019}.
+
+\input{table5_synthesis}
+
+Across method families, the reported errors fell into recurring categories.
+The most frequent was a mismatch in granularity: clinical descriptions were
+often more specific than the available concepts, or systems selected a more
+general parent term. Overly specific descriptions accounted for 72\,\% of
+unmapped phenotypes in dystrophic epidermolysis
+bullosa~\cite{batailleChallengesOntologyBasedConcept2026}, and predicting a
+hypernym was the most common error of the best BioCreative
+system~\cite{weissenbacherAutomaticGeneticPhenotype2025}. Further errors
+arose from non-canonical phrasings and missing synonyms, from context such as
+negation, family history and differential diagnoses, from several phenotypes
+combined in one mention, from lost qualifiers, and from invalid identifiers
+produced by LLMs. Part of the measured error was due to the reference
+standard itself: 19\,\% of the analysed errors in BioCreative were annotation
+errors~\cite{weissenbacherAutomaticGeneticPhenotype2025}.

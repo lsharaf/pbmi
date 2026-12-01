@@ -1,0 +1,49 @@
+% ============================================================
+% Figure: Size of test data vs. F1 (replaces fig_sample)
+% Requires in preamble: \usepackage{pgfplots}\pgfplotsset{compat=1.17}
+% Data: Table II
+% ============================================================
+\definecolor{tsNavy}{HTML}{1F3A5F}
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  scale only axis, width=0.78\columnwidth, height=0.55\columnwidth,
+  xmode=log, xmin=25, xmax=1500, log ticks with fixed point,
+  xtick={30,100,300,1000},
+  ymin=0, ymax=1, ytick={0,0.2,0.4,0.6,0.8,1},
+  yticklabels={0,.2,.4,.6,.8,1},
+  xlabel={Size of test data (texts, log scale)}, ylabel={F1-score},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  axis line style={draw=black!60}, tick style={draw=black!60},
+  ymajorgrids, grid style={draw=black!10},
+  legend style={font=\scriptsize, at={(0.98,0.03)}, anchor=south east,
+                draw=black!25, fill=white},
+  legend cell align=left,
+]
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsNavy]
+  coordinates {(39,0.264) (40,0.632) (454,0.44) (68,0.872)
+               (966,0.82) (101,0.72) (109,0.274)};
+\addlegendentry{Clinical texts}
+\addplot[only marks, mark=triangle*, mark size=2.8pt, color=tsNavy!55]
+  coordinates {(102,0.548) (112,0.78)};
+\addlegendentry{Published case reports}
+\begin{scope}[every node/.style={font=\tiny, text=black!75, inner sep=2pt}]
+\node[anchor=west]  at (axis cs:39,0.264)  {Arbabi};
+\node[anchor=west]  at (axis cs:40,0.632)  {Liu};
+\node[anchor=west]  at (axis cs:68,0.872)  {Yang 2024};
+\node[anchor=east]  at (axis cs:102,0.548) {RDguru};
+\node[anchor=south] at (axis cs:112,0.78)  {Garcia};
+\node[anchor=north] at (axis cs:101,0.72)  {Cai};
+\node[anchor=west]  at (axis cs:109,0.274) {Zhai};
+\node[anchor=west]  at (axis cs:454,0.44)  {Groza};
+\node[anchor=east]  at (axis cs:966,0.82)  {Weissenbacher};
+\end{scope}
+\end{axis}
+\end{tikzpicture}
+\caption{Size of the test data and F1-score of the selected ML model per
+study (Table~\ref{tab:accuracy}). The unit of the test data differs between
+studies (reports, notes, examination entries, observations or case texts).
+No association was found (Spearman's $\rho = 0.23$, $p = 0.55$, $n = 9$).}
+\label{fig:testsize}
+\end{figure}

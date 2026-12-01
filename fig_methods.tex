@@ -5,16 +5,21 @@
 % ============================================================
 \begin{figure*}[!t]
 \centering
+\definecolor{fmNavy}{HTML}{1F3A5F}
+\definecolor{fmSlate}{HTML}{4A5560}
+\definecolor{fmLight}{HTML}{E8ECF1}
+\definecolor{fmAmber}{HTML}{9A6B00}
+\definecolor{fmAmberL}{HTML}{F6EBD3}
 \begin{tikzpicture}[
   font=\sffamily\scriptsize,
   b/.style={draw, rounded corners=2pt, align=center, minimum height=0.8cm,
-            text width=2.6cm, inner sep=2pt, fill=white},
-  inp/.style={b, fill=gray!10, text width=1.6cm},
-  outp/.style={b, fill=gray!10, text width=1.5cm},
-  lab/.style={align=left, text width=2.5cm, font=\sffamily\scriptsize\bfseries},
-  stud/.style={align=left, text width=3.4cm, font=\sffamily\tiny},
-  arr/.style={-{Stealth[length=1.8mm]}, thick},
-  warn/.style={b, fill=red!10, draw=red!60!black}
+            text width=2.6cm, inner sep=2pt, fill=white, draw=fmSlate, line width=0.5pt},
+  inp/.style={b, fill=fmLight, text width=1.6cm},
+  outp/.style={b, fill=fmLight, text width=1.5cm},
+  lab/.style={align=left, text width=2.5cm, font=\sffamily\scriptsize\bfseries, text=fmNavy},
+  stud/.style={align=left, text width=4.0cm, font=\sffamily\tiny},
+  arr/.style={-{Stealth[length=1.8mm]}, thick, draw=fmSlate},
+  warn/.style={b, fill=fmAmberL, draw=fmAmber}
 ]
 % ---------- column x-positions ----------
 \def\xL{0}      % label
@@ -24,69 +29,70 @@
 \def\xD{11.25}   % output
 \def\xS{12.15}   % studies (left edge)
 % ---------- header ----------
-\node[font=\sffamily\scriptsize\itshape] at (\xA,0.95) {Input};
-\node[font=\sffamily\scriptsize\itshape] at (\xB,0.95) {Recognition};
-\node[font=\sffamily\scriptsize\itshape] at (\xC,0.95) {Normalization};
-\node[font=\sffamily\scriptsize\itshape] at (\xD,0.95) {Output};
-\node[font=\sffamily\scriptsize\itshape, anchor=west] at (\xS,0.95) {Included studies (examples)};
+\node[font=\sffamily\scriptsize\itshape, text=fmSlate] at (\xA,0.95) {Input};
+\node[font=\sffamily\scriptsize\itshape, text=fmSlate] at (\xB,0.95) {Recognition};
+\node[font=\sffamily\scriptsize\itshape, text=fmSlate] at (\xC,0.95) {Normalization};
+\node[font=\sffamily\scriptsize\itshape, text=fmSlate] at (\xD,0.95) {Output};
+\node[font=\sffamily\scriptsize\itshape, anchor=west, text=fmSlate] at (\xS,0.95) {Included studies (n = 19)};
 
-% ---------- row 1: traditional NLP ----------
-\fill[blue!6] (-1.3,0.65) rectangle (16.3,-0.65);
-\node[lab, anchor=west] at (-1.2,0) {Traditional NLP\\[-1pt]\mdseries\tiny dictionary- and pattern-based};
+% ---------- row 1: hybrid systems ----------
+\fill[fmNavy!5] (-1.3,0.65) rectangle (16.6,-0.65);
+\node[lab, anchor=west] at (-1.2,0) {Hybrid systems\\[-1pt]\mdseries\tiny dictionary + ML component};
 \node[inp] (a1) at (\xA,0) {Clinical text};
 \node[b]   (b1) at (\xB,0) {Lexical matching against\\terminology labels and synonyms};
-\node[b]   (c1) at (\xC,0) {Rules for negation,\\context, filtering};
+\node[b]   (c1) at (\xC,0) {Learned context\\classification, ensembles\\or lexicon enrichment};
 \node[outp] (d1) at (\xD,0) {HPO / UMLS ID};
 \draw[arr] (a1)--(b1); \draw[arr] (b1)--(c1); \draw[arr] (c1)--(d1);
-\node[stud, anchor=west] at (\xS,0) {cTAKES, MetaMapLite, NCBO, CLiX, Dr Warehouse: Liu 2019, RDguru, Parikh, De La Vega, Faviez 2024, Lo Barco, Magielski};
+\node[stud, anchor=west] at (\xS,0) {Liu 2019, Parikh 2021, De La Vega 2021, Faviez 2022, Chen 2023, Faviez 2024, Lo Barco 2024, Magielski 2024, Faviez 2025 (n = 9)};
 
 % ---------- row 2: early ML ----------
-\fill[green!6] (-1.3,-0.75) rectangle (16.3,-2.05);
+\fill[fmNavy!9] (-1.3,-0.75) rectangle (16.6,-2.05);
 \node[lab, anchor=west] at (-1.2,-1.4) {Early machine learning\\[-1pt]\mdseries\tiny CRF, CNN, biGRU};
 \node[inp] (a2) at (\xA,-1.4) {Clinical text};
-\node[b]   (b2) at (\xB,-1.4) {Sequence labeling of\\phenotype mentions (NER)};
-\node[b]   (c2) at (\xC,-1.4) {Dictionary lookup or\\embedding similarity};
+\node[b]   (b2) at (\xB,-1.4) {Neural recognition of\\phenotype mentions};
+\node[b]   (c2) at (\xC,-1.4) {Classification into\\ontology concepts};
 \node[outp] (d2) at (\xD,-1.4) {HPO / UMLS ID};
 \draw[arr] (a2)--(b2); \draw[arr] (b2)--(c2); \draw[arr] (c2)--(d2);
-\node[stud, anchor=west] at (\xS,-1.4) {Arbabi (CNN), Bataille, Faviez 2022, Chen 2023 (biGRU-CRF)};
+\node[stud, anchor=west] at (\xS,-1.4) {Arbabi 2019, Yang 2025 (RDguru) (n = 2)};
 
 % ---------- row 3: transformer ----------
-\fill[orange!8] (-1.3,-2.15) rectangle (16.3,-3.45);
+\fill[fmNavy!13] (-1.3,-2.15) rectangle (16.6,-3.45);
 \node[lab, anchor=west] at (-1.2,-2.8) {Transformer models\\[-1pt]\mdseries\tiny BERT and variants};
 \node[inp] (a3) at (\xA,-2.8) {Clinical text};
 \node[b]   (b3) at (\xB,-2.8) {Contextual embeddings,\\fine-tuned NER};
-\node[b]   (c3) at (\xC,-2.8) {Ranking of ontology\\concepts by similarity};
+\node[b]   (c3) at (\xC,-2.8) {Ranking of ontology\\concepts by embedding\\similarity};
 \node[outp] (d3) at (\xD,-2.8) {HPO ID};
 \draw[arr] (a3)--(b3); \draw[arr] (b3)--(c3); \draw[arr] (c3)--(d3);
-\node[stud, anchor=west] at (\xS,-2.8) {Yang 2024 (PhenoBCBERT), Zhai 2026 (Chinese BERT), BioCreative systems};
+\node[stud, anchor=west] at (\xS,-2.8) {Yang 2024, Bataille 2026, Zhai 2026 (n = 3)};
 
 % ---------- row 4: LLM direct ----------
-\fill[red!5] (-1.3,-3.55) rectangle (16.3,-4.85);
+\fill[fmNavy!17] (-1.3,-3.55) rectangle (16.6,-4.85);
 \node[lab, anchor=west] at (-1.2,-4.2) {LLM, direct\\[-1pt]\mdseries\tiny prompting / fine-tuning};
 \node[inp] (a4) at (\xA,-4.2) {Clinical text\\+ prompt};
 \node[b, text width=5.7cm] (bc4) at ($(\xB,-4.2)!0.5!(\xC,-4.2)$) {LLM extracts phenotypes and generates\\term names and identifiers in one step};
 \node[warn, text width=1.5cm] (d4) at (\xD,-4.2) {HPO ID\\(may be invalid)};
 \draw[arr] (a4)--(bc4); \draw[arr] (bc4)--(d4);
-\node[stud, anchor=west] at (\xS,-4.2) {Groza 2024 (GPT-3.5/4), Yang 2024 (PhenoGPT), direct baselines in Zhao 2026};
+\node[stud, anchor=west] at (\xS,-4.2) {Groza 2024 (n = 1)};
 
 % ---------- row 5: LLM grounded ----------
-\fill[violet!7] (-1.3,-4.95) rectangle (16.3,-6.25);
+\fill[fmNavy!21] (-1.3,-4.95) rectangle (16.6,-6.25);
 \node[lab, anchor=west] at (-1.2,-5.6) {LLM + ontology grounding\\[-1pt]\mdseries\tiny retrieval, embeddings};
 \node[inp] (a5) at (\xA,-5.6) {Clinical text\\+ prompt};
 \node[b]   (b5) at (\xB,-5.6) {LLM extracts and\\rephrases phenotypes};
-\node[b]   (c5) at (\xC,-5.6) {Retrieval or embedding\\match to ontology (RAG,\\SBERT, BioLORD)};
+\node[b]   (c5) at (\xC,-5.6) {Match to ontology by\\retrieval, embeddings\\or word stems};
 \node[outp] (d5) at (\xD,-5.6) {Valid HPO ID};
 \draw[arr] (a5)--(b5); \draw[arr] (b5)--(c5); \draw[arr] (c5)--(d5);
-\node[stud, anchor=west] at (\xS,-5.6) {Garcia 2025 (RAG-HPO), Cai 2026 (LEAP), Zhao 2026 (DeepRare), BioCreative winner};
+\node[stud, anchor=west] at (\xS,-5.6) {Weissenbacher 2025, Garcia 2025, Cai 2026, Zhao 2026 (n = 4)};
 \end{tikzpicture}
 \caption{Method families used to map clinical text to standardized
-terminologies in the included studies. Traditional NLP tools match text
-against terminology labels; machine learning and transformer models learn to
+terminologies in the included studies. Hybrid systems match text against
+terminology labels and add a learned component, e.g., for context
+classification, system ensembles or lexicon enrichment; machine learning and transformer models learn to
 recognize phenotype mentions and rank candidate concepts; LLMs either generate
 identifiers directly or extract phenotypes that are then matched to the
-ontology. Studies combining several approaches are listed under the component
-that performs the mapping. CRF: conditional random field; CNN: convolutional
-neural network; biGRU: bidirectional gated recurrent unit; RAG:
-retrieval-augmented generation; SBERT: sentence-BERT.}
+ontology. Each included study is listed once, under the
+component that performs the mapping in its main model; several studies also
+evaluated models of other families as comparators. CRF: conditional random field; CNN: convolutional
+neural network; biGRU: bidirectional gated recurrent unit.}
 \label{fig:methods}
 \end{figure*}

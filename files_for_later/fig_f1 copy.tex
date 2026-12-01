@@ -1,0 +1,57 @@
+% ============================================================
+% Figure: Highest reported F1-scores by dataset
+% Requires in preamble: \usepackage{pgfplots}
+%                       \pgfplotsset{compat=1.17}
+% ============================================================
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=6pt,
+  scale only axis, width=0.52\columnwidth, height=6.2cm,
+  xmin=0, xmax=1,
+  xtick={0,0.2,0.4,0.6,0.8,1},
+  xlabel={F1-score},
+  xmajorgrids, grid style={gray!25},
+  ymin=0.4, ymax=9.6,
+  ytick={1,...,9},
+  yticklabels={
+    {Zhai 2026, EHR (normalization)},
+    {Arbabi 2019, UDP reports},
+    {RDguru 2025, case reports},
+    {Liu 2019, NYP/CUIMC notes},
+    {Groza 2024, BIOC-GS},
+    {Cai 2026, EHR records},
+    {Garcia 2025, case reports},
+    {Weissenbacher 2025, CHOP exams},
+    {Yang 2024, ID-68 notes}},
+  y tick label style={font=\scriptsize},
+  x tick label style={font=\scriptsize},
+  xlabel style={font=\scriptsize},
+  major tick length=2pt,
+  nodes near coords,
+  nodes near coords style={font=\tiny,
+    /pgf/number format/.cd, fixed, precision=3, zerofill},
+  legend style={font=\tiny, at={(0.99,0.02)}, anchor=south east,
+    draw=gray!50, legend image post style={scale=0.7}},
+  legend cell align=left,
+  axis lines*=left,
+]
+% clinical / EHR-derived texts
+\addplot[fill=blue!55!black!75, draw=none, bar shift=0pt] coordinates {
+  (0.154,1) (0.258,2) (0.632,4) (0.700,5) (0.720,6) (0.820,8) (0.872,9)};
+% published case reports
+\addplot[fill=gray!55, draw=none, bar shift=0pt] coordinates {
+  (0.548,3) (0.780,7)};
+\legend{Clinical / EHR-derived text, Published case reports}
+\end{axis}
+\end{tikzpicture}
+\caption{F1-scores of the main ML-based model presented in each study
+reporting direct accuracy metrics, shown for one dataset per study
+(clinical data where available; for Zhai 2026, the normalization-only
+score). Values are not directly comparable, as studies differ in task
+(recognition or normalization), evaluation level (mention or document) and
+matching criteria; no values were pooled. BIOC-GS consists of dysmorphology
+examination notes from electronic health records.}
+\label{fig:f1}
+\end{figure}

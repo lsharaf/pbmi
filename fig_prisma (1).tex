@@ -1,0 +1,55 @@
+% PRISMA 2020 flow diagram (TikZ) – needs in preamble:
+% \usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw, rounded corners=1pt, align=left, text width=3.55cm,
+              inner sep=3pt, minimum height=0.75cm},
+  side/.style={box, text width=3.75cm},
+  arr/.style={-{Stealth[length=4pt]}, semithick},
+  phase/.style={fill=blue!60!black, text=white, font=\scriptsize\bfseries,
+                rotate=90, anchor=center, inner sep=2pt}
+]
+% --- main column
+\node[box] (db) {Records identified from PubMed\\(search date 3 Nov 2026)\\(n = 230)};
+\node[box, below=0.95cm of db] (scr) {Records screened\\(title/abstract)\\(n = 227)};
+\node[box, below=0.45cm of scr] (ret) {Reports sought for retrieval\\(n = 76)};
+\node[box, below=0.45cm of ret] (elig) {Reports assessed for eligibility\\(full text)\\(n = 76)};
+\node[box, below=2.35cm of elig] (inc) {Studies included in review\\(n = 19)};
+
+% --- side column
+\node[side, anchor=west] (dup) at ($(scr.east |- {$(db.south)!0.5!(scr.north)$})+(0.35,0)$) {Duplicates removed (n = 3)};
+\node[side, right=0.35cm of scr] (exs) {Records excluded (n = 151)};
+\node[side, right=0.35cm of ret] (nr)  {Reports not retrieved (n = 0)};
+\node[side, right=0.35cm of elig, anchor=north west, yshift=0.37cm] (exf)
+  {Reports excluded (n = 57):\\[1pt]
+   \begin{tabular}{@{}l@{\hspace{3pt}}r@{}}
+   Not a rare disease & 16\\
+   Not an ML-based method & 14\\ % TODO: wording, see note
+   No mapping to a terminology & 11\\
+   Wrong data modality & 9\\
+   No symptom recognition & 5\\
+   Preprint & 1\\
+   Language not read by authors & 1
+   \end{tabular}};
+
+% --- arrows
+\draw[arr] (db) -- (scr);
+\draw[arr] ($(db.south)!0.5!(scr.north)$) -- (dup.west |- {$(db.south)!0.5!(scr.north)$});
+\draw[arr] (scr) -- (exs);
+\draw[arr] (scr) -- (ret);
+\draw[arr] (ret) -- (nr);
+\draw[arr] (ret) -- (elig);
+\draw[arr] (elig.east) -- (elig.east -| exf.west);
+\draw[arr] (elig) -- (inc);
+
+% --- phase bars
+\coordinate (L) at ($(db.west)+(-0.25,0)$);
+\node[phase, minimum width=1.75cm] at ($(L |- db.north)!0.5!(L |- dup.south)$) {Identification};
+\node[phase, minimum width=4.35cm] at ($(L |- scr.north)!0.5!(L |- exf.south)$) {Screening};
+\node[phase, minimum width=0.75cm] at (L |- inc) {Included};
+\end{tikzpicture}
+\caption{PRISMA 2020 flow diagram of study selection.}
+\label{fig:prisma}
+\end{figure}

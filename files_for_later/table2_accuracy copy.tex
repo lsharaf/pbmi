@@ -1,0 +1,63 @@
+% ------------------------------------------------------------
+% TABLE II
+% ------------------------------------------------------------
+\begin{table*}[!t]
+\centering
+\caption{Reported performance of phenotype recognition and HPO mapping}
+\label{tab:accuracy}
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}
+                              >{\raggedright\arraybackslash}p{3.0cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedleft\arraybackslash}p{1.0cm}
+                              >{\raggedleft\arraybackslash}p{1.0cm}
+                              >{\raggedleft\arraybackslash}p{1.0cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Dataset (text type)} & \textbf{Model / evaluation level} & \textbf{P} & \textbf{R} & \textbf{F1} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & UDP (clinical reports) & NCR; exact HPO, micro, document & 0.245 & 0.272 & 0.258 \\
+\addlinespace
+Liu 2019 & NYP/CUIMC (clinical notes) & ML ensemble (logistic regression); generic, exact, document & 0.812 & 0.519 & 0.632 \\
+ & Mayo (clinical notes) & ML ensemble (logistic regression); generic, exact, document & 0.701 & 0.461 & 0.539 \\
+ & PubMed (case report abstracts) & ML ensemble (logistic regression); generic, exact, document & 0.800 & 0.620 & 0.696 \\
+\addlinespace
+Groza 2024 & BIOC-GS (clinical notes) & GPT-4, prompt 7; mention & 0.770 & 0.640 & 0.700 \\
+ & & GPT-4, prompt 7; document & 0.780 & 0.730 & 0.750 \\
+\addlinespace
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & ID-68 (clinical notes) & PhenoBCBERT; benchmark & 0.912 & 0.923 & 0.872$^{\dagger}$ \\
+\addlinespace
+Yang 2025 (RDguru) & Case descriptions (published) & NCR + FastContext; present HPO & 0.450 & 0.700 & 0.548$^{\ddagger}$ \\
+\addlinespace
+Weissenbacher 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025a} & CHOP (examination notes) & Best system (Soysal/Roberts); HPO normalization & 0.842 & 0.799 & 0.820 \\
+\addlinespace
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & CSC (published case reports) & RAG-HPO + LLaMA-3.1 70B; case mean & 0.810 & 0.760 & 0.780 \\
+\addlinespace
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & Real-world EHR records & LEAP (L6FT, GPT); end-to-end & 0.720 & -- & 0.720 \\
+ & External (published case reports) & LEAP (L12FT, GPT); end-to-end & 0.780 & 0.660 & 0.710 \\
+\addlinespace
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & Chinese EHR records & PhenoRareAI-CHPONER; micro, overall & -- & -- & 0.274 \\
+ & & PhenoRareAI-CHPONER; normalization (NEN) & -- & 0.268 & 0.154 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize
+P = precision; R = recall; -- = not reported. For each study, the main model
+presented by the authors is shown; variants and baselines are not listed. Dataset sizes are given in
+Table~\ref{tab:characteristics}. BIOC-GS = BioCreative VIII gold standard;
+CHOP = Children's Hospital of
+Philadelphia; CSC = case study cohort; NCR = Neural Concept Recognizer; NEN =
+named entity normalization; NYP/CUIMC = NewYork-Presbyterian/Columbia
+University Irving Medical Center; UDP = Undiagnosed Diseases Program.
+$^{\dagger}$Yang 2024, ID-68: the original article reports P = 0.912,
+R = 0.923 and F1 = 0.872. These values do not match the harmonic mean of
+precision and recall (0.917); the published values are retained.
+$^{\ddagger}$F1 calculated from the reported precision and recall. For
+studies that also evaluated rule- or dictionary-based systems, the values of
+the ML-based method are shown; the rule-based results are listed in
+Table~\ref{tab:reference}.
+\end{minipage}
+\end{table*}

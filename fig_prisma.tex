@@ -1,0 +1,55 @@
+% PRISMA 2020 flow diagram (TikZ) – needs in preamble:
+% \usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw, rounded corners=1pt, align=left, text width=3.55cm,
+              inner sep=3pt, minimum height=0.75cm},
+  side/.style={box, text width=3.75cm},
+  arr/.style={-{Stealth[length=4pt]}, semithick},
+  phase/.style={fill=blue!60!black, text=white, font=\scriptsize\bfseries,
+                rotate=90, anchor=center, inner sep=2pt}
+]
+% --- main column
+\node[box] (db) {Records identified from PubMed\\(search date 3 Nov 2026)\\(n = 230)};
+\node[box, below=0.95cm of db] (scr) {Records screened\\(title/abstract)\\(n = 227)};
+\node[box, below=0.6cm of scr] (elig) {Reports assessed for eligibility\\(full text)\\(n = 76)};
+
+
+% --- side column
+\node[side, anchor=west] (dup) at ($(scr.east |- {$(db.south)!0.5!(scr.north)$})+(0.35,0)$) {Duplicates removed (n = 3)};
+\node[side, right=0.35cm of scr] (exs) {Records excluded (n = 151)};
+\node[side, right=0.35cm of elig, anchor=north west, yshift=0.37cm] (exf)
+  {Reports excluded (n = 57):\\[1pt]
+   \begin{tabular}{@{}l@{\hspace{3pt}}r@{}}
+   Not a rare disease & 16\\
+   No ML-based mapping & 13\\
+   No mapping to a terminology & 11\\
+   No clinical free text & 9\\
+   No symptoms/phenotypes & 6\\
+   Preprint & 1\\
+   Language not read by authors & 1
+   \end{tabular}};
+
+\node[box, anchor=north] (inc) at ($(elig.south |- exf.south)+(0,-0.45)$)
+  {Studies included in review\\(n = 19)};
+
+% --- arrows
+\draw[arr] (db) -- (scr);
+\draw[arr] ($(db.south)!0.5!(scr.north)$) -- (dup.west |- {$(db.south)!0.5!(scr.north)$});
+\draw[arr] (scr) -- (exs);
+\draw[arr] (scr) -- (elig);
+\draw[arr] (elig.east) -- (elig.east -| exf.west);
+\draw[arr] (elig) -- (inc);
+
+% --- phase bars
+\coordinate (L) at ($(db.west)+(-0.25,0)$);
+\node[phase, minimum width=1.75cm] at ($(L |- db.north)!0.5!(L |- dup.south)$) {Identification};
+\path let \p1=($(L |- scr.north)$), \p2=($(L |- exf.south)$) in
+  node[phase, minimum width={\y1-\y2}] at ($(\p1)!0.5!(\p2)$) {Screening};
+\node[phase, minimum width=0.75cm] at (L |- inc) {Included};
+\end{tikzpicture}
+\caption{PRISMA 2020 flow diagram of study selection.}
+\label{fig:prisma}
+\end{figure}

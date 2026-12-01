@@ -5,8 +5,11 @@
 \usepackage{algorithmic}
 \usepackage{cite}          % IEEE numeric citations with BibTeX (do NOT load biblatex)
 \usepackage{graphicx}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
 \usepackage{algorithm,algorithmic}
 \usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
 \usetikzlibrary{positioning,arrows.meta,decorations.pathreplacing,calc}
 \usepackage{booktabs,tabularx,array}
 %\usepackage{hyperref}
@@ -18,165 +21,38 @@
 \usepackage{textcomp}
 \def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
     T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
-\markboth{\hskip25pc Praktikum Biomefedizinische Informatik, WiSe 26/27}
+\markboth{\hskip25pc Praktikum Biomefedizinische Informatik}
 {Author \MakeLowercase{\textit{et al.}}: Title}
 \begin{document}
-\title{TITEL}
-\author{Mariem Hadj Kacem,  Lina Sharaf, Juraj Skeljo and Helai Zahelzai}
+\bstctlcite{IEEEexample:BSTcontrol}
+\title{How accurately do ML-methods map symptoms of rare diseases from clinical text to standardized terminologies and what are their
+strengths and limitations? A systematic review}
+\author{Mariem Hadj Kacem, Lina Sharaf, Juraj Skeljo and Helai Zahelzai}
 \maketitle
 
-\begin{abstract}
-Phenotypic information on rare diseases is largely documented in
-unstructured clinical text, which limits its use for diagnosis,
-interoperable data exchange and registry classification. Automated methods
-can map symptoms from free text to standardized terminologies such as the
-Human Phenotype Ontology, but their accuracy has not been systematically
-assessed. This systematic review examines how accurately natural language
-processing methods, including traditional dictionary-based tools, machine
-learning and large language models, map symptoms of rare diseases from
-clinical text to standardized terminologies, and what their strengths and
-limitations are. PubMed was searched on 3 November 2026, and [XX] records
-were screened according to the PRISMA 2020 guidelines. Nineteen studies
-were included, of which nine reported direct accuracy metrics, two
-evaluated the mapping indirectly and eight assessed only its downstream
-utility. Reported F1-scores ranged from [XX] to [XX]. The highest values
-were achieved by large language models whose output was constrained by the
-ontology, whereas models that generated identifiers directly produced many
-invalid codes. Performance was consistently lower on real clinical
-documents and non-English texts than on published case reports and
-benchmark corpora. Common sources of error were mismatches in granularity,
-missing synonyms and context such as negation. Evidence remains limited by
-small, single-centre datasets and heterogeneous evaluation. Future studies
-should evaluate mapping on real-world, multilingual clinical data against
-transparent reference standards.
-\end{abstract}
+\input{abstract}
+
 
 \begin{IEEEkeywords}
 Clinical text, concept normalization, Human Phenotype Ontology, large
 language models, natural language processing, rare diseases, systematic
 review
 \end{IEEEkeywords}
-
-\section{Introduction}
-\label{sec:introduction}
-\subsection{Rare Diseases and the Diagnostic Odyssey}
-In the European Union, a disease is considered rare when it affects no more
-than five in 10,000 people~\cite{RareDiseasesPublic}. More than 6,000 rare
-diseases are known, together affecting an estimated 263 to 446 million people
-worldwide; about 72\,\% are genetic and about 70\,\% begin in
-childhood~\cite{nguengangwakapEstimatingCumulativePoint2020}. Patients often
-wait several years for a correct diagnosis, a process commonly described as
-the diagnostic odyssey~\cite{fayeTimeDiagnosisDeterminants2024}. Much of this
-delay arises before a rare disease is even suspected, although typical
-features are often already documented in the health
-records~\cite{tinkerrjDriversDiagnosticDelay2026}. Accurate capture of a
-patient's phenotype is therefore a central prerequisite for diagnosis,
-research and care.
-
-\subsection{Phenotypic Information in Clinical Free Text}
-Much of this information is documented only in unstructured clinical texts
-such as physician letters and discharge
-summaries~\cite{garcelonnNextGenerationPhenotyping2018}, which use varying
-expressions and abbreviations and contain negated findings or family
-history. Structured codes capture it incompletely: ICD contains specific
-codes for only a small fraction of rare
-diseases~\cite{aymeRareDiseasesICD112015}, and automated ICD coding performs
-poorly for infrequent codes~\cite{catlingAutomatedClinicalCoding2018}.
-
-\subsection{Standardized Terminologies, Interoperability and Registries}
-To be exchanged and reused, phenotypic information must be expressed in
-standardized terminologies. The Human Phenotype Ontology (HPO) has become the
-de facto standard for describing rare disease
-phenotypes~\cite{garganoHumanPhenotypeOntology2024} and, together with the
-GA4GH Phenopacket Schema, enables interoperable case
-descriptions~\cite{danisdCorpusGA4GHPhenopackets2025}. At the disease level,
-ORPHAcodes identify rare diseases more precisely than
-ICD~\cite{Orphanet,zochTransitionDatabaseRare2024}. Registries are central to
-rare disease research~\cite{EuropeanPlatformRare}, but building them and
-coding health record data by hand is slow and
-resource-intensive~\cite{shenlMSeqDRPMDVRExpertCurated2026,paolidOpportunitiesChallengesAutomated2026}.
-Routine clinical data could complement them, as pursued by the German Medical
-Informatics Initiative~\cite{schepersMedizininformatikInitiativeUndSeltene2022},
-and support data discovery and
-exchange~\cite{braunIncreasedDiscoverabilityRare2025,liuOARDOpenAnnotations2022}.
-The quality of such data depends directly on how accurately free text is
-mapped to the target terminology.
-
-\subsection{State of the Art in Automated Phenotype Mapping}
-Manual annotation is time-consuming and varies between
-annotators~\cite{nixonTermviewerWebApplication2022a}, which has motivated
-automated natural language processing (NLP)
-methods~\cite{kerslootNaturalLanguageProcessing2020}. Most combine the
-recognition of a phenotype mention with its normalization to a concept
-identifier. Early tools such as EHR-Phenolyzer and ClinPhen relied on
-dictionaries~\cite{sonjhDeepPhenotypingElectronic2018,deisserothcaClinPhenExtractsPrioritizes2019a},
-later approaches on machine learning and transformer models such as
-BERT~\cite{luolPhenoTaggerHybridMethod2021a,fengyPhenoBERTCombinedDeep2023},
-and most recently on large language models
-(LLMs)~\cite{amorimArtificialIntelligenceRare2025}.
-
-\subsection{Open Challenges}
-Clinical descriptions often do not match terminology labels, synonyms are
-missing~\cite{taboadamNewSynonymsubstitutionMethod2017}, and descriptions may
-be more specific or more general than the available concepts. Coverage is
-uneven across languages: about 71\,\% of UMLS terms are
-English~\cite{chenMappingChineseMedical2023}. LLMs extract concepts well but
-map terms to ontology identifiers poorly, because these are arbitrary
-codes~\cite{pericharlasMemorizationGeneralizationFinetuning2026}; ChatGPT-3.5,
-for example, identified the correct HPO identifier for only about 20\,\% of
-terms~\cite{wangaFinetuningLargeLanguage2024}. Finally, results are hard to
-compare, because studies evaluate mention detection, concept normalization or
-downstream diagnosis on different datasets and terminologies.
-
-\subsection{Related Reviews and Research Gap}
-Kersloot et al.\ reviewed NLP methods for mapping clinical text to ontology
-concepts, but without a focus on rare diseases and before the advent of
-LLMs~\cite{kerslootNaturalLanguageProcessing2020}. Recent reviews examined
-automated ICD coding with LLMs~\cite{gershonAutomaticICDCoding2025} or NLP
-approaches for phenotyping and diagnosing rare diseases, focusing on
-diagnostic utility rather than on mapping
-accuracy~\cite{kimsApplyingNaturalLanguage2026}. To our knowledge, no review
-has systematically assessed how accurately NLP methods map symptoms of rare
-diseases from clinical text to standardized terminologies.
-
-\subsection{Objective}
-This systematic review therefore addresses the following question:
-\emph{How accurately do ML methods, including traditional NLP, machine
-learning and LLM-based approaches, map symptoms of rare diseases from
-clinical text to standardized terminologies, and what are their strengths
-and limitations?} Machine learning is understood broadly and includes early
-approaches such as conditional random fields and convolutional or recurrent
-neural networks.nn
-% ============================================================
-% Background (Draft) – Free-Text Symptom Mapping in Rare Diseases
-% Citations: keys refer to background.bib; entries marked TODO
-% still need complete metadata.
-% ============================================================
- 
-
-
+\input{introduction}
 \input{methods}
-
-
-\input{results_draft}
+%\input{results_draft}
 
 Gap in research: No OrphaCode mapping studies, only HPO. Most studies evaluate mapping accuracy, but some only downstream utility. Most studies use English text; a few use French or Chinese. Most studies use EHR notes; some use case reports or PubMed abstracts. Most studies use HPO; a few use UMLS, Orphanet or OMIM. Most studies report precision/recall/F1; a few report indirect measures such as expert rating or downstream performance.
-\input{table1}
-\input{table3}
-\input{fig_pipeline}
-\input{fig_methods}
 
-\subsection{Study characteristics}
-Nineteen studies were included (Table~\ref{tab:characteristics}). Eleven
-evaluated the accuracy of mapping clinical text to standardized
-terminologies, and eight assessed only the downstream or clinical utility
-of automatically extracted phenotypes.
+\input{results_full copy 4}
 
-
-
-\section{Discussion}
-\label{sec:discussion}
-
+%\input{table1}
+%\input{fig_f1}
+%\input{table3}
+%\input{fig_prisma}
+%\input{fig_pipeline}
+%\input{fig_methods}
+%\input{results_accuracy}
 
 
 \section{Conclusion}
@@ -194,21 +70,19 @@ Appendixes, if needed, appear before the acknowledgment.
 
 \section*{Acknowledgment}
 
-The preferred spelling of the word ``acknowledgment'' in American English is 
-without an ``e'' after the ``g.'' Use the singular heading even if you have 
-many acknowledgments. Avoid expressions such as ``One of us (S.B.A.) would 
-like to thank $\ldots$ .'' Instead, write ``F. A. Author thanks $\ldots$ .'' In most 
-cases, sponsor and financial support acknowledgments are placed in the 
-unnumbered footnote on the first page, not here.
+The authors used Claude (Anthropic) and ChatGPT (OpenAI) for language revision and 
+to generate the LaTeX code for tables and figures.
+All AI-generated content was carefully reviewed and the authors take full responsibility
+for this article.
 
 % ieeecolor.cls erzeugt beim Literaturverzeichnis einen fehlerhaften
 % Inhaltsverzeichnis-Eintrag -> hier deaktiviert (Paper hat kein TOC)
 \begingroup
 \renewcommand{\addcontentsline}[3]{}
 \bibliographystyle{IEEEtran}
-\bibliography{PBMI}
+\bibliography{PBMI,IEEEcontrol}
 \endgroup
 \clearpage
 \appendices
-\input{appendix}
+\input{appendix copy}
 \end{document}

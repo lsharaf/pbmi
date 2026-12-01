@@ -8,52 +8,55 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: PBMI.bib
-Warning--I didn't find a database entry for "weissenbacherAutomaticGeneticPhenotype2025"
+Database file #2: IEEEcontrol.bib
+Warning--I didn't find a database entry for "pagePRISMA2020Statement2021"
+Warning--I didn't find a database entry for "covidence2026"
 Warning--I didn't find a database entry for "magielskiClinicalGeneticSpectrum2025"
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+** IEEEtran BST control entry "IEEEexample:BSTcontrol" detected.
 
 Done.
-You've used 38 entries,
+You've used 49 entries,
             4087 wiz_defined-function locations,
-            1082 strings with 24086 characters,
-and the built_in function-call counts, 41794 in all, are:
-= -- 2995
-> -- 2063
-< -- 252
-+ -- 1059
-- -- 467
-* -- 2123
-:= -- 5509
-add.period$ -- 76
-call.type$ -- 38
-change.case$ -- 38
-chr.to.int$ -- 471
-cite$ -- 38
-duplicate$ -- 2966
-empty$ -- 2841
-format.name$ -- 502
-if$ -- 9809
+            1151 strings with 28983 characters,
+and the built_in function-call counts, 36648 in all, are:
+= -- 3292
+> -- 720
+< -- 304
++ -- 402
+- -- 129
+* -- 1720
+:= -- 5617
+add.period$ -- 97
+call.type$ -- 49
+change.case$ -- 51
+chr.to.int$ -- 559
+cite$ -- 49
+duplicate$ -- 2850
+empty$ -- 2660
+format.name$ -- 173
+if$ -- 8568
 int.to.chr$ -- 0
-int.to.str$ -- 38
-missing$ -- 722
-newline$ -- 137
-num.names$ -- 35
-pop$ -- 1787
+int.to.str$ -- 48
+missing$ -- 450
+newline$ -- 167
+num.names$ -- 47
+pop$ -- 761
 preamble$ -- 1
 purify$ -- 0
-quote$ -- 2
-skip$ -- 3121
+quote$ -- 4
+skip$ -- 3035
 stack$ -- 0
-substring$ -- 1315
-swap$ -- 2679
-text.length$ -- 95
+substring$ -- 1561
+swap$ -- 2437
+text.length$ -- 121
 text.prefix$ -- 0
-top$ -- 5
-type$ -- 38
+top$ -- 6
+type$ -- 49
 warning$ -- 0
-while$ -- 118
-width$ -- 40
-write$ -- 414
-(There were 2 warnings)
+while$ -- 151
+width$ -- 50
+write$ -- 520
+(There were 3 warnings)

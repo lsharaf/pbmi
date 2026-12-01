@@ -1,0 +1,29 @@
+% ------------------------------------------------------------
+% TABLE III
+% ------------------------------------------------------------
+\begin{table*}[!t]
+\centering
+\caption{Reference standards, evaluation criteria and within-study comparators}
+\label{tab:reference}
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.3cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Study} & \textbf{Reference annotation} & \textbf{Scoring / what is evaluated} & \textbf{Comparator and interpretation} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & Clinicians' HPO findings recorded independently of the narrative text & Exact HPO matching, micro-averaged & BioLarK F1 0.239. UDP reference findings may not appear verbatim in the text \\
+Liu 2019 & Clinician-annotated HPO gold standard; NYP/CUIMC annotations adjudicated by consensus & Document-level exact concept match; generic concepts (not necessarily patient-specific) & Best rule-based combination: union F1 0.634 (NYP/CUIMC), majority vote 0.642 (Mayo) and 0.719 (PubMed); best single system 0.615 (Mayo, cTAKES), 0.694 (PubMed, MetaMapLite) \\
+Groza 2024 & BIOC-GS annotated reference corpus & HPO concept recognition at mention or document level; span boundaries not evaluated & BIOC-GS PhenoTagger mention F1 0.61; GPT-4 prompt 7 received the gold-standard concept inventory as in-context help \\
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & Annotated ID-68 corpus of clinical notes & Phenotype recognition on the validation corpus & PhenoBERT F1 0.854 \\
+Yang 2025 (RDguru) & 102 manually annotated case descriptions: 1,018 present and 97 absent HPO phenotypes & Present-phenotype annotation only & Dictionary-based NCBO + FastContext: P 0.77, R 0.68, F1 0.73; Doc2HPO F1 0.66. The deep Q-network is used only for downstream diagnosis \\
+Weissenbacher 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025a} & Expert-annotated CHOP examination observations; 890 double-annotated, agreement F1 0.844 & Normalization only: exact HPO ID; 966 true test observations plus 2,427 decoys & PhenoTagger baseline F1 0.633. The top system used ChatGPT term generation followed by stem matching \\
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & 112 published cases, manually assigned HPO terms with expert consensus & Case-averaged P, R and F1 & FastHPOCR F1 0.49, Doc2HPO 0.47, ClinPhen 0.45 in the same cohort. Not real-world EHRs \\
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & Real EHRs: HPO labels from consensus of three clinical experts; external cases reuse the dataset of Garcia et al. & Predicted HPO-ID sets compared with expert reference (end-to-end extraction and mapping) & ClinPhen F1 0.50 on EHRs; external dataset not independent of Garcia 2025 \\
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & 109 EHR records with manually annotated phenotypes; annotation agreement not documented & Micro F1: overall concept recognition; NEN F1: normalization only & PhenoPro baseline micro F1 0.114; a PhenoPro + BioMedical-CBERT variant reached NEN F1 0.210, exceeding the selected system (0.154) \\
+\bottomrule
+\end{tabularx}
+\end{table*}

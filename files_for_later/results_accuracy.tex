@@ -1,0 +1,120 @@
+% ============================================================
+% Results: Accuracy of mapping (text + Table II + Table III)
+% Requires in preamble: \usepackage{booktabs,tabularx,array}
+% ============================================================
+
+\subsection{Accuracy of Mapping}
+Nine of the eleven studies evaluating phenotype mapping reported precision,
+recall or F1-scores for phenotype recognition or normalization
+(Table~\ref{tab:accuracy}). The results are presented separately for each
+evaluation dataset and metric level, as several studies evaluated multiple
+datasets or used different scoring approaches. These included mention-level
+and document-level recognition, case-averaged HPO assignment and
+normalization-specific evaluation. Since the studies differed in their
+evaluation tasks, reference standards and matching criteria, the reported
+performance values were summarized descriptively rather than pooled into a
+single estimate.
+
+Table~\ref{tab:reference} provides additional information on the reference
+standards, evaluation criteria and comparison methods used in these studies.
+The reference annotations were established differently across datasets,
+which affects the interpretation of the reported scores. For example, the
+HPO findings used as reference for the clinical reports in Arbabi et al.\
+were not necessarily documented explicitly in the
+text~\cite{arbabiIdentifyingClinicalTerms2019}. Garcia et al.\ evaluated
+automatically assigned HPO terms against manually annotated reference terms
+from published case reports~\cite{garciaImprovingAutomatedDeep2025}. The
+external evaluation dataset used by Cai et al.\ was based on the dataset of
+Garcia et al.~\cite{garciaImprovingAutomatedDeep2025,caiBridgingClinicalNarratives2026},
+so these results do not represent fully independent evidence. Comparisons
+with baseline methods were therefore interpreted within the respective study
+settings rather than used to establish a general ranking of methods.
+
+% ------------------------------------------------------------
+% TABLE II
+% ------------------------------------------------------------
+\begin{table*}[!t]
+\centering
+\caption{Reported performance of phenotype recognition and HPO mapping}
+\label{tab:accuracy}
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}
+                              >{\raggedright\arraybackslash}p{3.6cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedleft\arraybackslash}p{1.0cm}
+                              >{\raggedleft\arraybackslash}p{1.0cm}
+                              >{\raggedleft\arraybackslash}p{1.0cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Evaluation set} & \textbf{Model / evaluation level} & \textbf{P} & \textbf{R} & \textbf{F1} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & UDP, 39 clinical reports & NCR; exact HPO, micro & 0.245 & 0.272 & 0.258 \\
+ & PubMed, 188 abstracts & NCR; exact HPO, micro & 0.803 & 0.624 & 0.702 \\
+\addlinespace
+Liu 2019 & NYP/CUIMC, 40 notes & Union ensemble; generic, exact, document & 0.701 & 0.580 & 0.634 \\
+ & Mayo, 10 notes & Majority vote; generic, exact, document & 0.745 & 0.565 & 0.642 \\
+ & PubMed, 50 abstracts & Majority vote; generic, exact, document & 0.761 & 0.681 & 0.719 \\
+\addlinespace
+Groza 2024 & BIOC-GS, 454 entries & GPT-4, prompt 7; mention & 0.770 & 0.640 & 0.700 \\
+ & BIOC-GS, 454 entries & GPT-4, prompt 7; document & 0.780 & 0.730 & 0.750 \\
+\addlinespace
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & BioLarkGSC+, validation & PhenoGPT (GPT-J); benchmark & 0.809 & 0.857 & 0.832 \\
+ & ID-68, validation & PhenoBCBERT; benchmark & 0.912 & 0.923 & 0.872$^{\dagger}$ \\
+\addlinespace
+Yang 2025 (RDguru) & 102 case descriptions & NCBO Annotator + FastContext; present HPO & 0.770 & 0.680 & 0.730 \\
+\addlinespace
+Weissenbacher 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025} & CHOP, 966 test observations & Best system (Soysal/Roberts); HPO normalization & 0.842 & 0.799 & 0.820 \\
+\addlinespace
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & CSC, 112 case reports & RAG-HPO + LLaMA-3.1 70B; case mean & 0.810 & 0.760 & 0.780 \\
+\addlinespace
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & 101 real-world EHR records & LEAP (L6FT, GPT); end-to-end & 0.720 & -- & 0.720 \\
+ & 116 external case reports & LEAP (L12FT, GPT); end-to-end & 0.780 & 0.660 & 0.710 \\
+\addlinespace
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & 109 Chinese EHR records & PhenoRareAI-CHPONER; micro, overall & -- & -- & 0.274 \\
+ & 109 Chinese EHR records & PhenoRareAI-CHPONER; normalization (NEN) & -- & 0.268 & 0.154 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize
+P = precision; R = recall; -- = not reported. CHOP = Children's Hospital of
+Philadelphia; CSC = case study cohort; NCR = Neural Concept Recognizer; NEN =
+named entity normalization; NYP/CUIMC = NewYork-Presbyterian/Columbia
+University Irving Medical Center; UDP = Undiagnosed Diseases Program.
+$^{\dagger}$Yang 2024, ID-68: the original article reports P = 0.912,
+R = 0.923 and F1 = 0.872. These values do not match the harmonic mean of
+precision and recall (0.917); the published values are retained.
+\end{minipage}
+\end{table*}
+
+% ------------------------------------------------------------
+% TABLE III
+% ------------------------------------------------------------
+\begin{table*}[!t]
+\centering
+\caption{Reference standards, evaluation criteria and within-study comparators}
+\label{tab:reference}
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.3cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Study} & \textbf{Reference annotation} & \textbf{Scoring / what is evaluated} & \textbf{Comparator and interpretation} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & PubMed: expert-annotated HPO mentions; UDP: clinicians' HPO findings recorded independently of the narrative text & Exact HPO matching, micro-averaged; separate results per corpus & BioLarK: F1 0.683 (PubMed), 0.239 (UDP). UDP reference findings may not appear verbatim in the text \\
+Liu 2019 & Clinician-annotated HPO gold standard; NYP/CUIMC annotations adjudicated by consensus & Document-level exact concept match; generic concepts (not necessarily patient-specific) & Next-best F1 on the same dataset: 0.632 (NYP/CUIMC, ML ensemble), 0.615 (Mayo, cTAKES), 0.696 (PubMed, ML ensemble) \\
+Groza 2024 & HPO-GS and BIOC-GS annotated reference corpora & HPO concept recognition at mention or document level; span boundaries not evaluated & BIOC-GS PhenoTagger mention F1 0.61; GPT-4 prompt 7 received the gold-standard concept inventory as in-context help \\
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & Annotated BioLarkGSC+ and ID-68 benchmark corpora & Phenotype recognition on two validation corpora & BioLarkGSC+: PhenoRerank F1 0.770; ID-68: PhenoBERT F1 0.854 \\
+Yang 2025 (RDguru) & 102 manually annotated case descriptions: 1,018 present and 97 absent HPO phenotypes & Present-phenotype annotation only & Doc2HPO F1 0.66. NCBO + FastContext is dictionary-based; the deep Q-network is used only for downstream diagnosis \\
+Weissenbacher 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025} & Expert-annotated CHOP examination observations; 890 double-annotated, agreement F1 0.844 & Normalization only: exact HPO ID; 966 true test observations plus 2,427 decoys & PhenoTagger baseline F1 0.633. The top system used ChatGPT term generation followed by stem matching \\
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & 112 published cases, manually assigned HPO terms with expert consensus & Case-averaged P, R and F1 & FastHPOCR F1 0.49, Doc2HPO 0.47, ClinPhen 0.45 in the same cohort. Not real-world EHRs \\
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & Real EHRs: HPO labels from consensus of three clinical experts; external cases reuse the dataset of Garcia et al. & Predicted HPO-ID sets compared with expert reference (end-to-end extraction and mapping) & ClinPhen F1 0.50 on EHRs; external dataset not independent of Garcia 2025 \\
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & 109 EHR records with manually annotated phenotypes; annotation agreement not documented & Micro F1: overall concept recognition; NEN F1: normalization only & PhenoPro baseline micro F1 0.114; a PhenoPro + BioMedical-CBERT variant reached NEN F1 0.210, exceeding the selected system (0.154) \\
+\bottomrule
+\end{tabularx}
+\end{table*}

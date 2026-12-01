@@ -1,0 +1,46 @@
+% Table V: strengths and limitations per method family (synthesis)
+\begin{table*}[!t]
+\caption{Strengths and Limitations of the Method Families as Reported in the Included Studies}
+\label{tab:synthesis}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}
+  >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X
+  >{\raggedright\arraybackslash}X@{}}
+\toprule
+Method family & Strengths & Limitations & Practical aspects \\
+\midrule
+Hybrid (dictionary + ML component)
+ & High precision; only valid concept IDs; transparent; little training data needed
+ & Low recall for non-canonical phrasings and missing synonyms; dictionaries
+   are language- and institution-specific
+ & Transparent; lexicon enrichment requires manual normalization \\
+\addlinespace
+Early ML (CRF, CNN, RNN)
+ & Higher recall; recognizes paraphrases
+ & Mostly needs annotated training data; lower precision; large drop on clinical
+   text
+ & NCR: no annotated corpus needed; open source; integrated into a
+   clinical tool \\
+\addlinespace
+Transformers (fine-tuned BERT)
+ & Highest F1 overall (clinical notes)
+ & Needs annotated training data; evaluated on a single annotated corpus
+ & Lower computing demands than GPT models; limited input length \\
+\addlinespace
+LLM, direct
+ & No task-specific training; flexible input
+ & Invalid or incorrect HPO IDs; lowest F1 among LLM approaches
+ & High costs; non-deterministic output; low reproducibility \\
+\addlinespace
+LLM + ontology grounding
+ & Highest F1 on clinical text; only valid IDs
+ & Selection of overly general (parent) terms; few evaluations on
+   non-English EHRs
+ & Local open-source models possible (privacy); depends on retrieval
+   database; slower processing \\
+\bottomrule
+\end{tabularx}
+\end{table*}

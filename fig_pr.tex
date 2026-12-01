@@ -1,0 +1,89 @@
+% ============================================================
+% Figure: Precision vs. recall of the ML-based methods (replaces fig_f1)
+% Requires in preamble: \usepackage{pgfplots}\pgfplotsset{compat=1.17}
+% ============================================================
+\definecolor{prHyb}{HTML}{4A5560}
+\definecolor{prEML}{HTML}{6B8EAD}
+\definecolor{prTrf}{HTML}{1F3A5F}
+\definecolor{prLLD}{HTML}{B07A10}
+\definecolor{prLLG}{HTML}{2E7D6B}
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.95\columnwidth, height=0.9\columnwidth,
+  xmin=0.2, xmax=1.0, ymin=0.2, ymax=1.0,
+  xlabel={Recall}, ylabel={Precision},
+  xtick={0.2,0.4,0.6,0.8,1.0}, ytick={0.2,0.4,0.6,0.8,1.0},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  axis line style={draw=black!60}, tick style={draw=black!60},
+  legend style={font=\scriptsize, at={(0.5,-0.15)}, anchor=north, legend columns=2, column sep=6pt,
+                draw=none,
+                row sep=-1pt},
+  legend cell align=left,
+  clip=true,
+]
+% ---------- F1 isolines: P = F*R/(2R - F) ----------
+\foreach \F in {0.3,0.5,0.7,0.9}{
+  \addplot[black!25, thin, dashed, domain={\F/2+0.012}:1.0, samples=120,
+          restrict y to domain=0:1.05, forget plot]
+    {\F*x/(2*x-\F)};
+}
+\begin{scope}[every node/.style={font=\tiny, text=black!50, anchor=north east, inner sep=1pt}]
+\node[anchor=south east] at (axis cs:0.995,0.334) {F1\,=\,0.5};
+\node[anchor=south east] at (axis cs:0.995,0.539) {0.7};
+\node[anchor=south east] at (axis cs:0.995,0.819) {0.9};
+\end{scope}
+
+% ---------- data: x = recall, y = precision ----------
+% marker: circle = clinical text, triangle = published case reports
+\addplot[only marks, mark=*, mark size=2.3pt, color=prHyb]
+  coordinates {(0.519,0.812) (0.461,0.701)};
+\addlegendentry{Hybrid (dictionary + ML)}
+\addplot[only marks, mark=*, mark size=2.3pt, color=prEML]
+  coordinates {(0.272,0.245)};
+\addlegendentry{Early ML}
+\addplot[only marks, mark=*, mark size=2.3pt, color=prTrf]
+  coordinates {(0.923,0.912)};
+\addlegendentry{Transformer}
+\addplot[only marks, mark=*, mark size=2.3pt, color=prLLD]
+  coordinates {(0.640,0.770)};
+\addlegendentry{LLM, direct}
+\addplot[only marks, mark=*, mark size=2.3pt, color=prLLG]
+  coordinates {(0.799,0.842)};
+\addlegendentry{LLM + ontology grounding}
+% published case reports (triangles), same colours
+\addplot[only marks, mark=triangle*, mark size=2.8pt, color=prHyb, forget plot]
+  coordinates {(0.620,0.800)};
+\addplot[only marks, mark=triangle*, mark size=2.8pt, color=prEML, forget plot]
+  coordinates {(0.700,0.450)};
+\addplot[only marks, mark=triangle*, mark size=2.8pt, color=prLLG, forget plot]
+  coordinates {(0.760,0.810) (0.660,0.780)};
+
+% ---------- point numbers (see caption) ----------
+\begin{scope}[every node/.style={font=\tiny\bfseries, inner sep=1pt}]
+\node[anchor=west]  at (axis cs:0.280,0.245) {1};
+\node[anchor=south] at (axis cs:0.519,0.820) {2};
+\node[anchor=north] at (axis cs:0.461,0.692) {3};
+\node[anchor=east]  at (axis cs:0.610,0.800) {4};
+\node[anchor=west]  at (axis cs:0.710,0.450) {5};
+\node[anchor=north] at (axis cs:0.640,0.760) {6};
+\node[anchor=east]  at (axis cs:0.912,0.912) {7};
+\node[anchor=south] at (axis cs:0.799,0.851) {8};
+\node[anchor=north] at (axis cs:0.760,0.798) {9};
+\node[anchor=west]  at (axis cs:0.670,0.780) {10};
+\end{scope}
+\end{axis}
+\end{tikzpicture}
+\caption{Precision and recall of the main ML-based model in each study with
+direct accuracy metrics; circles: clinical text, triangles: published case
+reports. Dashed lines connect points of equal F1. 1~Arbabi 2019 (UDP);
+2,~3~Liu 2019 (NYP/CUIMC, Mayo); 4~Liu 2019 (case report abstracts);
+5~RDguru (NCR); 6~Groza 2024 (GPT-4, mention level); 7~Yang 2024 (ID-68);
+8~Weissenbacher 2025; 9~Garcia 2025; 10~Cai 2026 (case reports). Not shown
+because precision or recall was not reported: Cai 2026 (EHR records, F1
+0.72) and Zhai 2026 (F1 0.27; normalization 0.15). Values are not directly
+comparable, as studies differ in task, evaluation level and matching
+criteria.}
+\label{fig:pr}
+\end{figure}

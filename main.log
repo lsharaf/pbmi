@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.1.17)  26 NOV 2026 20:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.1.17)  1 DEC 2026 22:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -219,24 +219,12 @@ Package graphics Info: Driver file: pdftex.def on input line 106.
 )
 \Gin@req@height=\dimen162
 \Gin@req@width=\dimen163
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/algorithms/algorithm.sty
-Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating environment
- (/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty
-Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count299
-\float@exts=\toks24
-\float@box=\box56
-\@float@everytoks=\toks25
-\@floatcapt=\box57
-)
-\@float@every@algorithm=\toks26
-\c@algorithm=\count300
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
-\pgfutil@everybye=\toks27
+\pgfutil@everybye=\toks24
 \pgfutil@tempdima=\dimen164
 \pgfutil@tempdimb=\dimen165
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
-\pgfutil@abb=\box58
+\pgfutil@abb=\box56
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/pgf.revision.tex)
 Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
 ))
@@ -244,10 +232,10 @@ Package: pgf 2023-01-15 v3.1.10 (3.1.10)
  (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
 Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks28
-\pgfkeys@temptoks=\toks29
+\pgfkeys@pathtoks=\toks25
+\pgfkeys@temptoks=\toks26
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
-\pgfkeys@tmptoks=\toks30
+\pgfkeys@tmptoks=\toks27
 ))
 \pgf@x=\dimen166
 \pgf@y=\dimen167
@@ -261,14 +249,14 @@ Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
 \pgf@yd=\dimen175
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count301
-\c@pgf@countb=\count302
-\c@pgf@countc=\count303
-\c@pgf@countd=\count304
-\t@pgf@toka=\toks31
-\t@pgf@tokb=\toks32
-\t@pgf@tokc=\toks33
-\pgf@sys@id@count=\count305
+\c@pgf@counta=\count299
+\c@pgf@countb=\count300
+\c@pgf@countc=\count301
+\c@pgf@countd=\count302
+\t@pgf@toka=\toks28
+\t@pgf@tokb=\toks29
+\t@pgf@tokc=\toks30
+\pgf@sys@id@count=\count303
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
 )
@@ -279,8 +267,8 @@ File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
 File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
 ))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfsyssoftpath@smallbuffer@items=\count306
-\pgfsyssoftpath@bigbuffer@items=\count307
+\pgfsyssoftpath@smallbuffer@items=\count304
+\pgfsyssoftpath@bigbuffer@items=\count305
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )) (/usr/local/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
@@ -304,13 +292,13 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
 \pgfmath@dimen=\dimen176
-\pgfmath@count=\count308
-\pgfmath@box=\box59
-\pgfmath@toks=\toks34
-\pgfmath@stack@operand=\toks35
-\pgfmath@stack@operation=\toks36
+\pgfmath@count=\count306
+\pgfmath@box=\box57
+\pgfmath@toks=\toks31
+\pgfmath@stack@operand=\toks32
+\pgfmath@stack@operation=\toks33
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count309
+\c@pgfmathroundto@lastzeros=\count307
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@picminx=\dimen177
@@ -337,10 +325,10 @@ File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@shorten@start@additional=\dimen194
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfpic=\box60
-\pgf@hbox=\box61
-\pgf@layerbox@main=\box62
-\pgf@picture@serial@count=\count310
+\pgfpic=\box58
+\pgf@hbox=\box59
+\pgf@layerbox@main=\box60
+\pgf@picture@serial@count=\count308
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgflinewidth=\dimen195
@@ -361,13 +349,13 @@ File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@max=\dimen256
-\pgf@sys@shading@range@num=\count311
-\pgf@shadingcount=\count312
+\pgf@sys@shading@range@num=\count309
+\pgf@shadingcount=\count310
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfexternal@startupbox=\box63
+\pgfexternal@startupbox=\box61
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
@@ -378,7 +366,7 @@ File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
 File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfnodeparttextbox=\box64
+\pgfnodeparttextbox=\box62
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
@@ -391,13 +379,13 @@ Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
 Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
 \pgffor@iter=\dimen259
 \pgffor@skip=\dimen260
-\pgffor@stack=\toks37
-\pgffor@toks=\toks38
+\pgffor@stack=\toks34
+\pgffor@toks=\toks35
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
 Package: tikz 2023-01-15 v3.1.10 (3.1.10)
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@plot@mark@count=\count313
+\pgf@plot@mark@count=\count311
 \pgfplotmarksize=\dimen261
 )
 \tikz@lastx=\dimen262
@@ -408,21 +396,21 @@ File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \tikz@lastmovetoy=\dimen267
 \tikzleveldistance=\dimen268
 \tikzsiblingdistance=\dimen269
-\tikz@figbox=\box65
-\tikz@figbox@bg=\box66
-\tikz@tempbox=\box67
-\tikz@tempbox@bg=\box68
-\tikztreelevel=\count314
-\tikznumberofchildren=\count315
-\tikznumberofcurrentchild=\count316
-\tikz@fig@count=\count317
+\tikz@figbox=\box63
+\tikz@figbox@bg=\box64
+\tikz@tempbox=\box65
+\tikz@tempbox@bg=\box66
+\tikztreelevel=\count312
+\tikznumberofchildren=\count313
+\tikznumberofcurrentchild=\count314
+\tikz@fig@count=\count315
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfmatrixcurrentrow=\count318
-\pgfmatrixcurrentcolumn=\count319
-\pgf@matrix@numberofcolumns=\count320
+\pgfmatrixcurrentrow=\count316
+\pgfmatrixcurrentcolumn=\count317
+\pgf@matrix@numberofcolumns=\count318
 )
-\tikz@expandcount=\count321
+\tikz@expandcount=\count319
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
@@ -433,151 +421,198 @@ File: pgflibraryarrows.meta.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfarrowlength=\dimen271
 \pgfarrowwidth=\dimen272
 \pgfarrowlinewidth=\dimen273
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathreplacing.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.code.tex
-\pgfdecoratedcompleteddistance=\dimen274
-\pgfdecoratedremainingdistance=\dimen275
-\pgfdecoratedinputsegmentcompleteddistance=\dimen276
-\pgfdecoratedinputsegmentremainingdistance=\dimen277
-\pgf@decorate@distancetomove=\dimen278
-\pgf@decorate@repeatstate=\count322
-\pgfdecorationsegmentamplitude=\dimen279
-\pgfdecorationsegmentlength=\dimen280
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/algorithms/algorithm.sty
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating environment
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count320
+\float@exts=\toks36
+\float@box=\box67
+\@float@everytoks=\toks37
+\@floatcapt=\box68
+)
+\@float@every@algorithm=\toks38
+\c@algorithm=\count321
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgfplots/pgfplots.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex
+\t@pgfplots@toka=\toks39
+\t@pgfplots@tokb=\toks40
+\t@pgfplots@tokc=\toks41
+\pgfplots@tmpa=\dimen274
+\c@pgfplots@coordindex=\count322
+\c@pgfplots@scanlineindex=\count323
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_loader.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex)
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks42
+\t@pgf@tokb=\toks43
+\t@pgf@tokc=\toks44
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructure.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructureext.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count324
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsmatrix.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstableshared.code.tex
+\c@pgfplotstable@counta=\count325
+\t@pgfplotstable@a=\toks45
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsdeque.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.data.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count326
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandler.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.code.tex))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessing.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen275
+\pgfdecoratedremainingdistance=\dimen276
+\pgfdecoratedinputsegmentcompleteddistance=\dimen277
+\pgfdecoratedinputsegmentremainingdistance=\dimen278
+\pgf@decorate@distancetomove=\dimen279
+\pgf@decorate@repeatstate=\count327
+\pgfdecorationsegmentamplitude=\dimen280
+\pgfdecorationsegmentlength=\dimen281
 )
 \tikz@lib@dec@box=\box69
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathreplacing.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
-File: tikzlibrarycalc.code.tex 2023-01-15 v3.1.10 (3.1.10)
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathmorphing.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathmorphing.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathreplacing.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathreplacing.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count328
+\pgfplots@xmin@reg=\dimen282
+\pgfplots@xmax@reg=\dimen283
+\pgfplots@ymin@reg=\dimen284
+\pgfplots@ymax@reg=\dimen285
+\pgfplots@zmin@reg=\dimen286
+\pgfplots@zmax@reg=\dimen287
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex
+File: pgflibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen281
-\lightrulewidth=\dimen282
-\cmidrulewidth=\dimen283
-\belowrulesep=\dimen284
-\belowbottomsep=\dimen285
-\aboverulesep=\dimen286
-\abovetopsep=\dimen287
-\cmidrulesep=\dimen288
-\cmidrulekern=\dimen289
-\defaultaddspace=\dimen290
-\@cmidla=\count323
-\@cmidlb=\count324
-\@aboverulesep=\dimen291
-\@belowrulesep=\dimen292
-\@thisruleclass=\count325
-\@lastruleclass=\count326
-\@thisrulewidth=\dimen293
+\heavyrulewidth=\dimen288
+\lightrulewidth=\dimen289
+\cmidrulewidth=\dimen290
+\belowrulesep=\dimen291
+\belowbottomsep=\dimen292
+\aboverulesep=\dimen293
+\abovetopsep=\dimen294
+\cmidrulesep=\dimen295
+\cmidrulekern=\dimen296
+\defaultaddspace=\dimen297
+\@cmidla=\count329
+\@cmidlb=\count330
+\@aboverulesep=\dimen298
+\@belowrulesep=\dimen299
+\@thisruleclass=\count331
+\@lastruleclass=\count332
+\@thisrulewidth=\dimen300
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
  (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty
 Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
-\col@sep=\dimen294
+\col@sep=\dimen301
 \ar@mcellbox=\box70
-\extrarowheight=\dimen295
-\NC@list=\toks39
+\extrarowheight=\dimen302
+\NC@list=\toks46
 \extratabsurround=\skip62
 \backup@length=\skip63
 \ar@cellbox=\box71
 )
-\TX@col@width=\dimen296
-\TX@old@table=\dimen297
-\TX@old@col=\dimen298
-\TX@target=\dimen299
-\TX@delta=\dimen300
-\TX@cols=\count327
-\TX@ftn=\toks40
+\TX@col@width=\dimen303
+\TX@old@table=\dimen304
+\TX@old@col=\dimen305
+\TX@target=\dimen306
+\TX@delta=\dimen307
+\TX@cols=\count333
+\TX@ftn=\toks47
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
 Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count328
+\etb@tempcnta=\count334
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count329
+\l__color_backend_stack_int=\count335
 \l__pdf_internal_box=\box72
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
  (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count330
-\scratchdimen=\dimen301
+\scratchcounter=\count336
+\scratchdimen=\dimen308
 \scratchbox=\box73
-\nofMPsegments=\count331
-\nofMParguments=\count332
-\everyMPshowfont=\toks41
-\MPscratchCnt=\count333
-\MPscratchDim=\dimen302
-\MPnumerator=\count334
-\makeMPintoPDFobject=\count335
-\everyMPtoPDFconversion=\toks42
+\nofMPsegments=\count337
+\nofMParguments=\count338
+\everyMPshowfont=\toks48
+\MPscratchCnt=\count339
+\MPscratchDim=\dimen309
+\MPnumerator=\count340
+\makeMPintoPDFobject=\count341
+\everyMPtoPDFconversion=\toks49
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Font Info:    Trying to load font information for OT1+phv on input line 26.
- (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/ot1phv.fd
+Package pgfplots notification 'compat/show suggested version=true': you might benefit from \pgfplotsset{compat=1.18} (current compat level: 1.17).
+
+LaTeX Font Info:    Trying to load font information for OT1+phv on input line 31.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/ot1phv.fd
 File: ot1phv.fd 2020/03/25 scalable font definitions for OT1/phv.
 )
-Overfull \hbox (41.56857pt too wide) in paragraph at lines 26--26
+Overfull \hbox (41.56857pt too wide) in paragraph at lines 31--31
  \OT1/phv/m/n/11 Zahelzai[] 
  []
 
 
-Overfull \hbox (41.56857pt too wide) in paragraph at lines 26--26
+Overfull \hbox (41.56857pt too wide) in paragraph at lines 31--31
  \OT1/phv/m/n/11 Zahelzai[] 
  []
 
+(./abstract.tex
 
-Package xcolor Warning: Incompatible color definition on input line 28.
+Package xcolor Warning: Incompatible color definition on input line 1.
 
 LaTeX Font Info:    Font shape `OT1/phv/b/it' in size <9> not available
-(Font)              Font shape `OT1/phv/b/sl' tried instead on input line 28.
+(Font)              Font shape `OT1/phv/b/sl' tried instead on input line 1.
+)
 
-Package xcolor Warning: Incompatible color definition on input line 54.
+Package xcolor Warning: Incompatible color definition on input line 36.
 
+(./introduction.tex
 
-Package xcolor Warning: Incompatible color definition on input line 60.
+Package xcolor Warning: Incompatible color definition on input line 1.
 
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 60.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 1.
 (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
 
-Package xcolor Warning: Incompatible color definition on input line 62.
+Package xcolor Warning: Incompatible color definition on input line 4.
 
 LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <10> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 62.
+(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 4.
 
-Package xcolor Warning: Incompatible color definition on input line 76.
-
-
+Package xcolor Warning: Incompatible color definition on input line 14.
 
 
-Package xcolor Warning: Incompatible color definition on input line 86.
 
 
-Package xcolor Warning: Incompatible color definition on input line 105.
+Package xcolor Warning: Incompatible color definition on input line 25.
 
 
-Package xcolor Warning: Incompatible color definition on input line 118.
+Package xcolor Warning: Incompatible color definition on input line 45.
 
 
-Package xcolor Warning: Incompatible color definition on input line 131.
+Package xcolor Warning: Incompatible color definition on input line 60.
 
 
 
@@ -588,23 +623,23 @@ Package epstopdf Info: Source file: <logo.eps>
 (epstopdf)                    date: 2026-11-12 14:10:24
 (epstopdf)                    size: 4585 bytes
 (epstopdf)             Command: <repstopdf --outfile=logo-eps-converted-to.pdf logo.eps>
-(epstopdf)             \includegraphics on input line 141.
+(epstopdf)             \includegraphics on input line 77.
 Package epstopdf Info: Output file is already uptodate.
 <logo-eps-converted-to.pdf, id=4, 55.20625pt x 34.1275pt>
 File: logo-eps-converted-to.pdf Graphic file (type pdf)
 <use logo-eps-converted-to.pdf>
-Package pdftex.def Info: logo-eps-converted-to.pdf  used on input line 141.
+Package pdftex.def Info: logo-eps-converted-to.pdf  used on input line 77.
 (pdftex.def)             Requested size: 35.88362pt x 22.18259pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 141.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 77.
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 141.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 77.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 
-Package xcolor Warning: Incompatible color definition on input line 141.
+Package xcolor Warning: Incompatible color definition on input line 77.
 
 
 Overfull \hbox (295.0pt too wide) has occurred while \output is active
@@ -624,136 +659,237 @@ Overfull \vbox (18.18259pt too high) has occurred while \output is active []
 
  <./logo-eps-converted-to.pdf>]
 
-Package xcolor Warning: Incompatible color definition on input line 142.
+Package xcolor Warning: Incompatible color definition on input line 78.
 
 
-Package xcolor Warning: Incompatible color definition on input line 158.
+Package xcolor Warning: Incompatible color definition on input line 89.
 
-(./results_draft.tex
+) (./methods.tex
 
-Package xcolor Warning: Incompatible color definition on input line 8.
-
-
-Package xcolor Warning: Incompatible color definition on input line 11.
+Package xcolor Warning: Incompatible color definition on input line 1.
 
 
-LaTeX Warning: Reference `fig:prisma' on page 2 undefined on input line 19.
+Package xcolor Warning: Incompatible color definition on input line 4.
 
 
-Package xcolor Warning: Incompatible color definition on input line 21.
+LaTeX Warning: Citation `pagePRISMA2020Statement2021' on page 2 undefined on input line 5.
 
 
+LaTeX Warning: Citation `covidence2026' on page 2 undefined on input line 5.
 
 
-Package xcolor Warning: Incompatible color definition on input line 53.
-
-
-LaTeX Warning: Reference `tab:accuracy' on page 2 undefined on input line 54.
-
-
-Package xcolor Warning: Incompatible color definition on input line 61.
-
-LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <9> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 61.
-
-Package xcolor Warning: Incompatible color definition on input line 77.
-
-
-LaTeX Warning: Citation `weissenbacherAutomaticGeneticPhenotype2025' on page 2 undefined on input line 83.
+Package xcolor Warning: Incompatible color definition on input line 9.
 
 
 
 
-Package xcolor Warning: Incompatible color definition on input line 102.
-
-[2]
-
-Package xcolor Warning: Incompatible color definition on input line 103.
+Package xcolor Warning: Incompatible color definition on input line 58.
 
 
-Package xcolor Warning: Incompatible color definition on input line 116.
 
 
-LaTeX Warning: Citation `magielskiClinicalGeneticSpectrum2025' on page 3 undefined on input line 133.
+Package xcolor Warning: Incompatible color definition on input line 74.
+
+[2]) (./results_full copy 4.tex
+
+Package xcolor Warning: Incompatible color definition on input line 1.
 
 
-Package xcolor Warning: Incompatible color definition on input line 135.
+Package xcolor Warning: Incompatible color definition on input line 5.
 
 
-LaTeX Warning: Reference `tab:errors' on page 3 undefined on input line 137.
-
-
-LaTeX Warning: Citation `weissenbacherAutomaticGeneticPhenotype2025' on page 3 undefined on input line 144.
-
-
-LaTeX Warning: Citation `weissenbacherAutomaticGeneticPhenotype2025' on page 3 undefined on input line 151.
-
-
-Package xcolor Warning: Incompatible color definition on input line 153.
-
-
-LaTeX Warning: Reference `fig:rob' on page 3 undefined on input line 159.
-
-)
-
-(./table1.tex
-\width=\dimen303
-
-
-Package xcolor Warning: Incompatible color definition on input line 7.
-
-
-LaTeX Warning: Citation `weissenbacherAutomaticGeneticPhenotype2025' on page 3 undefined on input line 49.
-
-) (./table3.tex
-\width=\dimen304
-
-
-Package xcolor Warning: Incompatible color definition on input line 7.
-
-
-LaTeX Warning: Citation `magielskiClinicalGeneticSpectrum2025' on page 3 undefined on input line 38.
-
-) (./fig_pipeline.tex
-Overfull \hbox (1.96278pt too wide) in paragraph at lines 19--19
- []\OT1/phv/m/n/7 normalization 
+Underfull \hbox (badness 1546) in paragraph at lines 7--15
+[]\OT1/ptm/m/n/10 The PubMed search, fi-nal-ized on 3 Novem-ber 2026,
  []
 
-LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <5> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 28.
+
+
+(./fig_prisma.tex
 
 Package xcolor Warning: Incompatible color definition on input line 53.
-
-LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <8> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 53.
-
-Package xcolor Warning: Incompatible color definition on input line 53.
-
-) (./fig_methods.tex
-LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <7> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 27.
-
-
-Package xcolor Warning: Incompatible color definition on input line 90.
-
-
-Package xcolor Warning: Incompatible color definition on input line 90.
 
 )
 
-Package xcolor Warning: Incompatible color definition on input line 170.
+Package xcolor Warning: Incompatible color definition on input line 34.
 
 
-Package xcolor Warning: Incompatible color definition on input line 178.
+
+LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <7> not available
+(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 42.
+
+Package xcolor Warning: Incompatible color definition on input line 42.
+
+[3] (./fig_sample.tex
+Package pgfplots info on input line 23: Using 'lua backend=false' for axis: xmode=log unsupported (yet).
 
 
-Package xcolor Warning: Incompatible color definition on input line 183.
+Package xcolor Warning: Incompatible color definition on input line 47.
 
 
-Package xcolor Warning: Incompatible color definition on input line 193.
+Package xcolor Warning: Incompatible color definition on input line 47.
+
+) (./table1.tex
+\width=\dimen310
 
 
-Package xcolor Warning: Incompatible color definition on input line 196.
+Package xcolor Warning: Incompatible color definition on input line 7.
+
+)
+
+Package xcolor Warning: Incompatible color definition on input line 65.
+
+(./fig_methods.tex
+
+Package xcolor Warning: Incompatible color definition on input line 96.
+
+
+Package xcolor Warning: Incompatible color definition on input line 96.
+
+)
+
+Package xcolor Warning: Incompatible color definition on input line 74.
+
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 106.
+
+LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <9> not available
+(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 106.
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 117.
+
+[4
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+]
+
+Package xcolor Warning: Incompatible color definition on input line 119.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 149.
+
+[5]
+
+Package xcolor Warning: Incompatible color definition on input line 151.
+
+
+Package xcolor Warning: Incompatible color definition on input line 167.
+
+(./table2_accuracy.tex
+\width=\dimen311
+
+
+Package xcolor Warning: Incompatible color definition on input line 9.
+
+) (./fig_f1.tex
+
+Package xcolor Warning: Incompatible color definition on input line 67.
+
+
+Package xcolor Warning: Incompatible color definition on input line 67.
+
+)
+
+
+Package xcolor Warning: Incompatible color definition on input line 192.
+
+(./table3_reference.tex
+\width=\dimen312
+
+
+Package xcolor Warning: Incompatible color definition on input line 9.
+
+)
+
+Package xcolor Warning: Incompatible color definition on input line 207.
+
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 226.
+
+[6
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+]
+
+
+Underfull \hbox (badness 2173) in paragraph at lines 241--253
+[]\OT1/ptm/m/it/10 Phenotype char-ac-ter-i-za-tion and cod-ing: \OT1/ptm/m/n/10 The en-riched
+ []
+
+(./table4_downstream.tex
+\width=\dimen313
+
+
+Package xcolor Warning: Incompatible color definition on input line 6.
+
+
+LaTeX Warning: Citation `magielskiClinicalGeneticSpectrum2025' on page 7 undefined on input line 34.
+
+)
+
+Package xcolor Warning: Incompatible color definition on input line 260.
+
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 278.
+
+[7
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+]
+
+(./table5_synthesis.tex
+\width=\dimen314
+
+
+Package xcolor Warning: Incompatible color definition on input line 3.
+
+))
+
+Package xcolor Warning: Incompatible color definition on input line 58.
+
+
+Package xcolor Warning: Incompatible color definition on input line 68.
+
+
+Package xcolor Warning: Incompatible color definition on input line 71.
 
 (./main.bbl
 
@@ -772,78 +908,255 @@ Underfull \hbox (badness 10000) in paragraph at lines 24--25
 
 
 
-Package xcolor Warning: Incompatible color definition on input line 29.
+Package xcolor Warning: Incompatible color definition on input line 25.
 
-[3
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-]
-
-LaTeX Warning: Text page 4 contains only floats.
-
-
-Overfull \vbox (22.84468pt too high) has occurred while \output is active []
-
-
-
-
-LaTeX Warning: Text page 4 contains only floats.
-
-
-Overfull \vbox (22.84468pt too high) has occurred while \output is active []
-
-
-
-
-Overfull \vbox (3.64482pt too high) has occurred while \output is active []
-
-
-
-Package xcolor Warning: Incompatible color definition on input line 29.
-
-[4
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-
-
-pdfTeX warning: pdflatex: pop empty color page stack 0
-]
-
-
-
-
-Package xcolor Warning: Incompatible color definition on input line 46.
-
-[5]
-Underfull \hbox (badness 2452) in paragraph at lines 57--58
+[8]
+Underfull \hbox (badness 2452) in paragraph at lines 54--55
 []\OT1/ptm/m/n/8 ``European Plat-form on Rare Dis-ease Reg-is-tra-tion,'' https://eu-rd-
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 66--67
+Underfull \hbox (badness 1400) in paragraph at lines 63--64
 \OT1/ptm/m/n/8 und Sel-tene Erkrankun-gen: Rou-tine-daten der n[]achsten Gen-er-a-tion
  []
 
 
 
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 157.
+
+[9])
+
+
+
+
+Package xcolor Warning: Incompatible color definition on input line 85.
+
+[10
+
+] (./appendix copy.tex
+
+Package xcolor Warning: Incompatible color definition on input line 1.
+
+
+Package xcolor Warning: Incompatible color definition on input line 69.
+
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 74.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )
+Underfull \hbox (badness 10000) in paragraph at lines 75--79
+[]\OT1/pcr/m/n/9 ("Rare Diseases"[MeSH] OR
+ []
 
 
-Package xcolor Warning: Incompatible color definition on input line 212.
+Underfull \hbox (badness 10000) in paragraph at lines 75--79
+\OT1/pcr/m/n/9 "Undiagnosed Diseases"[MeSH] OR
+ []
 
-[6] (./main.aux)
+
+Underfull \hbox (badness 10000) in paragraph at lines 75--79
+\OT1/pcr/m/n/9 "rare disease*"[tiab] OR "orphan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 75--79
+\OT1/pcr/m/n/9 disease*"[tiab] OR "rare genetic"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 75--79
+\OT1/pcr/m/n/9 OR "Orphanet"[tiab] OR "Human Phenotype
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+[]\OT1/pcr/m/n/9 ("Machine Learning"[MeSH] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 "Natural Language Processing"[MeSH]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 OR "Deep Learning"[MeSH] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 "machine learning"[tiab] OR "deep
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 learning"[tiab] OR "natural language
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 processing"[tiab] OR "NLP"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 "text mining"[tiab] OR "named entity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 recognition"[tiab] OR "information
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 extraction"[tiab] OR "language
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 model"[tiab] OR "language models"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 OR "large language model"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 OR "large language models"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--93
+\OT1/pcr/m/n/9 OR "LLM"[tiab] OR "LLMs"[tiab] OR
+ []
+
+
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+[]\OT1/pcr/m/n/9 ("HPO"[tiab] OR "ORPHAcode*"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "ORPHA code*"[tiab] OR "ORDO"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 OR "OMIM"[tiab] OR "SNOMED"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 OR "UMLS"[tiab] OR "ontolog*"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 OR "terminolog*"[tiab] OR "concept
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 recognition"[tiab] OR "concept
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 normalization"[tiab] OR "concept
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 extraction"[tiab] OR "entity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 linking"[tiab] OR "phenotyping"[tiab]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 OR "deep phenotyping"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "phenotype extraction"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "phenotype recognition"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "phenotype annotation"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "symptom recognition"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "symptom extraction"[tiab] OR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 "symptom detection"[tiab] OR "symptom
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 identification"[tiab] OR "symptom
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 normalization"[tiab] OR "signs and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--114
+\OT1/pcr/m/n/9 symptoms"[tiab] OR "clinical feature
+ []
+
+
+Package xcolor Warning: Incompatible color definition on input line 124.
+
+(./tableA_variants.tex
+\width=\dimen315
+
+
+Package xcolor Warning: Incompatible color definition on input line 6.
+
+
+LaTeX Warning: Float too large for page by 6.1481pt on input line 114.
+
+))
+
+
+Package xcolor Warning: Incompatible color definition on input line 88.
+
+[11
+
+]
+
+Package xcolor Warning: Incompatible color definition on input line 88.
+
+[12] (./main.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -854,18 +1167,18 @@ LaTeX Warning: There were undefined references.
 
  ) 
 Here is how much of TeX's memory you used:
- 16152 strings out of 473190
- 326886 string characters out of 5715800
- 771705 words of memory out of 5000000
- 39072 multiletter control sequences out of 15000+600000
- 632373 words of font info for 139 fonts, out of 8000000 for 9000
+ 26346 strings out of 473190
+ 667146 string characters out of 5715800
+ 1262974 words of memory out of 5000000
+ 49099 multiletter control sequences out of 15000+600000
+ 635231 words of font info for 149 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,19n,91p,2638b,845s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvbo8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (6 pages, 159156 bytes).
+ 84i,20n,91p,909b,2321s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvbo8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (12 pages, 287288 bytes).
 PDF statistics:
- 81 PDF objects out of 1000 (max. 8388607)
- 50 compressed objects within 1 object stream
+ 156 PDF objects out of 1000 (max. 8388607)
+ 97 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  18 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -1,0 +1,44 @@
+% ============================================================
+% Table IV: Studies assessing downstream or clinical utility (n = 8)
+% Requires in preamble: \usepackage{booktabs,tabularx,array}
+% ============================================================
+\begin{table*}[!t]
+\centering
+\caption{Studies assessing the downstream or clinical utility of automatically mapped phenotypes (n = 8)}
+\label{tab:downstream}
+\scriptsize
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.0cm}
+                              >{\raggedright\arraybackslash}p{3.4cm}
+                              >{\raggedright\arraybackslash}X
+                              >{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Application} & \textbf{Main finding} & \textbf{Implication for mapping} \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Genetic diagnosis}} \\
+\midrule
+Parikh 2021 & Gene prioritization (Exomiser) & Filtered NLP terms replaced manual curation in 11 of 12 test cases & Over-extraction, not missed terms, limited diagnostic use \\
+De La Vega 2021 & Genome interpretation (Fabric GEM) & Causal gene rank did not differ between NLP-derived and manual terms & Diagnostic tools tolerate noisy input; utility does not indicate mapping accuracy \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Patient identification and similarity}} \\
+\midrule
+Chen 2023 & Patient similarity (ciliopathies) & Negated phenotypes improved clustering; family-history phenotypes worsened it & Context detection (negation, experiencer) matters \\
+Faviez 2024 & Patient classification (NPHP1 ciliopathy) & AUROC 0.96; sensitivity 86\,\% at 90\,\% specificity & Ontology hierarchy helps; terms absent from UMLS were missed \\
+Faviez 2025 & Patient classification (Jeune syndrome) & Enriched terminology: sensitivity 49\,\% $\rightarrow$ 95\,\%, AUROC 0.77 $\rightarrow$ 0.98 & Terminology coverage directly affects downstream performance \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Phenotype characterization and coding}} \\
+\midrule
+Faviez 2022~\cite{faviezEnrichingUMLSBasedPhenotyping2022} & Terminology enrichment (Jeune syndrome) & Distinct skeletal terms detected: 34 $\rightarrow$ 67 & Gaps in non-English terminologies; correctness not assessed \\
+Lo Barco 2024~\cite{lobarcoNaturalHistoryRare2024} & Natural history (Dravet syndrome) & Chronology of mapped concepts matched the known natural history & Mapped phenotypes reproduce clinical knowledge; errors not quantified \\
+Magielski 2024~\cite{magielskijhClinicalGeneticSpectrum2025} & Visibility of diagnoses in ICD-10 codes & Stuttering coded in ICD-10 in about 1 of 8 cases found in notes & Free text reveals under-coded phenotypes; NLP output not validated \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize
+AUROC = area under the receiver operating characteristic curve; NLP = natural language processing.
+Tools and terminologies used by each study are listed in Table~\ref{tab:characteristics}.
+\end{minipage}
+\end{table*}

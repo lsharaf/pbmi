@@ -1,0 +1,60 @@
+% ------------------------------------------------------------
+% TABLE II (single column)
+% ------------------------------------------------------------
+\begin{table}[!t]
+\centering
+\caption{Reported performance of phenotype recognition and HPO mapping}
+\label{tab:accuracy}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.45cm}
+                               >{\raggedright\arraybackslash}p{1.55cm}
+                               >{\raggedright\arraybackslash}X
+                               >{\raggedleft\arraybackslash}p{0.62cm}
+                               >{\raggedleft\arraybackslash}p{0.62cm}
+                               >{\raggedleft\arraybackslash}p{0.72cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Dataset} & \textbf{Model; level} & \textbf{P} & \textbf{R} & \textbf{F1} \\
+\midrule
+Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & UDP (C) & NCR; doc., micro & .245 & .272 & .258 \\
+\addlinespace
+Liu 2019 & NYP/CUIMC (C) & ML ensemble; doc. & .812 & .519 & .632 \\
+ & Mayo (C) & ML ensemble; doc. & .701 & .461 & .539 \\
+ & PubMed (CR) & ML ensemble; doc. & .800 & .620 & .696 \\
+\addlinespace
+Groza 2024 & BIOC-GS (C) & GPT-4, prompt 7; mention & .770 & .640 & .700 \\
+ & & GPT-4, prompt 7; doc. & .780 & .730 & .750 \\
+\addlinespace
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & ID-68 (C) & PhenoBCBERT & .912 & .923 & .872$^{\dagger}$ \\
+\addlinespace
+RDguru 2025 & Case descr.\ (CR) & NCR + FastContext & .450 & .700 & .548$^{\ddagger}$ \\
+\addlinespace
+Weissenb.\ 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025} & CHOP (C) & Best system; normalization & .842 & .799 & .820 \\
+\addlinespace
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & CSC (CR) & RAG-HPO + LLaMA-3.1; case mean & .810 & .760 & .780 \\
+\addlinespace
+Cai 2026~\cite{caiBridgingClinicalNarratives2026} & EHR (C) & LEAP (L6FT); end-to-end & .720 & -- & .720 \\
+ & External (CR) & LEAP (L12FT); end-to-end & .780 & .660 & .710 \\
+\addlinespace
+Zhai 2026~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & EHR, Chinese (C) & CHPONER; overall, micro & -- & -- & .274 \\
+ & & CHPONER; normalization & -- & .268 & .154 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\begin{minipage}{\columnwidth}
+\scriptsize
+P = precision; R = recall; -- = not reported; C = clinical text; CR =
+published case reports (Liu: case report abstracts); doc.\ = document
+level. For each study, the main ML-based model presented by the authors is
+shown; rule-based comparators are listed in Table~\ref{tab:reference}.
+Dataset sizes are given in Table~\ref{tab:characteristics}. BIOC-GS =
+BioCreative VIII gold standard; CHOP = Children's Hospital of Philadelphia;
+CSC = case study cohort; NCR = Neural Concept Recognizer; NYP/CUIMC =
+NewYork-Presbyterian/Columbia University Irving Medical Center; UDP =
+Undiagnosed Diseases Program.
+$^{\dagger}$Published values; F1 does not match the harmonic mean of P and R
+(0.917). $^{\ddagger}$Calculated from the reported P and R.
+\end{minipage}
+\end{table}

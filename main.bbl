@@ -24,16 +24,16 @@
 ``Rare diseases - {{Public Health}} - {{European Commission}},'' https://health.ec.europa.eu/rare-diseases-and-european-reference-networks/rare-diseases\_en.
 
 \bibitem{nguengangwakapEstimatingCumulativePoint2020}
-S.~Nguengang~Wakap, D.~M. Lambert, A.~Olry, C.~Rodwell, C.~Gueydan, V.~Lanneau, D.~Murphy, Y.~Le~Cam, and A.~Rath, ``Estimating cumulative point prevalence of rare diseases: Analysis of the {{Orphanet}} database,'' \emph{European Journal of Human Genetics}, vol.~28, no.~2, pp. 165--173, Feb. 2020.
+S.~Nguengang~Wakap \emph{et~al.}, ``Estimating cumulative point prevalence of rare diseases: Analysis of the {{Orphanet}} database,'' \emph{European Journal of Human Genetics}, vol.~28, no.~2, pp. 165--173, Feb. 2020.
 
 \bibitem{fayeTimeDiagnosisDeterminants2024}
-F.~Faye, C.~Crocione, R.~{Anido de Pe{\~n}a}, S.~Bellagambi, L.~Escati~Pe{\~n}aloza, A.~Hunter, L.~Jensen, C.~Oosterwijk, E.~Schoeters, D.~{de Vicente}, L.~Faivre, M.~Wilbur, Y.~Le~Cam, and J.~Dubief, ``Time to diagnosis and determinants of diagnostic delays of people living with a rare disease: Results of a {{Rare Barometer}} retrospective patient survey,'' \emph{European journal of human genetics: EJHG}, vol.~32, no.~9, pp. 1116--1126, Sep. 2024.
+F.~Faye \emph{et~al.}, ``Time to diagnosis and determinants of diagnostic delays of people living with a rare disease: Results of a {{Rare Barometer}} retrospective patient survey,'' \emph{European journal of human genetics: EJHG}, vol.~32, no.~9, pp. 1116--1126, Sep. 2024.
 
 \bibitem{tinkerrjDriversDiagnosticDelay2026}
-{Tinker RJ}, {Jacob N}, {Syed MG}, {Kelkar J}, {Donnelly C}, {Elsharkawi I}, {Ganesh J}, {Gelb BD}, {Pejaver V}, {Kozicz T}, and {Morava E}, ``Drivers of {{Diagnostic Delay}} in {{Mitochondrial Disease}}: {{Missed Recognition}} of {{Canonical Features}}.'' \emph{JIMD Rep}, vol.~67, no.~1, p. e70068, 2026.
+{Tinker RJ} \emph{et~al.}, ``Drivers of {{Diagnostic Delay}} in {{Mitochondrial Disease}}: {{Missed Recognition}} of {{Canonical Features}}.'' \emph{JIMD Rep}, vol.~67, no.~1, p. e70068, 2026.
 
 \bibitem{garcelonnNextGenerationPhenotyping2018}
-{Garcelon N}, {Neuraz A}, {Salomon R}, {Bahi-Buisson N}, {Amiel J}, {Picard C}, {Mahlaoui N}, {Benoit V}, {Burgun A}, and {Rance B}, ``Next generation phenotyping using narrative reports in a rare disease clinical data warehouse.'' \emph{Orphanet J Rare Dis}, vol.~13, no.~1, p.~85, 2018.
+{Garcelon N} \emph{et~al.}, ``Next generation phenotyping using narrative reports in a rare disease clinical data warehouse.'' \emph{Orphanet J Rare Dis}, vol.~13, no.~1, p.~85, 2018.
 
 \bibitem{aymeRareDiseasesICD112015}
 S.~Aym{\'e}, B.~Bellet, and A.~Rath, ``Rare diseases in {{ICD11}}: Making rare diseases visible in health information systems through appropriate coding,'' \emph{Orphanet Journal of Rare Diseases}, vol.~10, no.~1, p.~35, Dec. 2015.
@@ -42,34 +42,31 @@ S.~Aym{\'e}, B.~Bellet, and A.~Rath, ``Rare diseases in {{ICD11}}: Making rare d
 F.~Catling, G.~P. Spithourakis, and S.~Riedel, ``Towards automated clinical coding,'' \emph{International Journal of Medical Informatics}, vol. 120, pp. 50--61, Dec. 2018.
 
 \bibitem{garganoHumanPhenotypeOntology2024}
-M.~A. Gargano, N.~Matentzoglu, B.~Coleman, E.~B. {Addo-Lartey}, A.~V. Anagnostopoulos, J.~Anderton, P.~Avillach, A.~M. Bagley, E.~Bak{\v s}tein, J.~P. Balhoff, G.~Baynam, S.~M. Bello, M.~Berk, H.~Bertram, S.~Bishop, H.~Blau, D.~F. Bodenstein, P.~Botas, K.~Boztug, J.~{\v C}ady, T.~J. Callahan, R.~Cameron, S.~J. Carbon, F.~Castellanos, J.~H. Caufield, L.~E. Chan, C.~G. Chute, J.~{Cruz-Rojo}, N.~{Dahan-Oliel}, J.~R. Davids, M.~{de Dieuleveult}, V.~{de Souza}, B.~B.~A. {de Vries}, E.~{de Vries}, J.~R. DePaulo, B.~Derfalvi, F.~Dhombres, C.~{Diaz-Byrd}, A.~J.~M. Dingemans, B.~Donadille, M.~Duyzend, R.~Elfeky, S.~Essaid, C.~Fabrizzi, G.~Fico, H.~V. Firth, Y.~{Freudenberg-Hua}, J.~M. Fullerton, D.~L. Gabriel, K.~Gilmour, J.~Giordano, F.~S. Goes, R.~G. Moses, I.~Green, M.~Griese, T.~Groza, W.~Gu, J.~Guthrie, B.~Gyori, A.~Hamosh, M.~Hanauer, K.~Hanu{\v s}ov{\'a}, Y.~O. He, H.~Hegde, I.~Helbig, K.~Holasov{\'a}, C.~T. Hoyt, S.~Huang, E.~Hurwitz, J.~O.~B. Jacobsen, X.~Jiang, L.~Joseph, K.~Keramatian, B.~King, K.~Knoflach, D.~A. Koolen, M.~L. Kraus, C.~Kroll, M.~Kusters, M.~S. Ladewig, D.~Lagorce, M.-C. Lai, P.~Lapunzina, B.~Laraway, D.~{Lewis-Smith}, X.~Li, C.~Lucano, M.~Majd, M.~L. Marazita, V.~{Martinez-Glez}, T.~H. McHenry, M.~G. McInnis, J.~A. McMurry, M.~Mihulov{\'a}, C.~E. Millett, P.~B. Mitchell, V.~Moslerov{\'a}, K.~Narutomi, S.~Nematollahi, J.~Nevado, A.~A. Nierenberg, N.~N. {\v C}ajbikov{\'a}, J.~I. Nurnberger, S.~Ogishima, D.~Olson, A.~Ortiz, H.~Pachajoa, G.~{Perez de Nanclares}, A.~Peters, T.~Putman, C.~K. Rapp, A.~Rath, J.~Reese, L.~Rekerle, A.~M. Roberts, S.~Roy, S.~J. Sanders, C.~Schuetz, E.~C. Schulte, T.~G. Schulze, M.~Schwarz, K.~Scott, D.~Seelow, B.~Seitz, Y.~Shen, M.~N. Similuk, E.~S. Simon, B.~Singh, D.~Smedley, C.~L. Smith, J.~T. Smolinsky, S.~Sperry, E.~Stafford, R.~Stefancsik, R.~Steinhaus, R.~Strawbridge, J.~C. Sundaramurthi, P.~Talapova, J.~A. Tenorio~Castano, P.~Tesner, R.~H. Thomas, A.~Thurm, M.~Turnovec, M.~E. {van Gijn}, N.~A. Vasilevsky, M.~Vl{\v c}kov{\'a}, A.~Walden, K.~Wang, R.~Wapner, J.~S. Ware, A.~A. Wiafe, S.~A. Wiafe, L.~D. Wiggins, A.~E. Williams, C.~Wu, M.~J. Wyrwoll, H.~Xiong, N.~Yalin, Y.~Yamamoto, L.~N. Yatham, A.~K. Yocum, A.~H. Young, Z.~Y{\"u}ksel, P.~P. Zandi, A.~Zankl, I.~Zarante, M.~Zvolsk{\'y}, S.~Toro, L.~C. Carmody, N.~L. Harris, M.~C. {Munoz-Torres}, D.~Danis, C.~J. Mungall, S.~K{\"o}hler, M.~A. Haendel, and P.~N. Robinson, ``The {{Human Phenotype Ontology}} in 2024: Phenotypes around the world,'' \emph{Nucleic Acids Research}, vol.~52, no.~D1, pp. D1333--D1346, Jan. 2024.
-
-\bibitem{danisdCorpusGA4GHPhenopackets2025}
-{Danis D}, {Bamshad MJ}, {Bridges Y}, {Caballero-Oteyza A}, {Cacheiro P}, {Carmody LC}, {Chimirri L}, {Chong JX}, {Coleman B}, {Dalgleish R}, {Freeman PJ}, {Graefe ASL}, {Groza T}, {Hansen P}, {Jacobsen JOB}, {Klocperk A}, {Kusters M}, {Ladewig MS}, {Marcello AJ}, {Mattina T}, {Mungall CJ}, {Munoz-Torres MC}, {Reese JT}, {Rehburg F}, {Reis BCS}, {Schuetz C}, {Smedley D}, {Strauss T}, {Sundaramurthi JC}, {Thun S}, {Wissink K}, {Wagstaff JF}, {Zocche D}, {Haendel MA}, and {Robinson PN}, ``A corpus of {{GA4GH}} phenopackets: {{Case}}-level phenotyping for genomic diagnostics and discovery.'' \emph{HGG Adv}, vol.~6, no.~1, p. 100371, 2025.
+M.~A. Gargano \emph{et~al.}, ``The {{Human Phenotype Ontology}} in 2024: Phenotypes around the world,'' \emph{Nucleic Acids Research}, vol.~52, no.~D1, pp. D1333--D1346, Jan. 2024.
 
 \bibitem{Orphanet}
 ``Orphanet,'' https://www.orpha.net/.
 
 \bibitem{zochTransitionDatabaseRare2024}
-M.~Zoch, C.~Gierschner, R.~Gebler, L.~A. Leutner, T.~Kretschmer, A.~Danker, M.~A. {Lee-Kirsch}, R.~Berner, and M.~Sedlmayr, ``Transition database for rare diseases and its use for clinical documentation,'' \emph{Health Informatics Journal}, vol.~30, no.~2, p. 14604582241259322, Apr. 2024.
+M.~Zoch \emph{et~al.}, ``Transition database for rare diseases and its use for clinical documentation,'' \emph{Health Informatics Journal}, vol.~30, no.~2, p. 14604582241259322, Apr. 2024.
 
 \bibitem{EuropeanPlatformRare}
 ``{European Platform on Rare Disease Registration},'' https://eu-rd-platform.jrc.ec.europa.eu.
 
 \bibitem{shenlMSeqDRPMDVRExpertCurated2026}
-{Shen L}, {Lott MT}, {Mccormick EM}, {Muraresku CC}, {Keller K}, {Wallace DC}, {Zolkipli-Cunningham Z}, {Rahman S}, {Falk MJ}, and {Gai X}, ``{{MSeqDR PMD-VR}}: {{An Expert-Curated Virtual Registry}} of 11,000 {{Mitochondrial Disease Cases Established Through Literature Mining}} and {{Generative AI Augmentation}}.'' \emph{Genes (Basel)}, vol.~17, no.~7, 2026.
+{Shen L} \emph{et~al.}, ``{{MSeqDR PMD-VR}}: {{An Expert-Curated Virtual Registry}} of 11,000 {{Mitochondrial Disease Cases Established Through Literature Mining}} and {{Generative AI Augmentation}}.'' \emph{Genes (Basel)}, vol.~17, no.~7, 2026.
 
 \bibitem{paolidOpportunitiesChallengesAutomated2026}
-{Paoli D}, {Lanza M}, {Banchelli F}, {Boarini M}, {Borghi S}, {Sangiorgi L}, and {Mordenti M}, ``Opportunities and challenges in automated coding of electronic health records: A pilot study for rare disease registries.'' \emph{Front Digit Health}, vol.~8, p. 1807607, 2026.
+{Paoli D} \emph{et~al.}, ``Opportunities and challenges in automated coding of electronic health records: A pilot study for rare disease registries.'' \emph{Front Digit Health}, vol.~8, p. 1807607, 2026.
 
 \bibitem{schepersMedizininformatikInitiativeUndSeltene2022}
 J.~Schepers, J.~Fleck, and J.~Schaaf, ``Die {{Medizininformatik-Initiative}} und {{Seltene Erkrankungen}}: {{Routinedaten}} der n\"achsten {{Generation}} f\"ur {{Diagnose}}, {{Therapiewahl}} und {{Forschung}},'' \emph{Bundesgesundheitsblatt, Gesundheitsforschung, Gesundheitsschutz}, vol.~65, no.~11, pp. 1151--1158, 2022.
 
 \bibitem{braunIncreasedDiscoverabilityRare2025}
-I.~Braun, E.~Hartley, D.~Olson, N.~Matentzoglu, K.~Schaper, R.~Walls, and N.~Vasilevsky, ``Increased discoverability of rare disease datasets through knowledge graph integration,'' \emph{JAMIA open}, vol.~8, no.~1, p. ooaf001, Feb. 2025.
+I.~Braun \emph{et~al.}, ``Increased discoverability of rare disease datasets through knowledge graph integration,'' \emph{JAMIA open}, vol.~8, no.~1, p. ooaf001, Feb. 2025.
 
 \bibitem{liuOARDOpenAnnotations2022}
-C.~Liu, C.~N. Ta, J.~M. Havrilla, J.~G. Nestor, M.~E. Spotnitz, A.~S. Geneslaw, Y.~Hu, W.~K. Chung, K.~Wang, and C.~Weng, ``{{OARD}}: {{Open}} annotations for rare diseases and their phenotypes based on real-world data,'' \emph{American Journal of Human Genetics}, vol. 109, no.~9, pp. 1591--1604, Sep. 2022.
+C.~Liu \emph{et~al.}, ``{{OARD}}: {{Open}} annotations for rare diseases and their phenotypes based on real-world data,'' \emph{American Journal of Human Genetics}, vol. 109, no.~9, pp. 1591--1604, Sep. 2022.
 
 \bibitem{nixonTermviewerWebApplication2022a}
 A.~Nixon, L.~Fang, J.~M. Havrilla, and K.~Wang, ``Termviewer -- {{A Web Application}} for {{Streamlined Human Phenotype Ontology}} ({{HPO}}) {{Tagging}} and {{Document Annotation}},'' \emph{Chemistry \& Biodiversity}, vol.~19, no.~12, p. e202200805, Dec. 2022.
@@ -78,13 +75,13 @@ A.~Nixon, L.~Fang, J.~M. Havrilla, and K.~Wang, ``Termviewer -- {{A Web Applicat
 M.~G. Kersloot, F.~J.~P. {van Putten}, A.~{Abu-Hanna}, R.~Cornet, and D.~L. Arts, ``Natural language processing algorithms for mapping clinical text fragments onto ontology concepts: A systematic review and recommendations for future studies,'' \emph{Journal of Biomedical Semantics}, vol.~11, no.~1, p.~14, Nov. 2020.
 
 \bibitem{sonjhDeepPhenotypingElectronic2018}
-{Son JH}, {Xie G}, {Yuan C}, {Ena L}, {Li Z}, {Goldstein A}, {Huang L}, {Wang L}, {Shen F}, {Liu H}, {Mehl K}, {Groopman EE}, {Marasa M}, {Kiryluk K}, {Gharavi AG}, {Chung WK}, {Hripcsak G}, {Friedman C}, {Weng C}, and {Wang K}, ``Deep {{Phenotyping}} on {{Electronic Health Records Facilitates Genetic Diagnosis}} by {{Clinical Exomes}}.'' \emph{Am J Hum Genet}, vol. 103, no.~1, pp. 58--73, 2018.
+{Son JH} \emph{et~al.}, ``Deep {{Phenotyping}} on {{Electronic Health Records Facilitates Genetic Diagnosis}} by {{Clinical Exomes}}.'' \emph{Am J Hum Genet}, vol. 103, no.~1, pp. 58--73, 2018.
 
 \bibitem{deisserothcaClinPhenExtractsPrioritizes2019a}
-{Deisseroth CA}, {Birgmeier J}, {Bodle EE}, {Kohler JN}, {Matalon DR}, {Nazarenko Y}, {Genetti CA}, {Brownstein CA}, {Schmitz-Abe K}, {Schoch K}, {Cope H}, {Signer R}, {Martinez-Agosto JA}, {Shashi V}, {Beggs AH}, {Wheeler MT}, {Bernstein JA}, and {Bejerano G}, ``{{ClinPhen}} extracts and prioritizes patient phenotypes directly from medical records to expedite genetic disease diagnosis.'' \emph{Genet Med}, vol.~21, no.~7, pp. 1585--1593, 2019.
+{Deisseroth CA} \emph{et~al.}, ``{{ClinPhen}} extracts and prioritizes patient phenotypes directly from medical records to expedite genetic disease diagnosis.'' \emph{Genet Med}, vol.~21, no.~7, pp. 1585--1593, 2019.
 
 \bibitem{luolPhenoTaggerHybridMethod2021a}
-{Luo L}, {Yan S}, {Lai PT}, {Veltri D}, {Oler A}, {Xirasagar S}, {Ghosh R}, {Similuk M}, {Robinson PN}, and {Lu Z}, ``{{PhenoTagger}}: A hybrid method for phenotype concept recognition using human phenotype ontology.'' \emph{Bioinformatics}, vol.~37, no.~13, pp. 1884--1890, 2021.
+{Luo L} \emph{et~al.}, ``{{PhenoTagger}}: A hybrid method for phenotype concept recognition using human phenotype ontology.'' \emph{Bioinformatics}, vol.~37, no.~13, pp. 1884--1890, 2021.
 
 \bibitem{fengyPhenoBERTCombinedDeep2023}
 {Feng Y}, {Qi L}, and {Tian W}, ``{{PhenoBERT}}: {{A Combined Deep Learning Method}} for {{Automated Recognition}} of {{Human Phenotype Ontology}}.'' \emph{IEEE/ACM Trans Comput Biol Bioinform}, vol.~20, no.~2, pp. 1269--1277, 2023.
@@ -110,28 +107,61 @@ A.~Gershon, S.~Soffer, G.~N. Nadkarni, and E.~Klang, ``Automatic {{ICD}} coding 
 \bibitem{kimsApplyingNaturalLanguage2026}
 {Kim S}, {Zhou Y}, {Guo Y}, {Xiao C}, and {Zheng K}, ``Applying natural language processing and large language models to clinical notes for phenotyping and diagnosing rare diseases: A systematic review.'' \emph{J Am Med Inform Assoc}, vol.~33, no.~6, pp. 1225--1235, 2026.
 
-\bibitem{arbabiIdentifyingClinicalTerms2019}
-A.~Arbabi, D.~R. Adams, S.~Fidler, and M.~Brudno, ``Identifying {{Clinical Terms}} in {{Medical Text Using Ontology-Guided Machine Learning}},'' \emph{JMIR medical informatics}, vol.~7, no.~2, p. e12596, May 2019.
-
-\bibitem{garciaImprovingAutomatedDeep2025}
-B.~T. Garcia, L.~Westerfield, P.~Yelemali, N.~Gogate, E.~A. {Rivera-Munoz}, H.~Du, M.~Dawood, A.~Jolly, J.~R. Lupski, and J.~E. Posey, ``Improving automated deep phenotyping through large language models using retrieval-augmented generation,'' \emph{Genome Medicine}, vol.~17, no.~1, p.~91, Aug. 2025.
-
-\bibitem{caiBridgingClinicalNarratives2026}
-J.~Cai, G.~Li, Y.~Yang, K.~Xu, S.~Zhao, T.~Hospedales, L.~Zhao, J.~Yang, Z.~Wu, T.~J. Zhang, Z.~Chen, and N.~Wu, ``Bridging clinical narratives and structured phenotypes with large language models and sentence transformers,'' \emph{Journal of Genetics and Genomics = Yi Chuan Xue Bao}, vol.~53, no.~7, pp. 1292--1304, Jul. 2026.
-
-\bibitem{yangEnhancingPhenotypeRecognition2024}
-J.~Yang, C.~Liu, W.~Deng, D.~Wu, C.~Weng, Y.~Zhou, and K.~Wang, ``Enhancing phenotype recognition in clinical notes using large language models: {{PhenoBCBERT}} and {{PhenoGPT}},'' \emph{Patterns}, vol.~5, no.~1, p. 100887, Jan. 2024.
-
-\bibitem{zhaiPhenoRareAIPhenotypebasedIntelligent2026}
-W.~Zhai, K.~Jiao, N.~Wang, L.~Yu, X.~Huang, W.~Li, C.~Hu, X.~Chen, B.~Zhu, J.~Zhang, X.~Chang, H.~Zhong, C.~Zhao, Z.~Huang, G.~Yang, S.~Zhu, and W.~Zhu, ``{{PhenoRareAI}}: {{Phenotype}}-based intelligent diagnosis for rare neuromuscular disorders of glycogen storage disease and spinal muscular atrophy,'' \emph{Health Information Science and Systems}, vol.~14, no.~1, p.~58, Dec. 2026.
-
-\bibitem{batailleChallengesOntologyBasedConcept2026}
-P.~Bataille, C.~Faviez, X.~Wang, N.~Bannour, M.~Vincent, C.~Bodemer, and N.~Garcelon, ``Challenges of {{Ontology-Based Concept Normalization}} for {{Deep Phenotyping}} in {{Rare Skin Diseases}},'' \emph{Studies in Health Technology and Informatics}, vol. 336, pp. 2503--2508, May 2026.
+\bibitem{delavegaArtificialIntelligenceEnables2021}
+F.~M. De~La~Vega \emph{et~al.}, ``Artificial intelligence enables comprehensive genome interpretation and nomination of candidate diagnoses for rare genetic diseases,'' \emph{Genome Medicine}, vol.~13, no.~1, p. 153, Oct. 2021.
 
 \bibitem{lobarcoNaturalHistoryRare2024}
 T.~Lo~Barco, N.~Garcelon, A.~Neuraz, and R.~Nabbout, ``Natural history of rare diseases using natural language processing of narrative unstructured electronic health records: {{The}} example of {{Dravet}} syndrome,'' \emph{Epilepsia}, vol.~65, no.~2, pp. 350--361, Feb. 2024.
 
+\bibitem{faviezPerformanceClinicalUtility2024}
+C.~Faviez \emph{et~al.}, ``Performance and clinical utility of a new supervised machine-learning pipeline in detecting rare ciliopathy patients based on deep phenotyping from electronic health records and semantic similarity,'' \emph{Orphanet Journal of Rare Diseases}, vol.~19, no.~1, p.~55, Feb. 2024.
+
+\bibitem{arbabiIdentifyingClinicalTerms2019}
+A.~Arbabi, D.~R. Adams, S.~Fidler, and M.~Brudno, ``Identifying {{Clinical Terms}} in {{Medical Text Using Ontology-Guided Machine Learning}},'' \emph{JMIR medical informatics}, vol.~7, no.~2, p. e12596, May 2019.
+
+\bibitem{yangEnhancingPhenotypeRecognition2024}
+J.~Yang \emph{et~al.}, ``Enhancing phenotype recognition in clinical notes using large language models: {{PhenoBCBERT}} and {{PhenoGPT}},'' \emph{Patterns}, vol.~5, no.~1, p. 100887, Jan. 2024.
+
+\bibitem{weissenbacherAutomaticGeneticPhenotype2025a}
+D.~Weissenbacher \emph{et~al.}, ``Automatic genetic phenotype normalization from dysmorphology physical examinations: An overview of the {{BioCreative VIII}}---{{Task}} 3 competition,'' \emph{Database}, vol. 2025, p. baaf051, Jan. 2025.
+
+\bibitem{garciaImprovingAutomatedDeep2025}
+B.~T. Garcia \emph{et~al.}, ``Improving automated deep phenotyping through large language models using retrieval-augmented generation,'' \emph{Genome Medicine}, vol.~17, no.~1, p.~91, Aug. 2025.
+
+\bibitem{caiBridgingClinicalNarratives2026}
+J.~Cai \emph{et~al.}, ``Bridging clinical narratives and structured phenotypes with large language models and sentence transformers,'' \emph{Journal of Genetics and Genomics = Yi Chuan Xue Bao}, vol.~53, no.~7, pp. 1292--1304, Jul. 2026.
+
+\bibitem{zhaiPhenoRareAIPhenotypebasedIntelligent2026}
+W.~Zhai \emph{et~al.}, ``{{PhenoRareAI}}: {{Phenotype}}-based intelligent diagnosis for rare neuromuscular disorders of glycogen storage disease and spinal muscular atrophy,'' \emph{Health Information Science and Systems}, vol.~14, no.~1, p.~58, Dec. 2026.
+
+\bibitem{batailleChallengesOntologyBasedConcept2026}
+P.~Bataille \emph{et~al.}, ``Challenges of {{Ontology-Based Concept Normalization}} for {{Deep Phenotyping}} in {{Rare Skin Diseases}},'' \emph{Studies in Health Technology and Informatics}, vol. 336, pp. 2503--2508, May 2026.
+
 \bibitem{faviezEnrichingUMLSBasedPhenotyping2022}
-C.~Faviez, M.~Vincent, N.~Garcelon, C.~Michot, G.~Baujat, V.~{Cormier-Daire}, S.~Saunier, X.~Chen, and A.~Burgun, ``Enriching {{UMLS-Based Phenotyping}} of {{Rare Diseases Using Deep-Learning}}: {{Evaluation}} on {{Jeune Syndrome}},'' \emph{Studies in Health Technology and Informatics}, vol. 294, pp. 844--848, May 2022.
+C.~Faviez \emph{et~al.}, ``Enriching {{UMLS-Based Phenotyping}} of {{Rare Diseases Using Deep-Learning}}: {{Evaluation}} on {{Jeune Syndrome}},'' \emph{Studies in Health Technology and Informatics}, vol. 294, pp. 844--848, May 2022.
+
+\bibitem{chenImprovingPatientSimilarity2023}
+X.~Chen, C.~Faviez, M.~Vincent, S.~Saunier, N.~Garcelon, and A.~Burgun, ``Improving {{Patient Similarity Using Different Modalities}} of {{Phenotypes Extracted}} from {{Clinical Narratives}},'' in \emph{Caring Is {{Sharing}} -- {{Exploiting}} the {{Value}} in {{Data}} for {{Health}} and {{Innovation}}}, ser. Studies in {{Health Technology}} and {{Informatics}}, M.~H{\"a}gglund \emph{et~al.}, Eds.\hskip 1em plus 0.5em minus 0.4em\relax IOS Press, May 2023.
+
+\bibitem{liuEnsemblesNaturalLanguage2019}
+C.~Liu \emph{et~al.}, ``Ensembles of natural language processing systems for portable phenotyping solutions,'' \emph{Journal of Biomedical Informatics}, vol. 100, p. 103318, Dec. 2019.
+
+\bibitem{yangRDguruConversationalIntelligent2025}
+J.~Yang, L.~Shu, H.~Duan, and H.~Li, ``{{RDguru}}: {{A Conversational Intelligent Agent}} for {{Rare Diseases}},'' \emph{IEEE Journal of Biomedical and Health Informatics}, vol.~29, no.~9, pp. 6366--6378, Sep. 2025.
+
+\bibitem{grozaEvaluationGPTModels2024}
+T.~Groza \emph{et~al.}, ``An evaluation of {{GPT}} models for phenotype concept recognition,'' \emph{BMC Medical Informatics and Decision Making}, vol.~24, no.~1, p.~30, Jan. 2024.
+
+\bibitem{faviezEnhancingRareDisease2025}
+C.~Faviez \emph{et~al.}, ``Enhancing rare disease detection with deep phenotyping from {{EHR}} narratives: Evaluation on {{Jeune}} syndrome,'' \emph{International Journal of Medical Informatics}, vol. 203, p. 106021, Nov. 2025.
+
+\bibitem{zhaoAgenticSystemRare2026}
+W.~Zhao \emph{et~al.}, ``An agentic system for rare disease diagnosis with traceable reasoning,'' \emph{Nature}, vol. 651, no. 8106, pp. 775--784, Mar. 2026.
+
+\bibitem{parikhDatadrivenArchitectureUsing2021}
+J.~R. Parikh \emph{et~al.}, ``A data-driven architecture using natural language processing to improve phenotyping efficiency and accelerate genetic diagnoses of rare disorders,'' \emph{Human Genetics and Genomics Advances}, vol.~2, no.~3, p. 100035, Jul. 2021.
+
+\bibitem{magielskijhClinicalGeneticSpectrum2025}
+{Magielski JH} \emph{et~al.}, ``The clinical and genetic spectrum of paediatric speech and language disorders.'' \emph{Brain}, vol. 148, no.~2, pp. 663--674, 2025.
 
 \end{thebibliography}
