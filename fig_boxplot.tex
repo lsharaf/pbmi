@@ -1,0 +1,67 @@
+% ============================================================
+% Figure: Distribution of the selected F1-scores (Table II)
+% Requires in preamble: \usepackage{pgfplots}\pgfplotsset{compat=1.17}
+%                       \usepgfplotslibrary{statistics}
+% Quartiles computed beforehand (linear interpolation, n = 9):
+%   min .264, Q1 .440, median .632, Q3 .780, max .872
+%   mean .594, SD .228; Tukey fences (1.5 IQR) -0.07 / 1.29 -> no outliers
+% ============================================================
+\definecolor{tsNavy}{HTML}{1F3A5F}
+\definecolor{tsMax}{HTML}{2C6E9B}
+\definecolor{tsMin}{HTML}{C8742A}
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  scale only axis, width=0.80\columnwidth, height=0.30\columnwidth,
+  xmin=0, xmax=1, xtick={0,0.2,0.4,0.6,0.8,1},
+  xticklabels={0,.2,.4,.6,.8,1},
+  ymin=0.15, ymax=1.55, ytick=\empty, axis y line=none,
+  axis x line*=bottom,
+  xlabel={F1-score of the selected ML model},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  axis line style={draw=black!60}, tick style={draw=black!60},
+  xmajorgrids, grid style={draw=black!10},
+  clip=false,
+]
+% box (whiskers = min/max, since no value lies outside 1.5 IQR)
+\addplot[boxplot prepared={
+    lower whisker=0.264, lower quartile=0.440, median=0.632,
+    upper quartile=0.780, upper whisker=0.872,
+    draw position=1.1, box extend=0.45},
+  draw=tsNavy, fill=tsNavy!12, line width=0.6pt]
+  coordinates {};
+% individual studies (jittered vertically for visibility)
+\addplot[only marks, mark=*, mark size=1.8pt, color=tsNavy,
+         fill opacity=0.85]
+  coordinates {(0.632,1.05) (0.44,1.15) (0.548,1.02)
+               (0.820,1.16) (0.780,1.04) (0.720,1.12) (0.274,1.16)};
+% min / max in the table colours
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsMin]
+  coordinates {(0.264,1.04)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsMax]
+  coordinates {(0.872,1.08)};
+\node[font=\tiny, text=tsMin, anchor=south] at (axis cs:0.264,1.36) {Arbabi .264};
+\node[font=\tiny, text=tsMax, anchor=south] at (axis cs:0.872,1.36) {Yang .872};
+% mean +/- SD
+\draw[tsNavy, line width=0.6pt]
+  (axis cs:0.366,0.45) -- (axis cs:0.822,0.45);
+\draw[tsNavy, line width=0.6pt]
+  (axis cs:0.366,0.40) -- (axis cs:0.366,0.50)
+  (axis cs:0.822,0.40) -- (axis cs:0.822,0.50);
+\addplot[only marks, mark=diamond*, mark size=2.8pt, color=tsNavy]
+  coordinates {(0.594,0.45)};
+\node[font=\tiny, text=black!75, anchor=west] at (axis cs:0.83,0.45)
+  {mean $\pm$ SD};
+\node[font=\tiny, text=black!75, anchor=west] at (axis cs:0.88,1.1)
+  {median, IQR};
+\end{axis}
+\end{tikzpicture}
+\caption{Distribution of the F1-scores of the selected ML model per study
+($n = 9$ studies, Table~\ref{tab:accuracy}). Box: median (0.632) and
+interquartile range (0.440--0.780); whiskers: minimum and maximum. No value
+lies outside 1.5 times the interquartile range. Diamond: mean $\pm$ standard
+deviation ($0.594 \pm 0.228$). The scores come from different datasets,
+annotation levels and subtasks and are therefore not directly comparable.}
+\label{fig:boxplot}
+\end{figure}
