@@ -12,7 +12,7 @@ before a rare disease is first
 suspected~\cite{tinkerrjDriversDiagnosticDelay2026}.
 
 \subsection{Phenotypic Information in Clinical Free Text}
-This information is largely documented in unstructured texts such as
+The information relevant for rare disease phenotyping is largely documented in unstructured texts such as
 physician letters, discharge summaries or electronic health records~\cite{garcelonnNextGenerationPhenotyping2018}, which use varying
 expressions and abbreviations and contain negated findings and family
 history. The ICD codes that are used routinely describe are more for describing diagnoses instead of
@@ -30,9 +30,9 @@ phenotypes~\cite{garganoHumanPhenotypeOntology2024}. At the disease level,
 ORPHAcodes identify rare diseases more precisely than
 ICD~\cite{Orphanet,zochTransitionDatabaseRare2024}.
 
-Such standardized data are the basis of registries, which are central to
-rare disease research~\cite{EuropeanPlatformRare}, but whose manual
-curation is slow and
+Such standardized data are the basis of registries, which are crucial to
+rare disease research~\cite{EuropeanPlatformRare}, however, the process of the manual
+data curation is slow and
 resource-intensive~\cite{shenlMSeqDRPMDVRExpertCurated2026,paolidOpportunitiesChallengesAutomated2026}.
 Routine clinical data could complement registries, as pursued by the German
 Medical Informatics
@@ -52,10 +52,15 @@ normalization to a concept identifier. Early tools such as EHR-Phenolyzer
 and ClinPhen relied on dictionaries and
 rules~\cite{sonjhDeepPhenotypingElectronic2018,deisserothcaClinPhenExtractsPrioritizes2019a}.
 Later tools used machine learning, often combined with dictionaries in
-hybrid systems, and transformer models such as BERT (Bidirectional Encoder
-Representations from Transformers)~\cite{luolPhenoTaggerHybridMethod2021a,fengyPhenoBERTCombinedDeep2023},
-and the most recent approaches use large language models
-(LLMs)~\cite{amorimArtificialIntelligenceRare2025}.
+hybrid systems. Transformer models are neural networks that use an
+attention mechanism to represent each word in the context of the whole
+text~\cite{vaswaniAttentionAllYou2017}; models such as BERT (Bidirectional
+Encoder Representations from Transformers) are pre-trained on large text
+corpora and then fine-tuned for specific tasks such as phenotype
+recognition~\cite{devlinBERTPretrainingDeep2019,luolPhenoTaggerHybridMethod2021a,fengyPhenoBERTCombinedDeep2023}.
+The most recent approaches use large language models (LLMs), which are
+much larger transformer models trained to generate
+text~\cite{brownLanguageModelsAre2020}.
 
 \subsection{Open Challenges}
 Clinical descriptions often differ from terminology labels, either because

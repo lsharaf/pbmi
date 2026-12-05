@@ -9,6 +9,7 @@
 \usepackage{algorithm,algorithmic}
 \usepackage{tikz}
 \usepackage{pgfplots}
+\usepackage[T1,OT1]{fontenc}
 \pgfplotsset{compat=1.17}
 \usetikzlibrary{positioning,arrows.meta,decorations.pathreplacing,calc}
 \usepackage{booktabs,tabularx,array}
@@ -23,13 +24,17 @@
 \usepackage{textcomp}
 \def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
     T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
-\markboth{\hskip25pc Praktikum Biomefedizinische Informatik}
-{Author \MakeLowercase{\textit{et al.}}: Title}
+\markboth{\hskip25pc Praktikum Biomedizinische Informatik}
+{Praktikum Biomedizinische Informatik}
+\let\origincludegraphics\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+  \edef\tmpA{#2}\def\tmpB{logo.eps}%
+  \ifx\tmpA\tmpB\else\origincludegraphics[#1]{#2}\fi}
 \begin{document}
 \bstctlcite{IEEEexample:BSTcontrol}
 \title{How accurately do ML-methods map symptoms of rare diseases from clinical text to standardized terminologies and what are their
 strengths and limitations? A systematic review}
-\author{Mariem Hadj Kacem, Lina Sharaf, Juraj Skeljo and Helai Zahelzai}
+\author{Mariem Hadj Kacem, Lina Sharaf, Juraj Skeljo and Helai Zahelzai\\}
 \maketitle
 
 \input{abstract}
@@ -37,8 +42,8 @@ strengths and limitations? A systematic review}
 
 \begin{IEEEkeywords}
 Clinical text, concept normalization, Human Phenotype Ontology, large
-language models, natural language processing, rare diseases, systematic
-review
+language models, machine learning, natural language processing, rare
+diseases, systematic review
 \end{IEEEkeywords}
 \input{introduction}
 \input{methods}
@@ -56,16 +61,25 @@ review
 
 \input{discussion}
 \section{Conclusion}
-A conclusion section is not required. Although a conclusion may review the 
-main points of the paper, do not replicate the abstract as the conclusion. A 
-conclusion might elaborate on the importance of the work or suggest 
-applications and extensions. 
+\label{sec:conclusion}
 
+ML methods can map rare disease phenotypes from clinical free text to
+standardized terminologies, but the reported accuracy varied widely
+(F1 0.26--0.87), and only nine of 19 studies evaluated the mapping step
+itself. No method family was consistently superior across studies.
+Within studies, the clearest gains came from pipelines in which an LLM
+extracts the phenotype and the identifier is assigned by matching to the
+ontology, whereas LLMs that generated identifiers themselves performed
+poorly. Normalization rather than recognition was the main source of
+error, driven above all by mismatches in granularity and gaps in the
+terminology. Good performance in downstream tasks such as gene
+prioritization did not demonstrate correct mapping. All direct evidence
+concerned the HPO and mostly English, single-centre datasets; German
+clinical text and mapping to ORPHAcodes, SNOMED~CT or ICD-11 were not
+evaluated. Future studies should evaluate recognition and normalization
+separately on shared, multi-centre datasets to establish whether these
+methods are ready for routine rare disease documentation.
 \appendices
-
-Appendixes, if needed, appear before the acknowledgment.
-
-\section*{References and Footnotes}
 
 
 \section*{Acknowledgment}

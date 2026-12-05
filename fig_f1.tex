@@ -1,69 +1,87 @@
 % ============================================================
-% Figure: Within-study comparison (dumbbell plot), replaces fig_pr
-% Requires in preamble: \usepackage{pgfplots}\pgfplotsset{compat=1.17}
-% Data: Table II (selected ML model) and Table III (comparator)
+% Figure (two columns): within-study comparison with comparator names and
+% reference standards. Replaces fig_dumbbell and Table III (table3_reference).
+% Requires: \usepackage{pgfplots}\pgfplotsset{compat=1.17}, \usetikzlibrary{calc}
 % ============================================================
 \definecolor{dbNavy}{HTML}{1F3A5F}
 \definecolor{dbRule}{HTML}{8A949E}
 \definecolor{dbML}{HTML}{2E7D6B}
-\begin{figure}[!t]
+\begin{figure*}[!t]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-  scale only axis, width=0.55\columnwidth, height=0.62\columnwidth,
+  scale only axis, width=0.30\textwidth, height=0.30\textwidth,
   xmin=0, xmax=1, ymin=0.4, ymax=9.6, y dir=reverse,
   xlabel={F1-score}, xtick={0,0.2,0.4,0.6,0.8,1},
   xticklabels={0,.2,.4,.6,.8,1},
   ytick={1,...,9},
-  yticklabels={Arbabi 2019, Liu 2019, Groza 2024, Yang 2024,
-               RDguru 2025 (CR), Weissenbacher 2025, Garcia 2025 (CR),
-               Cai 2026, Zhai 2026},
+  yticklabels={{Arbabi 2019}, {Liu 2019}, {Groza 2024}, {Yang 2024}, {RDguru 2025 (CR)}, {Weissenbacher 2025}, {Garcia 2025 (CR)}, {Cai 2026}, {Zhai 2026}},
   tick label style={font=\scriptsize}, label style={font=\footnotesize},
   axis line style={draw=black!60}, tick style={draw=black!60},
   xmajorgrids, grid style={draw=black!10}, ytick pos=left, xtick pos=bottom,
-  legend style={font=\scriptsize, at={(0.42,-0.14)}, anchor=north,
-                legend columns=1, draw=none},
+  legend style={font=\scriptsize, at={(0.5,-0.16)}, anchor=north,
+                legend columns=3, draw=none, /tikz/every even column/.append style={column sep=6pt}},
   legend cell align=left,
   clip=false,
 ]
-% connecting lines (selected -- comparator)
-\foreach \y/\a/\b in {1/0.264/0.239, 2/0.632/0.634, 3/0.44/0.61,
-                      4/0.872/0.854, 5/0.548/0.73, 6/0.82/0.763,
-                      7/0.78/0.49, 8/0.72/0.50, 9/0.274/0.270}{
-  \edef\temp{\noexpand\draw[black!35, line width=1.2pt]
-    (axis cs:\a,\y) -- (axis cs:\b,\y);}
-  \temp
-}
-% difference selected minus comparator (right margin)
-\node[font=\tiny\itshape, text=black!55, anchor=west] at (axis cs:1.02,0.4) {$\Delta$F1};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,1) {+.025};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,2) {$-$.002};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,3) {$-$.17};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,4) {+.018};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,5) {$-$.18};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,6) {+.057};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,7) {+.29};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,8) {+.22};
-\node[font=\tiny, text=black!70, anchor=west] at (axis cs:1.02,9) {+.004};
-% comparators: rule-/dictionary-based
-\addplot[only marks, mark=o, mark size=2.3pt, thick, color=dbRule]
-  coordinates {(0.239,1) (0.634,2) (0.73,5) (0.49,7) (0.50,8) (0.270,9)};
+% connecting lines
+\draw[black!35, line width=1.2pt] (axis cs:0.264,1) -- (axis cs:0.239,1);
+\draw[black!35, line width=1.2pt] (axis cs:0.632,2) -- (axis cs:0.634,2);
+\draw[black!35, line width=1.2pt] (axis cs:0.44,3) -- (axis cs:0.61,3);
+\draw[black!35, line width=1.2pt] (axis cs:0.872,4) -- (axis cs:0.854,4);
+\draw[black!35, line width=1.2pt] (axis cs:0.548,5) -- (axis cs:0.73,5);
+\draw[black!35, line width=1.2pt] (axis cs:0.82,6) -- (axis cs:0.763,6);
+\draw[black!35, line width=1.2pt] (axis cs:0.78,7) -- (axis cs:0.49,7);
+\draw[black!35, line width=1.2pt] (axis cs:0.72,8) -- (axis cs:0.5,8);
+\draw[black!35, line width=1.2pt] (axis cs:0.274,9) -- (axis cs:0.27,9);
+% column headers
+\node[font=\scriptsize\itshape, text=black!60, anchor=west, xshift=0.3cm] at (axis cs:1,-0.05) {Comparator};
+\node[font=\scriptsize\itshape, text=black!60, anchor=east, xshift=3.95cm] at (axis cs:1,-0.05) {$\Delta$F1};
+\node[font=\scriptsize\itshape, text=black!60, anchor=west, xshift=4.25cm] at (axis cs:1,-0.05) {Reference standard};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,1) {BioLarK (R)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,1) {+.025};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,1) {Clinicians' HPO findings, recorded independently of the text};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,2) {Union ensemble (R)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,2) {$-$.002};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,2) {Clinician annotation with consensus};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,3) {PhenoTagger (H)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,3) {$-$.17};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,3) {BIOC-GS annotated corpus};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,4) {PhenoBERT (T)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,4) {+.018};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,4) {Annotated ID-68 corpus};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,5) {NCBO + FastContext (R)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,5) {$-$.18};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,5) {1,018 annotated present phenotypes};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,6) {BERT ensemble (T)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,6) {+.057};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,6) {Expert annotation; agreement .844 on 890 double-annotated observations};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,7) {FastHPOCR (R)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,7) {+.29};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,7) {Expert consensus, 1,792 HPO terms};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,8) {ClinPhen (R)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,8) {+.22};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,8) {Consensus of three clinical experts};
+\node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,9) {String matching (R)};
+\node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,9) {+.004};
+\node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,9) {Manual annotation; agreement not reported};
+\addplot[only marks, mark=o, mark size=2.3pt, thick, color=dbRule] coordinates {(0.239,1) (0.634,2) (0.73,5) (0.49,7) (0.5,8) (0.27,9)};
 \addlegendentry{Comparator: rule- or dictionary-based}
-% comparators: other ML (hybrid / transformer)
-\addplot[only marks, mark=square, mark size=2.1pt, thick, color=dbML]
-  coordinates {(0.61,3) (0.854,4) (0.763,6)};
+\addplot[only marks, mark=square, mark size=2.1pt, thick, color=dbML] coordinates {(0.61,3) (0.854,4) (0.763,6)};
 \addlegendentry{Comparator: other ML method}
-% selected ML model
-\addplot[only marks, mark=*, mark size=2.4pt, color=dbNavy]
-  coordinates {(0.264,1) (0.632,2) (0.44,3) (0.872,4) (0.548,5)
-               (0.82,6) (0.78,7) (0.72,8) (0.274,9)};
+\addplot[only marks, mark=*, mark size=2.4pt, color=dbNavy] coordinates {(0.264,1) (0.632,2) (0.44,3) (0.872,4) (0.548,5) (0.82,6) (0.78,7) (0.72,8) (0.274,9)};
 \addlegendentry{Selected ML model (Table~\ref{tab:accuracy})}
 \end{axis}
 \end{tikzpicture}
 \caption{Within-study comparison of the selected ML model with the
 best-performing comparator evaluated on the same test data and at the same
-evaluation level (Table~\ref{tab:reference}). $\Delta$F1 = selected model minus comparator. Values are comparable within,
-but not across, studies. CR = published case reports; all other studies
-used clinical texts.}
+evaluation level, together with the reference standard of each test
+dataset. Comparator: best-performing other method reported by the same
+study, excluding variants of the selected model; further comparators are
+listed in Table~\ref{tab:variants}. Method family of the comparator: R = rule- or dictionary-based; H =
+hybrid; T = transformer. $\Delta$F1 = selected model minus
+comparator. Values are comparable within, but not across, studies. For
+Arbabi et al., reference findings may not appear verbatim in the text.
+CR = published case reports; all other studies used clinical texts.}
 \label{fig:dumbbell}
-\end{figure}
+\end{figure*}

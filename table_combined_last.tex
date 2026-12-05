@@ -1,0 +1,109 @@
+% ============================================================
+% Table III (two columns): strengths and limitations per method family (A)
+% and recurring sources of mapping error across families (B).
+% Replaces table5_synthesis and table6_errors.
+% Requires: booktabs, tabularx, array
+% ============================================================
+\begin{table*}[!t]
+\caption{Strengths, Limitations and Sources of Error of ML-Based Phenotype
+Mapping as Reported in the Included Studies}
+\label{tab:synthesis}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.3cm}
+  >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+\multicolumn{3}{@{}l}{\textbf{A. Method families}}\\
+\midrule
+\textit{Method family} & \textit{Strengths} & \textit{Limitations} \\
+\addlinespace
+Hybrid (dictionary + ML)
+ & Higher precision than learned
+   recognition~\cite{arbabiIdentifyingClinicalTerms2019,yangRDguruConversationalIntelligent2025};
+   only existing IDs; transparent
+ & Lower recall for non-canonical phrasings; language-specific lexicons;
+   manual lexicon enrichment ($\approx$5\,h per
+   disease)~\cite{faviezEnrichingUMLSBasedPhenotyping2022,faviezEnhancingRareDisease2025} \\
+\addlinespace
+Early ML (NCR)
+ & Higher recall~\cite{arbabiIdentifyingClinicalTerms2019,yangRDguruConversationalIntelligent2025};
+   no annotated corpus needed; open source~\cite{arbabiIdentifyingClinicalTerms2019}
+ & Lower precision; F1 strongly dataset-dependent (0.26 vs.\
+   0.78)~\cite{arbabiIdentifyingClinicalTerms2019,yangEnhancingPhenotypeRecognition2024} \\
+\addlinespace
+Transformer (fine-tuned BERT)
+ & Highest F1 on one clinical corpus; 1--2\,GB RAM for
+   training~\cite{yangEnhancingPhenotypeRecognition2024}
+ & Needs annotated training data; outperformed by GPT on a second corpus;
+   512-token input; separate normalization
+   step~\cite{yangEnhancingPhenotypeRecognition2024} \\
+\addlinespace
+LLM, direct
+ & No task-specific training; large input window
+ & Invalid or incorrect IDs (F1 $\leq$0.44)~\cite{grozaEvaluationGPTModels2024};
+   costs, non-deterministic output, low
+   reproducibility~\cite{grozaEvaluationGPTModels2024}; 14--70\,GB GPU
+   memory~\cite{yangEnhancingPhenotypeRecognition2024} \\
+\addlinespace
+LLM + retrieval
+ & F1 0.10 $\rightarrow$ 0.64 with the same LLM; local open-source
+   models~\cite{garciaImprovingAutomatedDeep2025}
+ & Invalid IDs still possible (10.6--18.8\,\%)~\cite{caiBridgingClinicalNarratives2026};
+   depends on vector database; slow (up to 45\,s per
+   note)~\cite{garciaImprovingAutomatedDeep2025} \\
+\addlinespace
+LLM + matching
+ & Highest F1 among LLM approaches (0.71--0.82); only existing IDs; local
+   models comparable to
+   GPT-4o~\cite{weissenbacherAutomaticGeneticPhenotype2025a,caiBridgingClinicalNarratives2026}
+ & Overly general (parent) terms~\cite{weissenbacherAutomaticGeneticPhenotype2025a};
+   depends on terminology coverage; few non-English evaluations \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{B. Sources of error across method families}}\label{tab:errors}\\
+\midrule
+\textit{Source} & \multicolumn{2}{l}{\textit{Reported findings}} \\
+\addlinespace
+Normalization
+ & \multicolumn{2}{>{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}@{}}{Recognized mention assigned a wrong HPO term: largest error group
+   (45 of 105)~\cite{weissenbacherAutomaticGeneticPhenotype2025a};
+   F1 lower for normalization than for recognition (0.15 vs.\
+   0.25)~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026}} \\
+\addlinespace
+Granularity
+ & \multicolumn{2}{>{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}@{}}{Overly specific descriptions in 72\,\% of 300 unmapped phenotypes, 96\,\%
+   of them mappable to a broader
+   concept~\cite{batailleChallengesOntologyBasedConcept2026}; parent term
+   most frequent error type (20\,\%)~\cite{weissenbacherAutomaticGeneticPhenotype2025a};
+   300 of 315 false positives related to the correct
+   term~\cite{garciaImprovingAutomatedDeep2025}} \\
+\addlinespace
+Terminology coverage
+ & \multicolumn{2}{>{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}@{}}{Only 40\,\% of French expressions mapped; missing synonyms in 30\,\% of
+   unmapped phenotypes; HPO-FR not integrated in the
+   UMLS~\cite{batailleChallengesOntologyBasedConcept2026}; missing French
+   terms in 4 of 5 missed patients~\cite{faviezPerformanceClinicalUtility2024}} \\
+\addlinespace
+Wording
+ & \multicolumn{2}{>{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}@{}}{Non-canonical phrasings~\cite{weissenbacherAutomaticGeneticPhenotype2025a};
+   several phenotypes in one mention
+   (15\,\%)~\cite{batailleChallengesOntologyBasedConcept2026}; lost
+   qualifiers~\cite{zhaoAgenticSystemRare2026}; common words or names read as
+   symptoms~\cite{parikhDatadrivenArchitectureUsing2021}} \\
+\addlinespace
+Clinical context
+ & \multicolumn{2}{>{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}@{}}{Differential diagnoses as main source of false
+   positives~\cite{parikhDatadrivenArchitectureUsing2021}; phenotypes of a
+   patient's child attributed to the
+   patient~\cite{faviezEnhancingRareDisease2025}} \\
+\addlinespace
+Reference standard
+ & \multicolumn{2}{>{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}@{}}{19\,\% annotation errors and 11\,\% debatable
+   annotations~\cite{weissenbacherAutomaticGeneticPhenotype2025a}; 19\,\% of
+   outputs more complete than the
+   reference~\cite{zhaoAgenticSystemRare2026}; overly general gold-standard
+   annotations~\cite{garciaImprovingAutomatedDeep2025}} \\
+\bottomrule
+\end{tabularx}
+\end{table*}

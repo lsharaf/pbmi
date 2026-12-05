@@ -1,0 +1,40 @@
+% Table V (single column): strengths and limitations per method family
+\begin{table}[!t]
+\caption{Strengths and Limitations of the Method Families as Reported in the Included Studies}
+\label{tab:synthesis}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}
+  >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Method family} & \textbf{Strengths} & \textbf{Limitations} \\
+\midrule
+Hybrid (dictionary + ML)
+ & High precision; only valid IDs; transparent
+ & Low recall for non-canonical phrasings; language- and institution-specific
+   dictionaries; manual lexicon enrichment \\
+\addlinespace
+Early ML (CRF, CNN, RNN)
+ & Higher recall; recognizes paraphrases; NCR open source, no annotated
+   corpus needed
+ & Lower precision; mostly needs training data; low F1 on clinical reports \\
+\addlinespace
+Transformers (fine-tuned BERT)
+ & Highest F1 overall; lower computing demands than GPT models
+ & Needs training data; single evaluation corpus; limited input length \\
+\addlinespace
+LLM, direct
+ & No task-specific training; flexible input
+ & Invalid or incorrect IDs; high costs; non-deterministic output; low
+   reproducibility \\
+\addlinespace
+LLM + ontology grounding
+ & Highest F1 among LLM approaches; only valid IDs; local open-source
+   models possible
+ & Overly general (parent) terms; depends on retrieval database; slower
+   processing; few non-English EHRs \\
+\bottomrule
+\end{tabularx}
+\end{table}

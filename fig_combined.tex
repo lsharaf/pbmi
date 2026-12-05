@@ -1,0 +1,103 @@
+% ============================================================
+% Figure (two columns): distribution of the selected F1-scores (a) and
+% their relation to the size of the test data (b). Replaces fig_boxplot
+% and fig_testsize (fig_sample).
+% Requires in preamble: \usepackage{pgfplots}\pgfplotsset{compat=1.17}
+%                       \usepgfplotslibrary{statistics}
+% Quartiles (linear interpolation, n = 9): min .264, Q1 .440, median .632,
+% Q3 .780, max .872; mean .594, SD .228; no values outside 1.5 IQR.
+% ============================================================
+\definecolor{tsNavy}{HTML}{1F3A5F}
+\definecolor{tsMax}{HTML}{2C6E9B}
+\definecolor{tsMin}{HTML}{C8742A}
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}
+\pgfplotsset{
+  f1style/.style={
+    scale only axis, height=0.28\textwidth,
+    ymin=0, ymax=1, ytick={0,0.2,0.4,0.6,0.8,1},
+    tick label style={font=\scriptsize}, label style={font=\footnotesize},
+    axis line style={draw=black!60}, tick style={draw=black!60},
+    ymajorgrids, grid style={draw=black!10},
+  }
+}
+% ---------------- (a) box plot ----------------
+\begin{axis}[f1style, name=pa, width=0.17\textwidth,
+  xmin=0.4, xmax=2.1, xtick=\empty,
+  yticklabels={0,.2,.4,.6,.8,1}, ylabel={F1-score of the selected ML model},
+  clip=false]
+\addplot[boxplot prepared={
+    lower whisker=0.264, lower quartile=0.440, median=0.632,
+    upper quartile=0.780, upper whisker=0.872,
+    draw position=1, box extend=0.5, draw direction=y},
+  draw=tsNavy, fill=tsNavy!12, line width=0.6pt] coordinates {};
+\addplot[only marks, mark=*, mark size=1.8pt, color=tsNavy, fill opacity=0.85]
+  coordinates {(0.92,0.632) (1.08,0.44) (0.95,0.548) (1.10,0.82)
+               (0.90,0.78) (1.06,0.72) (1.12,0.274)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsMin]
+  coordinates {(0.96,0.264)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsMax]
+  coordinates {(1.00,0.872)};
+% mean +/- SD
+\draw[tsNavy, line width=0.6pt]
+  (axis cs:1.65,0.366) -- (axis cs:1.65,0.822)
+  (axis cs:1.57,0.366) -- (axis cs:1.73,0.366)
+  (axis cs:1.57,0.822) -- (axis cs:1.73,0.822);
+\addplot[only marks, mark=diamond*, mark size=2.8pt, color=tsNavy]
+  coordinates {(1.65,0.594)};
+\node[font=\tiny, text=black!75, anchor=north] at (axis cs:1,-0.02)
+  {median, IQR};
+\node[font=\tiny, text=black!75, anchor=north] at (axis cs:1.65,-0.02)
+  {mean $\pm$ SD};
+\end{axis}
+% ---------------- (b) test size ----------------
+\begin{axis}[f1style, at={($(pa.east)+(0.06\textwidth,0)$)}, anchor=west,
+  name=pb, width=0.58\textwidth,
+  xmode=log, xmin=25, xmax=1500, log ticks with fixed point,
+  xtick={30,100,300,1000},
+  yticklabels={},
+  xlabel={Size of test data (texts, log scale)},
+  legend style={font=\scriptsize, at={(0.98,0.03)}, anchor=south east,
+                draw=black!25, fill=white},
+  legend cell align=left]
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsNavy]
+  coordinates {(40,0.632) (454,0.44) (966,0.82) (101,0.72) (109,0.274)};
+\addlegendentry{Clinical texts}
+\addplot[only marks, mark=triangle*, mark size=2.8pt, color=tsNavy!55]
+  coordinates {(102,0.548) (112,0.78)};
+\addlegendentry{Published case reports}
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsMin, forget plot]
+  coordinates {(39,0.264)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=tsMax, forget plot]
+  coordinates {(68,0.872)};
+\begin{scope}[every node/.style={font=\tiny, text=black!75, inner sep=2pt}]
+\node[anchor=west, text=tsMin] at (axis cs:39,0.264)  {Arbabi};
+\node[anchor=west]  at (axis cs:40,0.632)  {Liu};
+\node[anchor=west, text=tsMax] at (axis cs:68,0.872)  {Yang 2024};
+\node[anchor=east]  at (axis cs:102,0.548) {RDguru};
+\node[anchor=south] at (axis cs:112,0.78)  {Garcia};
+\node[anchor=north] at (axis cs:101,0.72)  {Cai};
+\node[anchor=west]  at (axis cs:109,0.274) {Zhai};
+\node[anchor=west]  at (axis cs:454,0.44)  {Groza};
+\node[anchor=east]  at (axis cs:966,0.82)  {Weissenbacher};
+\end{scope}
+\end{axis}
+\node[font=\footnotesize\bfseries, anchor=south west]
+  at ($(pa.north west)+(-0.045\textwidth,0.2em)$) {(a)};
+\node[font=\footnotesize\bfseries, anchor=south west]
+  at ($(pb.north west)+(-0.02\textwidth,0.2em)$) {(b)};
+\end{tikzpicture}
+\caption{F1-scores of the selected ML model per study ($n = 9$,
+Table~\ref{tab:accuracy}). (a) Distribution: box, median (0.632) and
+interquartile range (0.440--0.780); whiskers, minimum and maximum (no value
+lies outside 1.5 times the interquartile range); diamond, mean $\pm$
+standard deviation ($0.594 \pm 0.228$). Lowest (orange) and highest (blue)
+value as highlighted in Table~\ref{tab:accuracy}. (b) Relation to the size
+of the test data; the unit differs between studies (reports, notes,
+examination entries, observations or case texts). No association was found
+(Spearman's $\rho = 0.23$, $p = 0.55$). The scores come from different
+datasets, annotation levels and subtasks and are therefore not directly
+comparable.}
+\label{fig:f1dist}
+\end{figure*}

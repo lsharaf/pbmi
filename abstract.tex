@@ -1,25 +1,27 @@
 \begin{abstract}
-Phenotypic information on rare diseases is largely documented in
-unstructured clinical text, which limits its use for diagnosis,
-interoperable data exchange and registry classification. Automated methods
-can map symptoms from free text to standardized terminologies such as the
-Human Phenotype Ontology, but their accuracy has not been systematically
-assessed. This systematic review examines how accurately natural language
-processing methods, including traditional dictionary-based tools, machine
-learning and large language models, map symptoms of rare diseases from
-clinical text to standardized terminologies, and what their strengths and
-limitations are. PubMed was searched on 3 November 2026, and [XX] records
-were screened according to the PRISMA 2020 guidelines. Nineteen studies
-were included, of which nine reported direct accuracy metrics, two
-evaluated the mapping indirectly and eight assessed only its downstream
-utility. Reported F1-scores ranged from [XX] to [XX]. The highest values
-were achieved by large language models whose output was constrained by the
-ontology, whereas models that generated identifiers directly produced many
-invalid codes. Performance was consistently lower on real clinical
-documents and non-English texts than on published case reports and
-benchmark corpora. Common sources of error were mismatches in granularity,
-missing synonyms and context such as negation. Evidence remains limited by
-small, single-centre datasets and heterogeneous evaluation. Future studies
-should evaluate mapping on real-world, multilingual clinical data against
-transparent reference standards.
+Phenotypic information on rare diseases is often documented in
+unstructured clinical text, making it difficult to use for diagnosis,
+data exchange and research. This systematic review examines how
+accurately machine learning (ML) methods, including large language models
+(LLMs), map phenotypic features from clinical free text to standardized
+terminologies, and what their strengths and limitations are. Following
+PRISMA 2020, PubMed was searched for studies published in the preceding
+ten years (search date 3 November 2026) that applied ML to map symptoms
+or phenotypes of rare diseases in clinical text to a standardized
+terminology. Of 227 screened records, 19 studies were included; nine
+reported direct accuracy metrics, all for the Human Phenotype Ontology
+(HPO). Results were synthesized narratively. The F1-scores of the
+selected models ranged from 0.26 to 0.87. Within studies, ML methods did
+not always outperform rule- or dictionary-based approaches. Pipelines in
+which an LLM extracted phenotypes and identifiers were assigned by
+matching to the ontology performed best, whereas direct generation of
+HPO identifiers by LLMs remained error-prone. Assigning the correct
+concept was the main source of error, mainly because of differences in
+concept specificity, missing synonyms and the clinical context. Good
+performance in downstream tasks did not demonstrate correct mapping.
+Comparability was limited by heterogeneous datasets, reference standards
+and evaluation methods, and most datasets were small, single-centre and
+English. More reliable evaluations on diverse, multi-centre clinical
+datasets are needed to improve the accuracy and practical applicability
+of automated phenotype mapping.
 \end{abstract}

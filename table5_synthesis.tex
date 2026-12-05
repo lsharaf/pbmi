@@ -1,40 +1,61 @@
+% ============================================================
 % Table V (single column): strengths and limitations per method family
+% Requires: booktabs, tabularx, array
+% ============================================================
 \begin{table}[!t]
-\caption{Strengths and Limitations of the Method Families as Reported in the Included Studies}
+\caption{Strengths and Limitations of the Method Families as Reported in
+the Included Studies}
 \label{tab:synthesis}
 \centering
 \scriptsize
 \setlength{\tabcolsep}{2.5pt}
 \renewcommand{\arraystretch}{1.12}
-\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.45cm}
   >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
 \toprule
 \textbf{Method family} & \textbf{Strengths} & \textbf{Limitations} \\
 \midrule
 Hybrid (dictionary + ML)
- & High precision; only valid IDs; transparent
- & Low recall for non-canonical phrasings; language- and institution-specific
-   dictionaries; manual lexicon enrichment \\
+ & Higher precision than learned
+   recognition~\cite{arbabiIdentifyingClinicalTerms2019,yangRDguruConversationalIntelligent2025};
+   only existing IDs; transparent
+ & Lower recall for non-canonical phrasings; language-specific lexicons;
+   manual lexicon enrichment ($\approx$5\,h per
+   disease)~\cite{faviezEnrichingUMLSBasedPhenotyping2022,faviezEnhancingRareDisease2025} \\
 \addlinespace
-Early ML (CRF, CNN, RNN)
- & Higher recall; recognizes paraphrases; NCR open source, no annotated
-   corpus needed
- & Lower precision; mostly needs training data; low F1 on clinical reports \\
+Early ML (NCR)
+ & Higher recall~\cite{arbabiIdentifyingClinicalTerms2019,yangRDguruConversationalIntelligent2025};
+   no annotated corpus needed; open source~\cite{arbabiIdentifyingClinicalTerms2019}
+ & Lower precision; F1 strongly dataset-dependent (0.26 vs.\
+   0.78)~\cite{arbabiIdentifyingClinicalTerms2019,yangEnhancingPhenotypeRecognition2024} \\
 \addlinespace
-Transformers (fine-tuned BERT)
- & Highest F1 overall; lower computing demands than GPT models
- & Needs training data; single evaluation corpus; limited input length \\
+Transformer (fine-tuned BERT)
+ & Highest F1 on one clinical corpus; 1--2\,GB RAM for
+   training~\cite{yangEnhancingPhenotypeRecognition2024}
+ & Needs annotated training data; outperformed by GPT on a second corpus;
+   512-token input; separate normalization
+   step~\cite{yangEnhancingPhenotypeRecognition2024} \\
 \addlinespace
 LLM, direct
- & No task-specific training; flexible input
- & Invalid or incorrect IDs; high costs; non-deterministic output; low
-   reproducibility \\
+ & No task-specific training; large input window
+ & Invalid or incorrect IDs (F1 $\leq$0.44)~\cite{grozaEvaluationGPTModels2024};
+   costs, non-deterministic output, low
+   reproducibility~\cite{grozaEvaluationGPTModels2024}; 14--70\,GB GPU
+   memory~\cite{yangEnhancingPhenotypeRecognition2024} \\
 \addlinespace
-LLM + ontology grounding
- & Highest F1 among LLM approaches; only valid IDs; local open-source
-   models possible
- & Overly general (parent) terms; depends on retrieval database; slower
-   processing; few non-English EHRs \\
+LLM + retrieval
+ & F1 0.10 $\rightarrow$ 0.64 with the same LLM; local open-source
+   models~\cite{garciaImprovingAutomatedDeep2025}
+ & Invalid IDs still possible (10.6--18.8\,\%)~\cite{caiBridgingClinicalNarratives2026};
+   depends on vector database; slow (up to 45\,s per
+   note)~\cite{garciaImprovingAutomatedDeep2025} \\
+\addlinespace
+LLM + matching
+ & Highest F1 among LLM approaches (0.71--0.82); only existing IDs; local
+   models comparable to
+   GPT-4o~\cite{weissenbacherAutomaticGeneticPhenotype2025a,caiBridgingClinicalNarratives2026}
+ & Overly general (parent) terms~\cite{weissenbacherAutomaticGeneticPhenotype2025a};
+   depends on terminology coverage; few non-English evaluations \\
 \bottomrule
 \end{tabularx}
 \end{table}

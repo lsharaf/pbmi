@@ -79,7 +79,8 @@
   langid = {english},
   pmcid = {PMC6533869},
   pmid = {31094361},
-  keywords = {biomedical ontologies,concept recognition,human phenotype ontology,machine learning,medical text mining,phenotyping}
+  keywords = {biomedical ontologies,concept recognition,human phenotype ontology,machine learning,medical text mining,phenotyping},
+  file = {/Users/linaahmed/Zotero/storage/EJCV688I/Arbabi et al. - 2019 - Identifying Clinical Terms in Medical Text Using Ontology-Guided Machine Learning.pdf}
 }
 
 @article{aymeRareDiseasesICD112015,
@@ -112,7 +113,8 @@
   abstract = {Extracting and standardizing phenotypic information from free-text medical reports remains a main challenge in biomedical natural language processing (NLP). Conceptual normalization, which maps textual mentions to standardized vocabularies such as the UMLS or HPO, is a key step for deep phenotyping. Dystrophic epidermolysis bullosa (DEB) is a rare severe and heterogeneous skin disorder causing skin and mucosal fragility that leads to early morbidity and mortality. To better understand the disease's natural history and severity spectrum, it is important to comprehensively identify DEB-related phenotypes. This study aimed to assess a pipeline for automatically mapping clinical terms from textual reports to the UMLS Metathesaurus and to evaluate how well the UMLS covers DEB-related phenotypes. The study was conducted at Necker-Enfants Malades Hospital in Paris, a reference center for rare diseases, using its "Dr Warehouse" database, containing more than 11 million clinical documents. It involved 198 patients with dystrophic epidermolysis bullosa (DEB). Phenotypes were automatically extracted from clinical texts using named entity recognition (NER) and then normalized using a cosine similarity method. Among the 198 DEB patients followed at Necker Hospital, 14,734 documents were analyzed, allowing the extraction of 33,347 phenotypes using an NER model. Of these phenotypes, 13,485 were correctly mapped to a UMLS or HPO concept, while 19,862 were not. A manual evaluation of 300 unmapped phenotypes revealed five main causes of failure: overly specific phenotypes (72\%), missing synonyms in terminologies (30\%), multiple phenotypes within a single extraction (15\%), absence of a real phenotype (9\%), missing concepts in terminologies (3\%), or spelling/grammatical errors (3\%). Despite the initial association failure, a significant proportion of overly specific or poorly formulated phenotypes actually corresponded to existing concepts. These results highlight the limitations of current ontologies and the challenges of automatic medical language processing.},
   langid = {english},
   pmid = {42175393},
-  keywords = {Biological Ontologies,Concept normalization,Data Mining,deep phenotyping,Electronic Health Records,Epidermolysis Bullosa Dystrophica,Humans,Natural Language Processing,Phenotype,Rare Diseases,Unified Medical Language System}
+  keywords = {Biological Ontologies,Concept normalization,Data Mining,deep phenotyping,Electronic Health Records,Epidermolysis Bullosa Dystrophica,Humans,Natural Language Processing,Phenotype,Rare Diseases,Unified Medical Language System},
+  file = {/Users/linaahmed/Zotero/storage/CBA8VJXJ/Bataille et al. - 2026 - Challenges of Ontology-Based Concept Normalization for Deep Phenotyping in Rare Skin Diseases.pdf}
 }
 
 @article{braunIncreasedDiscoverabilityRare2025,
@@ -134,6 +136,19 @@
   file = {/Users/linaahmed/Zotero/storage/RW753R6E/Braun et al. - 2025 - Increased discoverability of rare disease datasets through knowledge graph integration.pdf}
 }
 
+@inproceedings{brownLanguageModelsAre2020,
+  title = {Language {{Models}} Are {{Few-Shot Learners}}},
+  booktitle = {Advances in {{Neural Information Processing Systems}}},
+  author = {Brown, Tom and Mann, Benjamin and Ryder, Nick and Subbiah, Melanie and Kaplan, Jared D and Dhariwal, Prafulla and Neelakantan, Arvind and Shyam, Pranav and Sastry, Girish and Askell, Amanda and Agarwal, Sandhini and {Herbert-Voss}, Ariel and Krueger, Gretchen and Henighan, Tom and Child, Rewon and Ramesh, Aditya and Ziegler, Daniel and Wu, Jeffrey and Winter, Clemens and Hesse, Chris and Chen, Mark and Sigler, Eric and Litwin, Mateusz and Gray, Scott and Chess, Benjamin and Clark, Jack and Berner, Christopher and McCandlish, Sam and Radford, Alec and Sutskever, Ilya and Amodei, Dario},
+  year = 2020,
+  volume = {33},
+  pages = {1877--1901},
+  publisher = {Curran Associates, Inc.},
+  urldate = {2026-12-05},
+  abstract = {We demonstrate that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even becoming competitive with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting.  For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model.  GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks. We also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora.},
+  file = {/Users/linaahmed/Zotero/storage/V9B4JNDA/Brown et al. - 2020 - Language Models are Few-Shot Learners.pdf}
+}
+
 @article{caiBridgingClinicalNarratives2026,
   title = {Bridging Clinical Narratives and Structured Phenotypes with Large Language Models and Sentence Transformers},
   author = {Cai, Jihao and Li, Guozhuang and Yang, Yongxin and Xu, Kexin and Zhao, Sen and Hospedales, Timothy and Zhao, Lina and Yang, Jianle and Wu, Zhihong and Zhang, Terry Jianguo and Chen, Zefu and Wu, Nan},
@@ -148,7 +163,8 @@
   abstract = {Structured phenotypes are important for Mendelian disorder diagnosis, gene-phenotype association studies, and standardized phenotypic data sharing. Although electronic health records (EHRs) contain abundant phenotypic information, much of it is unstructured. Early automated phenotyping methods are rule-based, limiting their ability to capture semantic variability and contextual information. Recent deep learning approaches, including BERT-based models and large language models (LLMs), improve semantic understanding but still face key limitations. BERT-based methods are constrained by limited context windows, requiring text chunking and aggregation for long clinical narratives, while LLMs that directly generate Human Phenotype Ontology (HPO) identifiers may produce non-existent identifiers. To address these challenges, we propose LLM-Enhanced Automated Phenotyping (LEAP), a two-stage framework that integrates an LLM for free-text phenotype extraction with a sentence-transformer model fine-tuned on a large-scale dataset of 5,330,557 instances for HPO mapping. This design handles long inputs while ensuring valid and deterministic HPO identifier outputs. On a real-world EHR test set, LEAP achieves relative improvements of 19.68\%-412.68\% in precision and 44.14\%-298.77\% in F1 score compared with existing tools, while maintaining robust performance on external benchmarks. LEAP can be integrated with gene prioritization tools to provide standardized phenotype inputs for downstream analyses. LEAP is available at phenogemini.org/extract.},
   langid = {english},
   pmid = {41698530},
-  keywords = {Deep Learning,Electronic health records,Electronic Health Records,Human Phenotype Ontology,Humans,Large language model,Large Language Models,Mendelian disorders,Phenotype,Semantics,Sentence transformers}
+  keywords = {Deep Learning,Electronic health records,Electronic Health Records,Human Phenotype Ontology,Humans,Large language model,Large Language Models,Mendelian disorders,Phenotype,Semantics,Sentence transformers},
+  file = {/Users/linaahmed/Zotero/storage/T5MWPS5W/Cai et al. - 2026 - Bridging clinical narratives and structured phenotypes with large language models and sentence trans.pdf}
 }
 
 @article{caolAutomaticEndtoEndSystem2024,
@@ -273,6 +289,13 @@
   langid = {american}
 }
 
+@misc{covidence2026,
+  title = {Covidence Systematic Review Software},
+  author = {{Veritas Health Innovation}},
+  year = 2026,
+  address = {Melbourne, Australia}
+}
+
 @article{danisdCorpusGA4GHPhenopackets2025,
   title = {A Corpus of {{GA4GH}} Phenopackets: {{Case}}-Level Phenotyping for Genomic Diagnostics and Discovery.},
   author = {{Danis D} and {Bamshad MJ} and {Bridges Y} and {Caballero-Oteyza A} and {Cacheiro P} and {Carmody LC} and {Chimirri L} and {Chong JX} and {Coleman B} and {Dalgleish R} and {Freeman PJ} and {Graefe ASL} and {Groza T} and {Hansen P} and {Jacobsen JOB} and {Klocperk A} and {Kusters M} and {Ladewig MS} and {Marcello AJ} and {Mattina T} and {Mungall CJ} and {Munoz-Torres MC} and {Reese JT} and {Rehburg F} and {Reis BCS} and {Schuetz C} and {Smedley D} and {Strauss T} and {Sundaramurthi JC} and {Thun S} and {Wissink K} and {Wagstaff JF} and {Zocche D} and {Haendel MA} and {Robinson PN}},
@@ -329,6 +352,23 @@
   abstract = {BACKGROUND: Systemic lupus erythematosus (SLE) is a rare autoimmune disorder characterized by an unpredictable course of flares and remission with diverse manifestations. Lupus nephritis, one of the major disease manifestations of SLE for organ damage and mortality, is a key component of lupus classification criteria. Accurately identifying lupus nephritis in electronic health records (EHRs) would therefore benefit large cohort observational studies and clinical trials where characterization of the patient population is critical for recruitment, study design, and analysis. Lupus nephritis can be recognized through procedure codes and structured data, such as laboratory tests. However, other critical information documenting lupus nephritis, such as histologic reports from kidney biopsies and prior medical history narratives, require sophisticated text processing to mine information from pathology reports and clinical notes. In this study, we developed algorithms to identify lupus nephritis with and without natural language processing (NLP) using EHR data from the Northwestern Medicine Enterprise Data Warehouse (NMEDW). METHODS: We developed five algorithms: a rule-based algorithm using only structured data (baseline algorithm) and four algorithms using different NLP models. The first NLP model applied simple regular expression for keywords search combined with structured data. The other three NLP models were based on regularized logistic regression and used different sets of features including positive mention of concept unique identifiers (CUIs), number of appearances of CUIs, and a mixture of three components (i.e. a curated list of CUIs, regular expression concepts, structured data) respectively. The baseline algorithm and the best performing NLP algorithm were externally validated on a dataset from Vanderbilt University Medical Center (VUMC). RESULTS: Our best performing NLP model incorporated features from both structured data, regular expression concepts, and mapped concept unique identifiers (CUIs) and showed improved F measure in both the NMEDW (0.41 vs 0.79) and VUMC (0.52 vs 0.93) datasets compared to the baseline lupus nephritis algorithm. CONCLUSION: Our NLP MetaMap mixed model improved the F-measure greatly compared to the structured data only algorithm in both internal and external validation datasets. The NLP algorithms can serve as powerful tools to accurately identify lupus nephritis phenotype in EHR for clinical research and better targeted therapies.}
 }
 
+@inproceedings{devlinBERTPretrainingDeep2019,
+  title = {{{BERT}}: {{Pre}}-Training of {{Deep Bidirectional Transformers}} for {{Language Understanding}}},
+  shorttitle = {{{BERT}}},
+  booktitle = {Proceedings of the 2019 {{Conference}} of the {{North American Chapter}} of the {{Association}} for {{Computational Linguistics}}: {{Human Language Technologies}}, {{Volume}} 1 ({{Long}} and {{Short Papers}})},
+  author = {Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina},
+  editor = {Burstein, Jill and Doran, Christy and Solorio, Thamar},
+  year = 2019,
+  month = jun,
+  pages = {4171--4186},
+  publisher = {Association for Computational Linguistics},
+  address = {Minneapolis, Minnesota},
+  doi = {10.18653/v1/N19-1423},
+  urldate = {2026-12-05},
+  abstract = {We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5 (7.7 point absolute improvement), MultiNLI accuracy to 86.7\% (4.6\% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).},
+  file = {/Users/linaahmed/Zotero/storage/K8WJDDB6/Devlin et al. - 2019 - BERT Pre-training of Deep Bidirectional Transformers for Language Understanding.pdf}
+}
+
 @misc{DigitalCollaborationRare,
   title = {Digital Collaboration on Rare Diseases \textbar{} {{Medical Informatics Initiative}}},
   urldate = {2026-10-04},
@@ -381,7 +421,8 @@
   issn = {13865056},
   doi = {10.1016/j.ijmedinf.2025.106021},
   urldate = {2026-11-21},
-  langid = {english}
+  langid = {english},
+  file = {/Users/linaahmed/Zotero/storage/GU8RIBNE/Faviez et al. - 2025 - Enhancing rare disease detection with deep phenotyping from EHR narratives evaluation on Jeune synd.pdf}
 }
 
 @article{faviezEnrichingUMLSBasedPhenotyping2022,
@@ -398,7 +439,8 @@
   abstract = {The wide adoption of Electronic Health Records (EHR) in hospitals provides unique opportunities for high throughput phenotyping of patients. The phenotype extraction from narrative reports can be performed by using either dictionary-based or data-driven methods. We developed a hybrid pipeline using deep learning to enrich the UMLS Metathesaurus for automatic detection of phenotypes from EHRs. The pipeline was evaluated on a French database of patients with a rare disease characterized by skeletal abnormalities, Jeune syndrome. The results showed a 2.5-fold improvement regarding the number of detected skeletal abnormalities compared to the baseline extraction using the standard release of UMLS. Our method can help enrich the coverage of the UMLS and improve phenotyping, especially for languages other than English.},
   langid = {english},
   pmid = {35612223},
-  keywords = {Algorithms,Deep Learning,deep phenotyping,electronic health records,Electronic Health Records,Ellis-Van Creveld Syndrome,Humans,Named entity recognition,rare disease,Rare Diseases,Unified Medical Language System}
+  keywords = {Algorithms,Deep Learning,deep phenotyping,electronic health records,Electronic Health Records,Ellis-Van Creveld Syndrome,Humans,Named entity recognition,rare disease,Rare Diseases,Unified Medical Language System},
+  file = {/Users/linaahmed/Zotero/storage/Q9TM23DY/Faviez et al. - 2022 - Enriching UMLS-Based Phenotyping of Rare Diseases Using Deep-Learning Evaluation on Jeune Syndrome.pdf}
 }
 
 @article{faviezPerformanceClinicalUtility2024,
@@ -803,6 +845,16 @@
   abstract = {Recently, many long non-coding RNAs (lncRNAs) have been identified and their biological function has been characterized; however, our understanding of their underlying molecular mechanisms related to disease is still limited. To overcome the limitation in experimentally identifying disease-lncRNA associations, computational methods have been proposed as a powerful tool to predict such associations. These methods are usually based on the similarities between diseases or lncRNAs since it was reported that similar diseases are associated with functionally similar lncRNAs. Therefore, prediction performance is highly dependent on how well the similarities can be captured. Previous studies have calculated the similarity between two diseases by mapping exactly each disease to a single Disease Ontology (DO) term, and then use a semantic similarity measure to calculate the similarity between them. However, the problem of this approach is that a disease can be described by more than one DO terms. Until now, there is no annotation database of DO terms for diseases except for genes. In contrast, Human Phenotype Ontology (HPO) is designed to fully annotate human disease phenotypes. Therefore, in this study, we constructed disease similarity networks/matrices using HPO instead of DO. Then, we used these networks/matrices as inputs of two representative machine learning-based and network-based ranking algorithms, that is, regularized least square and heterogeneous graph-based inference, respectively. The results showed that the prediction performance of the two algorithms on HPO-based is better than that on DO-based networks/matrices. In addition, our method can predict 11 novel cancer-associated lncRNAs, which are supported by literature evidence.}
 }
 
+@incollection{lefebvre2025cochrane,
+  title = {Chapter 4: {{Searching}} for and Selecting Studies},
+  booktitle = {Cochrane Handbook for Systematic Reviews of Interventions},
+  author = {Lefebvre, Carol and Glanville, Julie and Briscoe, Simon and Featherstone, Robin and Littlewood, Anne and Metzendorf, Maria-Inti and {Noel-Storr}, Anna and Paynter, Robin and Rader, Tamara and Thomas, James and Wieland, L. Susan},
+  editor = {Higgins, Julian P. T. and Thomas, James and Chandler, Jacqueline and Cumpston, Miranda and Li, Tianjing and Page, Matthew J. and others},
+  year = 2025,
+  edition = {version 6.5.1},
+  publisher = {Cochrane}
+}
+
 @article{liuEnsemblesNaturalLanguage2019,
   title = {Ensembles of Natural Language Processing Systems for Portable Phenotyping Solutions},
   author = {Liu, Cong and Ta, Casey N. and Rogers, James R. and Li, Ziran and Lee, Junghwan and Butler, Alex M. and Shang, Ning and Kury, Fabricio Sampaio Peres and Wang, Liwei and Shen, Feichen and Liu, Hongfang and Ena, Lyudmila and Friedman, Carol and Weng, Chunhua},
@@ -814,7 +866,8 @@
   issn = {15320464},
   doi = {10.1016/j.jbi.2019.103318},
   urldate = {2026-11-21},
-  langid = {english}
+  langid = {english},
+  file = {/Users/linaahmed/Zotero/storage/YX6U9YUC/Liu et al. - 2019 - Ensembles of natural language processing systems for portable phenotyping solutions.pdf}
 }
 
 @article{liuInnovationInformaticsImprove2021,
@@ -912,19 +965,22 @@
   abstract = {MOTIVATION: Automatic phenotype concept recognition from unstructured text remains a challenging task in biomedical text mining research. Previous works that address the task typically use dictionary-based matching methods, which can achieve high precision but suffer from lower recall. Recently, machine learning-based methods have been proposed to identify biomedical concepts, which can recognize more unseen concept synonyms by automatic feature learning. However, most methods require large corpora of manually annotated data for model training, which is difficult to obtain due to the high cost of human annotation. RESULTS: In this article, we propose PhenoTagger, a hybrid method that combines both dictionary and machine learning-based methods to recognize Human Phenotype Ontology (HPO) concepts in unstructured biomedical text. We first use all concepts and synonyms in HPO to construct a dictionary, which is then used to automatically build a distantly supervised training dataset for machine learning. Next, a cutting-edge deep learning model is trained to classify each candidate phrase (n-gram from input sentence) into a corresponding concept label. Finally, the dictionary and machine learning-based prediction results are combined for improved performance. Our method is validated with two HPO corpora, and the results show that PhenoTagger compares favorably to previous methods. In addition, to demonstrate the generalizability of our method, we retrained PhenoTagger using the disease ontology MEDIC for disease concept recognition to investigate the effect of training on different ontologies. Experimental results on the NCBI disease corpus show that PhenoTagger without requiring manually annotated training data achieves competitive performance as compared with state-of-the-art supervised methods. AVAILABILITYAND IMPLEMENTATION: The source code, API information and data for PhenoTagger are freely available at https://github.com/ncbi-nlp/PhenoTagger. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.}
 }
 
-@article{magielskijhClinicalGeneticSpectrum2025,
-  title = {The Clinical and Genetic Spectrum of Paediatric Speech and Language Disorders.},
-  author = {{Magielski JH} and {Ruggiero SM} and {Xian J} and {Parthasarathy S} and {Galer PD} and {Ganesan S} and {Back A} and {McKee JL} and {McSalley I} and {Gonzalez AK} and {Morgan A} and {Donaher J} and {Helbig I}},
-  year = 2025,
+@article{magielskiClinicalGeneticSpectrum2024,
+  title = {The Clinical and Genetic Spectrum of Paediatric Speech and Language Disorders},
+  author = {Magielski, Jan H and Ruggiero, Sarah M and Xian, Julie and Parthasarathy, Shridhar and Galer, Peter D and Ganesan, Shiva and Back, Amanda and McKee, Jillian L and McSalley, Ian and Gonzalez, Alexander K and Morgan, Angela and Donaher, Joseph and Helbig, Ingo},
+  year = 2024,
+  month = oct,
   journal = {Brain},
   volume = {148},
   number = {2},
   pages = {663--674},
-  address = {England},
+  issn = {0006-8950},
   doi = {10.1093/brain/awae264},
-  abstract = {Speech and language disorders are known to have a substantial genetic contribution. Although frequently examined as components of other conditions, research on the genetic basis of linguistic differences as separate phenotypic subgroups has been limited so far. Here, we performed an in-depth characterization of speech and language disorders in 52 143 individuals, reconstructing clinical histories using a large-scale data-mining approach of the electronic medical records from an entire large paediatric healthcare network. The reported frequency of these disorders was the highest between 2 and 5 years old and spanned a spectrum of 26 broad speech and language diagnoses. We used natural language processing to assess the degree to which clinical diagnoses in full-text notes were reflected in ICD-10 diagnosis codes. We found that aphasia and speech apraxia could be retrieved easily through ICD-10 diagnosis codes, whereas stuttering as a speech phenotype was coded in only 12\% of individuals through appropriate ICD-10 codes. We found significant comorbidity of speech and language disorders in neurodevelopmental conditions (30.31\%) and, to a lesser degree, with epilepsies (6.07\%) and movement disorders (2.05\%). The most common genetic disorders retrievable in our analysis of electronic medical records were STXBP1 (n = 21), PTEN (n = 20) and CACNA1A (n = 18). When assessing associations of genetic diagnoses with specific linguistic phenotypes, we observed associations of STXBP1 and aphasia (P = 8.57 \texttimes{} 10-7, 95\% confidence interval = 18.62-130.39) and MYO7A with speech and language development delay attributable to hearing loss (P = 1.24 \texttimes{} 10-5, 95\% confidence interval = 17.46-infinity). Finally, in a sub-cohort of 726 individuals with whole-exome sequencing data, we identified an enrichment of rare variants in neuronal receptor pathways, in addition to associations of UQCRC1 and KIF17 with expressive aphasia, MROH8 and BCHE with poor speech, and USP37, SLC22A9 and UMODL1 with aphasia. In summary, our study outlines the landscape of paediatric speech and language disorders, confirming the phenotypic complexity of linguistic traits and novel genotype-phenotype associations. Subgroups of paediatric speech and language disorders differ significantly with respect to the composition of monogenic aetiologies.},
-  keywords = {Adolescent,Child,Child Preschool,Electronic Health Records,electronic medical records,Female,genetics,Human Phenotype Ontology,Humans,Infant,language disorder,Language Disorders,Male,Phenotype,speech disorder,Speech Disorders},
-  file = {/Users/linaahmed/Zotero/storage/SV2K7IZG/Magielski et al. - 2025 - The clinical and genetic spectrum of paediatric speech and language disorders.pdf}
+  urldate = {2026-12-03},
+  abstract = {Speech and language disorders are known to have a substantial genetic contribution. Although frequently examined as components of other conditions, research on the genetic basis of linguistic differences as separate phenotypic subgroups has been limited so far., Here, we performed an in-depth characterization of speech and language disorders in 52 143 individuals, reconstructing clinical histories using a large-scale data-mining approach of the electronic medical records from an entire large paediatric healthcare network., The reported frequency of these disorders was the highest between 2 and 5 years old and spanned a spectrum of 26 broad speech and language diagnoses. We used natural language processing to assess the degree to which clinical diagnoses in full-text notes were reflected in ICD-10 diagnosis codes. We found that aphasia and speech apraxia could be retrieved easily through ICD-10 diagnosis codes, whereas stuttering as a speech phenotype was coded in only 12\% of individuals through appropriate ICD-10 codes. We found significant comorbidity of speech and language disorders in neurodevelopmental conditions (30.31\%) and, to a lesser degree, with epilepsies (6.07\%) and movement disorders (2.05\%). The most common genetic disorders retrievable in our analysis of electronic medical records were STXBP1 (n = 21), PTEN (n = 20) and CACNA1A (n = 18). When assessing associations of genetic diagnoses with specific linguistic phenotypes, we observed associations of STXBP1 and aphasia (P = 8.57 \texttimes{} 10-7, 95\% confidence interval = 18.62--130.39) and MYO7A with speech and language development delay attributable to hearing loss (P = 1.24 \texttimes{} 10-5, 95\% confidence interval = 17.46--infinity). Finally, in a sub-cohort of 726 individuals with whole-exome sequencing data, we identified an enrichment of rare variants in neuronal receptor pathways, in addition to associations of UQCRC1 and KIF17 with expressive aphasia, MROH8 and BCHE with poor speech, and USP37, SLC22A9 and UMODL1 with aphasia., In summary, our study outlines the landscape of paediatric speech and language disorders, confirming the phenotypic complexity of linguistic traits and novel genotype--phenotype associations. Subgroups of paediatric speech and language disorders differ significantly with respect to the composition of monogenic aetiologies., Magielski et al. perform an in-depth characterization of paediatric speech and language disorders by mining the medical records of more than 50 000 individuals, including a sub-cohort with whole exome sequencing data. The results confirm the phenotypic complexity of linguistic traits and identify novel genotype-phenotype associations.},
+  pmcid = {PMC11788197},
+  pmid = {39412438},
+  file = {/Users/linaahmed/Zotero/storage/GN7CWIK6/Magielski et al. - 2024 - The clinical and genetic spectrum of paediatric speech and language disorders.pdf}
 }
 
 @article{maoDigitalHealthTechnology2025,
@@ -1086,6 +1142,26 @@
   howpublished = {https://www.orpha.net/},
   langid = {english},
   file = {/Users/linaahmed/Zotero/storage/4DC2K9JV/www.orpha.net.html}
+}
+
+@article{pagePRISMA2020Statement2021,
+  title = {The {{PRISMA}} 2020 Statement: {{An}} Updated Guideline for Reporting Systematic Reviews},
+  shorttitle = {The {{PRISMA}} 2020 Statement},
+  author = {Page, Matthew J. and McKenzie, Joanne E. and Bossuyt, Patrick M. and Boutron, Isabelle and Hoffmann, Tammy C. and Mulrow, Cynthia D. and Shamseer, Larissa and Tetzlaff, Jennifer M. and Akl, Elie A. and Brennan, Sue E. and Chou, Roger and Glanville, Julie and Grimshaw, Jeremy M. and Hr{\'o}bjartsson, Asbj{\o}rn and Lalu, Manoj M. and Li, Tianjing and Loder, Elizabeth W. and {Mayo-Wilson}, Evan and McDonald, Steve and McGuinness, Luke A. and Stewart, Lesley A. and Thomas, James and Tricco, Andrea C. and Welch, Vivian A. and Whiting, Penny and Moher, David},
+  year = 2021,
+  month = mar,
+  journal = {BMJ (Clinical research ed.)},
+  volume = {372},
+  pages = {n71},
+  publisher = {British Medical Journal Publishing Group},
+  issn = {1756-1833},
+  doi = {10.1136/bmj.n71},
+  urldate = {2026-11-27},
+  abstract = {{$<$}p{$>$}The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement, published in 2009, was designed to help systematic reviewers transparently report why the review was done, what the authors did, and what they found. Over the past decade, advances in systematic review methodology and terminology have necessitated an update to the guideline. The PRISMA 2020 statement replaces the 2009 statement and includes new reporting guidance that reflects advances in methods to identify, select, appraise, and synthesise studies. The structure and presentation of the items have been modified to facilitate implementation. In this article, we present the PRISMA 2020 27-item checklist, an expanded checklist that details reporting recommendations for each item, the PRISMA 2020 abstract checklist, and the revised flow diagrams for original and updated reviews.{$<$}/p{$>$}},
+  chapter = {Research Methods \&amp; Reporting},
+  copyright = {\copyright{} Author(s) (or their employer(s)) 2019. Re-use permitted under CC BY. No commercial re-use. See rights and permissions. Published by BMJ.. http://creativecommons.org/licenses/by/4.0/This is an Open Access article distributed in accordance with the terms of the Creative Commons Attribution (CC BY 4.0) license, which permits others to distribute, remix, adapt and build upon this work, for commercial use, provided the original work is properly cited. See: http://creativecommons.org/licenses/by/4.0/.},
+  langid = {english},
+  pmid = {33782057}
 }
 
 @article{paolidOpportunitiesChallengesAutomated2026,
@@ -1342,6 +1418,18 @@
   abstract = {Diagnostic delay is common in mitochondrial disease, and its drivers remain unclear despite advances in molecular diagnostics. We retrospectively analyzed 61 individuals with molecularly confirmed mitochondrial disease at the Mount Sinai Mitochondrial Disease Clinic, diagnosed after 2016. Diagnostic delay was partitioned into intervals from symptom onset to clinical suspicion, and from suspicion to molecular diagnosis. Demographic, phenotypic, and genetic data were abstracted from health records, and Human Phenotype Ontology terms were compared before and after diagnosis using ClinPhen. Most delays occurred between symptom onset and clinical suspicion (mean 8.17\,years) rather than after suspicion (mean 1.28\,years), yielding a mean total delay of 8.22\,years (median 3.0). Delay decreased sharply by year of birth (r\,=\,-0.99, p\,{$<$}\,49.92\,\texttimes\,10(-39)) and symptom onset (r\,=\,-0.96, p\,{$<$}\,8.14\,\texttimes\,10(-27)), but showed no meaningful trend with year of diagnosis. Canonical features such as seizures, hypotonia, and stroke were frequently documented years before suspicion, underscoring missed opportunities. Diagnostic delay may reflect missed recognition rather than testing limitations. Systematic capture of early phenotypes and AI/NLP-based mining of electronic health records could proactively flag patients for reflexive sequencing, shortening diagnostic delay.}
 }
 
+@inproceedings{vaswaniAttentionAllYou2017,
+  title = {Attention Is {{All}} You {{Need}}},
+  booktitle = {Advances in {{Neural Information Processing Systems}}},
+  author = {Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N and ukasz Kaiser, {\L} and Polosukhin, Illia},
+  year = 2017,
+  volume = {30},
+  publisher = {Curran Associates, Inc.},
+  urldate = {2026-12-05},
+  abstract = {The dominant sequence transduction models are based on complex recurrent orconvolutional neural networks in an encoder and decoder configuration. The best performing such models also connect the encoder and decoder through an attentionm echanisms.  We propose a novel, simple network architecture based solely onan attention mechanism, dispensing with recurrence and convolutions entirely.Experiments on two machine translation tasks show these models to be superiorin quality while being more parallelizable and requiring significantly less timeto train. Our single model with 165 million parameters, achieves 27.5 BLEU onEnglish-to-German translation, improving over the existing best ensemble result by over 1 BLEU. On English-to-French translation, we outperform the previoussingle state-of-the-art with model by 0.7 BLEU, achieving a BLEU score of 41.1.},
+  file = {/Users/linaahmed/Zotero/storage/AJA63UGM/Vaswani et al. - 2017 - Attention is All you Need.pdf}
+}
+
 @article{wangaFinetuningLargeLanguage2024,
   title = {Fine-Tuning Large Language Models for Rare Disease Concept Normalization.},
   author = {{Wang A} and {Liu C} and {Yang J} and {Weng C}},
@@ -1498,7 +1586,7 @@
   pmcid = {PMC10801236},
   pmid = {38264716},
   keywords = {BERT,clinical notes,electronic health records,GPT,Human Phenotype Ontology,named entity recognition,transformer},
-  file = {/Users/linaahmed/Zotero/storage/HZSI6NZQ/Yang et al. - 2024 - Enhancing phenotype recognition in clinical notes using large language models PhenoBCBERT and Pheno.pdf}
+  file = {/Users/linaahmed/Zotero/storage/2WDF8GSZ/Yang et al. - 2024 - Enhancing phenotype recognition in clinical notes using large language models PhenoBCBERT and Pheno.pdf}
 }
 
 @article{yangRDguruConversationalIntelligent2025,
@@ -1573,7 +1661,8 @@
   langid = {english},
   pmcid = {PMC13091819},
   pmid = {42011232},
-  keywords = {Disease phenotype enhancement,Disease prioritization,Human phenotype ontology,Medical decision support system,Named entity recognition,Neuromuscular rare diseases}
+  keywords = {Disease phenotype enhancement,Disease prioritization,Human phenotype ontology,Medical decision support system,Named entity recognition,Neuromuscular rare diseases},
+  file = {/Users/linaahmed/Zotero/storage/A5GVJ82Q/Zhai et al. - 2026 - PhenoRareAI Phenotype-based intelligent diagnosis for rare neuromuscular disorders of glycogen stor.pdf}
 }
 
 @article{zhaiwInvestigationSynonymExpansion2026,
@@ -1657,34 +1746,3 @@
   abstract = {Patients with rare diseases commonly suffer from severe symptoms as well as chronic and sometimes life-threatening effects. Not only the rarity of the diseases but also the poor documentation of rare diseases often leads to an immense delay in diagnosis. One of the main problems here is the inadequate coding with common classifications such as the International Statistical Classification of Diseases and Related Health Problems. Instead, the ORPHAcode enables precise naming of the diseases. So far, just few approaches report in detail how the technical implementation of the ORPHAcode is done in clinical practice and for research. We present a concept and implementation of storing and mapping of ORPHAcodes. The Transition Database for Rare Diseases contains all the information of the Orphanet catalog and serves as the basis for documentation in the clinical information system as well as for monitoring Key Performance Indicators for rare diseases at the hospital. The five-step process (especially using open source tools and the DataVault 2.0 logic) for set-up the Transition Database allows the approach to be adapted to local conditions as well as to be extended for additional terminologies and ontologies.},
   langid = {english}
 }
-
-@article{pagePRISMA2020Statement2021,
-  title = {The {{PRISMA}} 2020 Statement: An Updated Guideline for Reporting Systematic Reviews},
-  shorttitle = {The {{PRISMA}} 2020 Statement},
-  author = {Page, Matthew J. and McKenzie, Joanne E. and Bossuyt, Patrick M. and Boutron, Isabelle and Hoffmann, Tammy C. and Mulrow, Cynthia D. and Shamseer, Larissa and Tetzlaff, Jennifer M. and Akl, Elie A. and Brennan, Sue E. and Chou, Roger and Glanville, Julie and Grimshaw, Jeremy M. and Hr{\'o}bjartsson, Asbj{\o}rn and Lalu, Manoj M. and Li, Tianjing and Loder, Elizabeth W. and {Mayo-Wilson}, Evan and McDonald, Steve and McGuinness, Luke A. and Stewart, Lesley A. and Thomas, James and Tricco, Andrea C. and Welch, Vivian A. and Whiting, Penny and Moher, David},
-  year = 2021,
-  month = mar,
-  journal = {BMJ},
-  volume = {372},
-  pages = {n71},
-  publisher = {British Medical Journal Publishing Group},
-  issn = {1756-1833},
-  doi = {10.1136/bmj.n71},
-  urldate = {2026-11-27},
-  abstract = {{$<$}p{$>$}The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement, published in 2009, was designed to help systematic reviewers transparently report why the review was done, what the authors did, and what they found. Over the past decade, advances in systematic review methodology and terminology have necessitated an update to the guideline. The PRISMA 2020 statement replaces the 2009 statement and includes new reporting guidance that reflects advances in methods to identify, select, appraise, and synthesise studies. The structure and presentation of the items have been modified to facilitate implementation. In this article, we present the PRISMA 2020 27-item checklist, an expanded checklist that details reporting recommendations for each item, the PRISMA 2020 abstract checklist, and the revised flow diagrams for original and updated reviews.{$<$}/p{$>$}},
-  chapter = {Research Methods \&amp; Reporting},
-  copyright = {\copyright{} Author(s) (or their employer(s)) 2019. Re-use permitted under CC                 BY. No commercial re-use. See rights and permissions. Published by                 BMJ.. http://creativecommons.org/licenses/by/4.0/This is an Open Access article distributed in accordance with the terms of the Creative Commons Attribution (CC BY 4.0) license, which permits others to distribute, remix, adapt and build upon this work, for commercial use, provided the original work is properly cited. See: http://creativecommons.org/licenses/by/4.0/.},
-  langid = {english},
-  pmid = {33782057}
-}
-
-@misc{covidence2026,
-  author = {{Veritas Health Innovation}},
-  title = {Covidence Systematic Review Software},
-  year = {2026},
-  address = {Melbourne, Australia},
-  url = {https://www.covidence.org}
-}
-
-
-

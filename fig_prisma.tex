@@ -1,28 +1,30 @@
 % PRISMA 2020 flow diagram (TikZ) – needs in preamble:
 % \usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+% \usepackage[T1,OT1]{fontenc}
+\definecolor{prismaNavy}{HTML}{1F3A5F}
 \begin{figure}[!t]
 \centering
 \begin{tikzpicture}[
-  font=\scriptsize,
-  box/.style={draw, rounded corners=1pt, align=left, text width=3.55cm,
+  font=\scriptsize\fontencoding{T1}\fontfamily{Inter-TLF}\selectfont,
+  box/.style={draw, rounded corners=1pt, align=left, text width=3.3cm,
               inner sep=3pt, minimum height=0.75cm},
-  side/.style={box, text width=3.75cm},
+  side/.style={box, text width=4.2cm},
   arr/.style={-{Stealth[length=4pt]}, semithick},
-  phase/.style={fill=blue!60!black, text=white, font=\scriptsize\bfseries,
-                rotate=90, anchor=center, inner sep=2pt}
+  phase/.style={fill=prismaNavy, text=white,
+              rotate=90, anchor=center, inner sep=2pt,
+              minimum height=0.45cm, text height=1.6ex, text depth=0.4ex}
 ]
 % --- main column
-\node[box] (db) {Records identified from PubMed\\(search date 3 Nov 2026)\\(n = 230)};
+\node[box] (db) {Records identified\\from PubMed\\(search date 3 Nov 2026)\\(n = 230)};
 \node[box, below=0.95cm of db] (scr) {Records screened\\(title/abstract)\\(n = 227)};
-\node[box, below=0.6cm of scr] (elig) {Reports assessed for eligibility\\(full text)\\(n = 76)};
-
+\node[box, below=0.6cm of scr] (elig) {Reports assessed for\\eligibility (full text)\\(n = 76)};
 
 % --- side column
-\node[side, anchor=west] (dup) at ($(scr.east |- {$(db.south)!0.5!(scr.north)$})+(0.35,0)$) {Duplicates removed (n = 3)};
-\node[side, right=0.35cm of scr] (exs) {Records excluded (n = 151)};
-\node[side, right=0.35cm of elig, anchor=north west, yshift=0.37cm] (exf)
+\node[side, anchor=west] (dup) at ($(scr.east |- {$(db.south)!0.5!(scr.north)$})+(0.3,0)$) {Duplicates removed (n = 3)};
+\node[side, right=0.3cm of scr] (exs) {Records excluded (n = 151)};
+\node[side, right=0.3cm of elig, anchor=north west, yshift=0.37cm] (exf)
   {Reports excluded (n = 57):\\[1pt]
-   \begin{tabular}{@{}l@{\hspace{3pt}}r@{}}
+   \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
    Not a rare disease & 16\\
    No ML-based mapping & 13\\
    No mapping to a terminology & 11\\
@@ -30,9 +32,9 @@
    No symptoms/phenotypes & 6\\
    Preprint & 1\\
    Language not read by authors & 1
-   \end{tabular}};
+   \end{tabular*}};
 
-\node[box, anchor=north] (inc) at ($(elig.south |- exf.south)+(0,-0.45)$)
+\node[box, anchor=north] (inc) at ($(elig.south |- exf.south)+(0,-0.35)$)
   {Studies included in review\\(n = 19)};
 
 % --- arrows
@@ -44,11 +46,18 @@
 \draw[arr] (elig) -- (inc);
 
 % --- phase bars
-\coordinate (L) at ($(db.west)+(-0.25,0)$);
-\node[phase, minimum width=1.75cm] at ($(L |- db.north)!0.5!(L |- dup.south)$) {Identification};
-\path let \p1=($(L |- scr.north)$), \p2=($(L |- exf.south)$) in
+\coordinate (L) at ($(db.west)+(-0.35,0)$);
+\def\pad{0.15}  % Überstand oben/unten
+\def\gap{0.1}   % Lücke zwischen den Balken
+% Grenzen zwischen den Phasen: Mitte der Lücke zwischen den Boxen
+\coordinate (b1) at ($(L |- dup.south)!0.5!(L |- scr.north)$);
+\coordinate (b2) at ($(L |- exf.south)!0.5!(L |- inc.north)$);
+\path let \p1=($(L |- db.north)+(0,\pad)$), \p2=($(b1)+(0,\gap/2)$) in
+  node[phase, minimum width={\y1-\y2}] at ($(\p1)!0.5!(\p2)$) {Identification};
+\path let \p1=($(b1)-(0,\gap/2)$), \p2=($(b2)+(0,\gap/2)$) in
   node[phase, minimum width={\y1-\y2}] at ($(\p1)!0.5!(\p2)$) {Screening};
-\node[phase, minimum width=0.75cm] at (L |- inc) {Included};
+\path let \p1=($(b2)-(0,\gap/2)$), \p2=($(L |- inc.south)-(0,\pad)$) in
+  node[phase, minimum width={\y1-\y2}] at ($(\p1)!0.5!(\p2)$) {Included};
 \end{tikzpicture}
 \caption{PRISMA 2020 flow diagram of study selection.}
 \label{fig:prisma}

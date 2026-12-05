@@ -22,21 +22,15 @@ or coded data, clinical free text captures qualitative and
 contextual information about patients and their clinical 
 presentation.
 
-Eligible methodological approaches were categorized into three 
-groups: (1) traditional natural language processing (NLP) tools 
-based on dictionaries, rules, and linguistic patterns 
-(e.g., cTAKES, MetaMapLite, and NCBO Annotator); 
-(2) machine learning (ML) approaches, including conditional 
-random fields (CRFs), convolutional and recurrent neural 
-networks (e.g., biGRU-CRF), embedding-based concept matching, 
-and transformer-based models such as BERT; and 
-(3) approaches based on large language models (LLMs). 
-Hybrid approaches combining multiple methodological components 
-were also eligible and were classified according to the component 
-responsible for mapping clinical concepts to a standardized 
-terminology. Machine learning was understood in a broad sense, 
-encompassing both conventional and more recent learning-based 
-approaches.
+Eligible methodological approaches had to include at least one
+learned component in the mapping pipeline: (1) hybrid systems combining
+dictionary- or rule-based recognition with a learned component, such as
+machine learning-based context detection or ensembles; (2) machine
+learning approaches, including conditional random fields, convolutional
+and recurrent neural networks (e.g., biGRU-CRF), embedding-based concept
+matching and transformer-based models such as BERT; and (3) approaches
+based on large language models (LLMs). Purely dictionary- and rule-based
+tools without a learned component were excluded.
 
 Studies were excluded if they did not address rare diseases, 
 did not employ an eligible methodological approach, or did not 
@@ -118,6 +112,13 @@ model. All other extracted results are reported in
 Table~\ref{tab:variants}. As the studies differed in tasks, reference
 standards and matching criteria, results were synthesized narratively and
 not pooled.
+
+Results were grouped by method family (Fig.~\ref{fig:methods}); sources
+of error, text source and language were synthesized across families.
+The F1-scores of the selected results were summarized descriptively
+(median, interquartile range, mean and standard deviation), and their
+association with the size of the test data was explored using
+Spearman's rank correlation.
 
 The complete data extraction template is provided in 
 Appendix~\ref{app:data_extraction}.
