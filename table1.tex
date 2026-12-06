@@ -24,35 +24,35 @@ Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & Undiagnosed genetic dise
 Liu 2019~\cite{liuEnsemblesNaturalLanguage2019} & Not disease-specific; Turner syndrome (case reports) & Paediatric notes, 2 institutions; case report abstracts (EN) & n.r.; 50 clinical notes (40 NYP/CUIMC, 10 Mayo); 50 case report abstracts & HPO & Direct (P/R/F1)  \\
 Groza 2024~\cite{grozaEvaluationGPTModels2024} & Genetic and rare disorders & Dysmorphology exam notes (EN) & 454 exam entries & HPO & Direct (P/R/F1)  \\
 Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & Rare genetic diseases; intellectual disability & EHR notes; ID-68 clinical notes (EN) & n.r.; 3,860 EHR notes; 68 clinical notes (ID-68) & HPO & Direct (P/R/F1)  \\
-Yang 2025 (RDguru)~\cite{yangRDguruConversationalIntelligent2025} & 92 rare diseases & Published case reports (EN) & 102 published cases (one description each) & HPO; ORPHA & Direct (P/R/F1)  \\
+Yang 2025 (RDguru)~\cite{yangRDguruConversationalIntelligent2025} & 92 rare diseases & Published case reports (EN) & 102 published cases (one description each) & HPO; Orphanet & Direct (P/R/F1)  \\
 Weissenbacher 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025a} & Suspected rare genetic diseases (paediatric) & Dysmorphology exam observations (EN) & 1,652 patients; 3,136 observations & HPO & Direct (P/R/F1)  \\
-Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & Rare genetic conditions & Published case reports (EN) & 112 published cases$^{\mathrm{b}}$ (112 case reports) & HPO & Direct (P/R/F1)  \\
+Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & Rare genetic conditions & Published case reports (EN) & 112 published cases$^{1}$ (112 case reports) & HPO & Direct (P/R/F1)  \\
 Cai 2026 (LEAP)~\cite{caiBridgingClinicalNarratives2026} & Mendelian disorders & EHR records; case reports (n.r.) & 101 patients (101 EHR records); 116 published cases (116 case reports) & HPO & Direct (P/R/F1)  \\
 Zhai 2026 (PhenoRareAI)~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} & Glycogen storage disease II; spinal muscular atrophy & EHR records, 3 hospitals (ZH) & 109 patients (57 GSD II, 52 SMA); 109 EHR records & HPO (CHPO); OMIM & Direct (P/R/F1)  \\
 \midrule
 \multicolumn{6}{@{}l}{\textit{Studies evaluating mapping indirectly (n = 2)}}\\
 \midrule
 Bataille 2026~\cite{batailleChallengesOntologyBasedConcept2026} & Dystrophic epidermolysis bullosa & EHR reports (FR) & 198 patients; 14,734 documents & UMLS, HPO-FR & Indirect (sample precision)  \\
-Zhao 2026 (DeepRare) \cite{zhaoAgenticSystemRare2026} & 2,919 rare diseases & EHRs, case reports, HPO lists (EN, ZH) & 6,401 cases (diagnosis); 366 records (mapping) & HPO; Orphanet, OMIM & Indirect (expert rating)$^{\mathrm{a}}$  \\
+Zhao 2026 (DeepRare)~\cite{zhaoAgenticSystemRare2026} & 2,919 rare diseases & EHRs, case reports, HPO lists (EN, ZH) & 6,401 cases (diagnosis); 366 records (mapping) & HPO; Orphanet, OMIM & Indirect (expert rating)$^{2}$  \\
 \midrule
 \multicolumn{6}{@{}l}{\textit{Studies evaluating downstream or clinical utility only (n = 8)}}\\
 \midrule
-Parikh 2021 \cite{parikhDatadrivenArchitectureUsing2021} & Rare monogenic disorders & EHR notes (EN) & 64 patients (52 training, 12 test) & HPO & None (gene prioritization)  \\
-De La Vega 2021 \cite{delavegaArtificialIntelligenceEnables2021} & Rare genetic diseases (mostly NICU) & EHR notes (EN) & 193 patients (119 + 60 + 14) & HPO & None (gene prioritization)  \\
+Parikh 2021~\cite{parikhDatadrivenArchitectureUsing2021} & Rare monogenic disorders & EHR notes (EN) & 64 patients (52 training, 12 test) & HPO & None (gene prioritization)  \\
+De La Vega 2021~\cite{delavegaArtificialIntelligenceEnables2021} & Rare genetic diseases (mostly NICU) & EHR notes (EN) & 193 patients (119 + 60 + 14) & HPO & None (gene prioritization)  \\
 Faviez 2022~\cite{faviezEnrichingUMLSBasedPhenotyping2022} & Jeune syndrome & EHR reports (FR) & 35 patients; 771 documents (524 training, 247 test) & UMLS & None (coverage counts)  \\
 Chen 2023~\cite{chenImprovingPatientSimilarity2023} & Ciliopathies & EHR reports (FR) & 148 patients; 5,470 reports & HPO & None (patient similarity)  \\
-Faviez 2024 \cite{faviezPerformanceClinicalUtility2024} & NPHP1-related ciliopathy & EHR reports (FR) & 7,261 patients (30 cases, 7,231 controls) & UMLS, HPO & None (patient classification)  \\
-Lo Barco 2024 \cite{lobarcoNaturalHistoryRare2024} & Dravet syndrome & EHR reports (FR) & 612 patients (56 cases, 556 controls) & UMLS & None (natural history)  \\
-Magielski 2024 \cite{magielskiClinicalGeneticSpectrum2024} & Paediatric speech and language disorders & EHR notes (EN) & n.r.\ (sub-cohort of 52,143 children) & HPO; ICD-10 & None (ICD visibility)  \\
-Faviez 2025 \cite{faviezEnhancingRareDisease2025} & Jeune syndrome & EHR reports (FR) & 10,024 patients (24 cases, 10,000 controls) & UMLS, HPO & None (patient classification)  \\
+Faviez 2024~\cite{faviezPerformanceClinicalUtility2024} & NPHP1-related ciliopathy & EHR reports (FR) & 7,261 patients (30 cases, 7,231 controls) & UMLS, HPO & None (patient classification)  \\
+Lo Barco 2024~\cite{lobarcoNaturalHistoryRare2024} & Dravet syndrome & EHR reports (FR) & 612 patients (56 cases, 556 controls) & UMLS & None (natural history)  \\
+Magielski 2024~\cite{magielskiClinicalGeneticSpectrum2024} & (Rare) paediatric speech and language disorders & EHR notes (EN) & n.r.\ (sub-cohort of 52,143 children) & HPO; ICD-10 & None (ICD visibility)  \\
+Faviez 2025~\cite{faviezEnhancingRareDisease2025} & Jeune syndrome & EHR reports (FR) & 10,024 patients (24 cases, 10,000 controls) & UMLS, HPO & None (patient classification)  \\
 \bottomrule
 \end{tabularx}
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}
 \scriptsize
-Sample: number of patients or cases (for published case reports, number of cases), followed by the number of texts analysed. Only datasets of texts describing individual patients are listed; evaluations on general biomedical literature (e.g., abstract corpora) were not extracted. EN = English; FR = French; ZH = Chinese; n.r.\ = not reported; P/R/F1 = precision, recall, F1-score; UDP = Undiagnosed Diseases Program; NICU = neonatal intensive care unit.
-$^{\mathrm{a}}$Reported in the supplementary material only.
-$^{\mathrm{b}}$Each case describes one or two patients. GSD II = glycogen storage disease type II; SMA = spinal muscular atrophy.
+Sample: number of patients or cases (for published case reports, number of cases), followed by the number of texts analysed. Only datasets of texts describing individual patients are listed; evaluations on general biomedical literature (e.g., abstract corpora) were not extracted. Terminology: target of the phenotype mapping, followed after a semicolon by terminologies used only for disease ranking or comparison. EN = English; FR = French; ZH = Chinese; n.r.\ = not reported; P/R/F1 = precision, recall, F1-score; UDP = Undiagnosed Diseases Program; NICU = neonatal intensive care unit; GSD II = glycogen storage disease type II; SMA = spinal muscular atrophy.
+$^{1}$Each case describes one or two patients.
+$^{2}$Reported in the supplementary material only.
 \end{minipage}
 \end{table*}

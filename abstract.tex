@@ -8,20 +8,22 @@ terminologies, and what their strengths and limitations are. Following
 PRISMA 2020, PubMed was searched for studies published in the preceding
 ten years (search date 3 November 2026) that applied ML to map symptoms
 or phenotypes of rare diseases in clinical text to a standardized
-terminology. Of 227 screened records, 19 studies were included; nine
-reported direct accuracy metrics, all for the Human Phenotype Ontology
-(HPO). Results were synthesized narratively. The F1-scores of the
+terminology. Of 227 screened records, 19 studies were included, of which
+nine reported direct accuracy metrics, all for the Human Phenotype
+Ontology (HPO). Results were analysed narratively. The F1-scores of the
 selected models ranged from 0.26 to 0.87. Within studies, ML methods did
 not always outperform rule- or dictionary-based approaches. Pipelines in
 which an LLM extracted phenotypes and identifiers were assigned by
-matching to the ontology achieved the highest F1-scores among LLM approaches, whereas direct generation of
-HPO identifiers by LLMs remained error-prone. Assigning the correct
-concept was the larger source of error in studies that reported both steps, mainly because of differences in
-concept specificity, missing synonyms and the clinical context. Good
-performance in downstream tasks did not demonstrate correct mapping.
-Comparability was limited by heterogeneous datasets, reference standards
-and evaluation methods, and most datasets were small, single-centre and
-English. More reliable evaluations on diverse, multi-centre clinical
+matching to the ontology achieved the highest F1-scores among LLM
+approaches, whereas LLMs that generated HPO identifiers directly
+frequently produced invalid or incorrect identifiers. Assigning the
+correct concept was the larger source of error in studies that reported
+both steps, mainly because of differences in concept specificity, missing
+synonyms and the clinical context. Good performance in downstream tasks
+did not indicate whether the mapping was correct. Comparability was
+limited by heterogeneous datasets, reference standards and evaluation
+methods, and most datasets were small, came from single centres and were
+in English. More reliable evaluations on diverse, multi-centre clinical
 datasets are needed to improve the accuracy and practical applicability
 of automated phenotype mapping.
 \end{abstract}

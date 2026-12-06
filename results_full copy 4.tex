@@ -33,7 +33,7 @@ dictionary- and rule-based version was therefore excluded.
 % ------------------------------------------------------------
 \subsection{Study Characteristics}
 The main characteristics of the included studies are summarized in
-Table~\ref{tab:characteristics}\input{table1}. The studies were published between 2019 and
+Table~\ref{tab:characteristics}.\input{table1} The studies were published between 2019 and
 2026, and 13 of the 19 appeared in 2024 or later. Nine studies reported
 direct accuracy metrics for the mapping step, while two evaluated it indirectly
 through manual review or expert rating and eight used automatically mapped
@@ -93,7 +93,7 @@ The size of the test data ranged from 39 to 966 texts and was not
 associated with the F1-score of the selected model (Spearman correlation
 $\rho = 0.23$, $p = 0.55$; Fig.~\ref{fig:f1dist}b). The largest test set
 achieved an F1 of 0.82, the second largest 0.44, and test sets of fewer
-than 70 texts yielded values between 0.26 and 0.87.
+than 70 texts reached values between 0.26 and 0.87.
 \input{fig_combined}
 
 
@@ -137,14 +137,17 @@ combined with the rule-based context algorithm FastContext reached an F1 of
 0.55 (calculated), compared with 0.73 for the dictionary-based NCBO
 Annotator with FastContext~\cite{yangRDguruConversationalIntelligent2025}.
 
-The ensemble of Liu et al.~\cite{liuEnsemblesNaturalLanguage2019} combined four established NLP systems and
-reached F1-scores of 0.63 on clinical notes from NYP/CUIMC, 0.54 on notes
-from Mayo Clinic and 0.70 on case report abstracts
-(Table~\ref{tab:variants}). The best rule-based combinations (union or
-majority vote) performed similarly or better (0.63, 0.64 and 0.72), and
-each individual system performed best on the dataset for which it had
-primarily been designed (MedLEE on NYP/CUIMC, cTAKES on Mayo, MetaMapLite
-on PubMed).
+The ensemble of Liu et al.~\cite{liuEnsemblesNaturalLanguage2019}
+combined four established NLP systems with a trained classifier. Simple
+rule-based combinations of the same systems, taking either all terms
+found by any system (union) or those found by the majority (majority
+vote), performed similarly to or better than the ML ensemble on all three
+datasets: 0.63 vs.\
+0.63 on clinical notes from NYP/CUIMC, 0.64 vs.\ 0.54 on notes from Mayo
+Clinic and 0.72 vs.\ 0.70 on case report abstracts
+(Table~\ref{tab:variants}). Each individual system performed best on the
+dataset for which it had primarily been designed (MedLEE on NYP/CUIMC,
+cTAKES on Mayo, MetaMapLite on PubMed).
 
 % ------------------------------------------------------------
 \subsubsection{Transformer Models}
@@ -222,8 +225,7 @@ for each extracted phrase and lets the LLM select one of them. With the
 same LLM (LLaMA-3 70B), retrieval support raised the F1 from 0.10 without
 RAG-HPO to 0.64 with it. With LLaMA-3.1 70B, RAG-HPO achieved an F1 of
 0.78 on 112 case reports~\cite{garciaImprovingAutomatedDeep2025}. When Cai
-et al.~\cite{caiBridgingClinicalNarratives2026} re-evaluated it on an external dataset derived from Garcia et al.\cite{garciaImprovingAutomatedDeep2025}
-, LEAP reached the higher F1, and RAG-HPO returned invalid HPO
+et al.~\cite{caiBridgingClinicalNarratives2026} re-evaluated it on an external dataset derived from Garcia et al.\cite{garciaImprovingAutomatedDeep2025}, LEAP reached the higher F1, and RAG-HPO returned invalid HPO
 identifiers in 10.6\,\% of predictions on the case reports and in
 18.8\,\% on real-world EHRs, whereas LEAP returned none.
 

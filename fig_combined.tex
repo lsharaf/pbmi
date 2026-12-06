@@ -52,11 +52,12 @@
   {mean $\pm$ SD};
 \end{axis}
 % ---------------- (b) test size ----------------
-\begin{axis}[f1style, at={($(pa.east)+(0.06\textwidth,0)$)}, anchor=west,
+\begin{axis}[f1style, at={($(pa.east)+(0.10\textwidth,0)$)}, anchor=west,
   name=pb, width=0.58\textwidth,
   xmode=log, xmin=25, xmax=1500, log ticks with fixed point,
   xtick={30,100,300,1000},
-  yticklabels={},
+  yticklabels={0,.2,.4,.6,.8,1},
+  ylabel={F1-score of the selected ML model},
   xlabel={Size of test data (texts, log scale)},
   legend style={font=\scriptsize, at={(0.98,0.03)}, anchor=south east,
                 draw=black!25, fill=white},
@@ -86,18 +87,18 @@
 \node[font=\footnotesize\bfseries, anchor=south west]
   at ($(pa.north west)+(-0.045\textwidth,0.2em)$) {(a)};
 \node[font=\footnotesize\bfseries, anchor=south west]
-  at ($(pb.north west)+(-0.02\textwidth,0.2em)$) {(b)};
+  at ($(pb.north west)+(-0.045\textwidth,0.2em)$) {(b)};
 \end{tikzpicture}
 \caption{F1-scores of the selected ML model per study ($n = 9$,
-Table~\ref{tab:accuracy}). (a) Distribution: box, median (0.632) and
-interquartile range (0.440--0.780); whiskers, minimum and maximum (no value
-lies outside 1.5 times the interquartile range); diamond, mean $\pm$
-standard deviation ($0.594 \pm 0.228$). Lowest (orange) and highest (blue)
-value as highlighted in Table~\ref{tab:accuracy}. (b) Relation to the size
-of the test data; the unit differs between studies (reports, notes,
-examination entries, observations or case texts). No association was found
-(Spearman's $\rho = 0.23$, $p = 0.55$). The scores come from different
-datasets, annotation levels and subtasks and are therefore not directly
-comparable.}
+Table~\ref{tab:accuracy}). In both panels, the lowest (orange) and highest
+(blue) values are highlighted as in Table~\ref{tab:accuracy}.
+(a)~Distribution: box, median (0.632) and interquartile range
+(0.440--0.780); whiskers, minimum and maximum (no value lies outside 1.5
+times the interquartile range); diamond, mean $\pm$ standard deviation
+($0.594 \pm 0.228$). (b)~Relation to the size of the test data. The unit
+differs between studies (reports, notes, examination entries, observations
+or case texts). No association was found (Spearman's $\rho = 0.23$,
+$p = 0.55$). The scores come from different datasets, annotation levels
+and subtasks and are therefore not directly comparable.}
 \label{fig:f1dist}
 \end{figure*}

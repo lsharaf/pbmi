@@ -8,6 +8,8 @@
 \usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
 \usepackage{algorithm,algorithmic}
 \usepackage{tikz}
+\usepackage{float}
+\usepackage{longtable}
 \usepackage{pgfplots}
 \usepackage[T1,OT1]{fontenc}
 \pgfplotsset{compat=1.17}
@@ -62,18 +64,17 @@ diseases, systematic review
 \input{discussion}
 \section{Conclusion}
 \label{sec:conclusion}
-
 ML methods can map rare disease phenotypes from clinical free text to
 standardized terminologies, but the reported accuracy varied widely
 (F1 0.26--0.87), and only nine of 19 studies evaluated the mapping step
 itself. No method family was consistently superior across studies.
 Within studies, the clearest gains came from pipelines in which an LLM
-extracts the phenotype and the identifier is assigned by matching to the
+extracted the phenotype and the identifier was assigned by matching to the
 ontology, whereas LLMs that generated identifiers themselves performed
 poorly. Normalization rather than recognition was the larger source of error in studies that reported both steps, driven above all by mismatches in granularity and gaps in the
-terminology. Good performance in downstream tasks such as gene
-prioritization did not demonstrate correct mapping. All direct evidence
-concerned the HPO and mostly English, single-centre datasets; German
+terminology. Good performance in downstream tasks such as gene prioritization was no
+evidence of correct mapping. All direct evidence
+concerned the HPO and mostly English, single-centre datasets. German
 clinical text and mapping to ORPHAcodes, SNOMED~CT or ICD-11 were not
 evaluated. Future studies should evaluate recognition and normalization
 separately on shared, multi-centre datasets to establish whether these
@@ -88,6 +89,8 @@ Claude (Anthropic) and ChatGPT (OpenAI) were used for language revision, LaTeX f
 % Inhaltsverzeichnis-Eintrag -> hier deaktiviert (Paper hat kein TOC)
 \begingroup
 \renewcommand{\addcontentsline}[3]{}
+\newpage
+\section*{References}
 \bibliographystyle{IEEEtran}
 \bibliography{PBMI,IEEEcontrol}
 \endgroup

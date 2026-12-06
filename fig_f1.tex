@@ -35,9 +35,9 @@
 \draw[black!35, line width=1.2pt] (axis cs:0.72,8) -- (axis cs:0.5,8);
 \draw[black!35, line width=1.2pt] (axis cs:0.274,9) -- (axis cs:0.27,9);
 % column headers
-\node[font=\scriptsize\itshape, text=black!60, anchor=west, xshift=0.3cm] at (axis cs:1,-0.05) {Comparator};
-\node[font=\scriptsize\itshape, text=black!60, anchor=east, xshift=3.95cm] at (axis cs:1,-0.05) {$\Delta$F1};
-\node[font=\scriptsize\itshape, text=black!60, anchor=west, xshift=4.25cm] at (axis cs:1,-0.05) {Reference standard};
+\node[font=\scriptsize, text=black!100, anchor=west, xshift=0.3cm] at (axis cs:1,-0.05) {Comparator};
+\node[font=\scriptsize, text=black!100, anchor=east, xshift=3.95cm] at (axis cs:1,-0.05) {$\Delta$F1};
+\node[font=\scriptsize, text=black!100, anchor=west, xshift=4.25cm] at (axis cs:1,-0.05) {Reference standard};
 \node[font=\scriptsize, text=black!80, anchor=west, xshift=0.3cm] at (axis cs:1,1) {BioLarK (R)};
 \node[font=\scriptsize, text=black!80, anchor=east, xshift=3.95cm] at (axis cs:1,1) {+.025};
 \node[font=\scriptsize, text=black!80, anchor=west, text width=5.05cm, align=left, xshift=4.25cm] at (axis cs:1,1) {Clinicians' HPO findings, recorded independently of the text};
@@ -77,11 +77,11 @@
 best-performing comparator evaluated on the same test data and at the same
 evaluation level, together with the reference standard of each test
 dataset. Comparator: best-performing other method reported by the same
-study, excluding variants of the selected model; further comparators are
-listed in Table~\ref{tab:variants}. Method family of the comparator: R = rule- or dictionary-based; H =
-hybrid; T = transformer. $\Delta$F1 = selected model minus
-comparator. Values are comparable within, but not across, studies. For
-Arbabi et al., reference findings may not appear verbatim in the text.
-CR = published case reports; all other studies used clinical texts.}
+study, excluding variants of the selected model. Further comparators are
+listed in Table~\ref{tab:variants}. Method family of the comparator:
+R = rule- or dictionary-based, H = hybrid, T = transformer.
+$\Delta$F1 = selected model minus comparator. Values are comparable
+within, but not across, studies. CR = published case reports. All other
+studies used clinical texts.}
 \label{fig:dumbbell}
 \end{figure*}

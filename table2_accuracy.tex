@@ -25,8 +25,8 @@
 Arbabi 2019~\cite{arbabiIdentifyingClinicalTerms2019} & 39 clinical reports & NCR-HN; recognition, doc. & \cellcolor{tsMin!22}.255 & \cellcolor{tsMin!22}.272 & \cellcolor{tsMin!22}.264 \\
 Liu 2019~\cite{liuEnsemblesNaturalLanguage2019} & 40 clinical notes & ML ensemble; generic recognition, doc. & .812 & .519 & .632 \\
 Groza 2024~\cite{grozaEvaluationGPTModels2024} & 454 exam entries & GPT-4 (prompt 4); recognition, mention & .43 & .46 & .44 \\
-Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & 68 clinical notes & PhenoBCBERT; recognition & \cellcolor{tsMax!22}.912 & \cellcolor{tsMax!22}.923 & \cellcolor{tsMax!22}.872$^{\dagger}$ \\
-RDguru 2025~\cite{yangRDguruConversationalIntelligent2025} & 102 case texts (CR) & NCR + FastContext; present phenotypes & .450 & .700 & .548$^{\ddagger}$ \\
+Yang 2024~\cite{yangEnhancingPhenotypeRecognition2024} & 68 clinical notes & PhenoBCBERT; recognition & \cellcolor{tsMax!22}.912 & \cellcolor{tsMax!22}.923 & \cellcolor{tsMax!22}.872$^{1}$ \\
+RDguru 2025~\cite{yangRDguruConversationalIntelligent2025} & 102 case texts (CR) & NCR + FastContext; present phenotypes & .450 & .700 & .548$^{2}$ \\
 Weissenb.\ 2025~\cite{weissenbacherAutomaticGeneticPhenotype2025a} & 966 observations & GPT-4 + stem matching; normalization & .842 & .799 & .820 \\
 Garcia 2025~\cite{garciaImprovingAutomatedDeep2025} & 112 case reports (CR) & RAG-HPO (LLaMA-3.1 70B); case mean & .810 & .760 & .780 \\
 Cai 2026~\cite{caiBridgingClinicalNarratives2026} & 101 EHR records & LEAP (L6FT); end-to-end & .720 & -- & .720 \\
@@ -46,7 +46,7 @@ are listed in Table~\ref{tab:variants}. P = precision; R = recall;
 available); doc.\ = document level; NCR-HN = Neural Concept Recognizer
 without taxonomy and negative samples.
 Shaded: lowest (orange) and highest (blue) value per column.
-$^{\dagger}$Published values; F1 does not match the harmonic mean of P and R
-(0.917). $^{\ddagger}$Calculated from the reported P and R.
+$^{1}$Published values. F1 does not match the harmonic mean of P and R
+(0.917). $^{2}$Calculated from the reported P and R.
 \end{minipage}
 \end{table}
