@@ -18,8 +18,8 @@ expressions and abbreviations and contain negated findings and family
 history. The ICD codes used in routine documentation describe diagnoses rather than phenotypes and provide specific codes for only a small fraction of rare
 diseases~\cite{aymeRareDiseasesICD112015}. The assessment of automated ICD coding showed that it struggles to learn reliable representations
 of rarely occurring codes from data alone~\cite{catlingAutomatedClinicalCoding2018}.
-Phenotype terminologies such as the HPO, in contrast, are rarely coded in
-routine documentation.
+Terminologies suitable for phenotypes, such as the HPO or the UMLS, are in
+contrast rarely coded in routine documentation.
 
 \subsection{Standardized Terminologies and Data Reuse}
 To be exchanged and reused, phenotypes must be expressed in standardized
@@ -29,9 +29,9 @@ phenotypes~\cite{garganoHumanPhenotypeOntology2024}. At the disease level,
 ORPHAcodes identify rare diseases more precisely than
 ICD~\cite{Orphanet,zochTransitionDatabaseRare2024}.
 
-Such standardized data are the basis of registries, which are crucial to
-rare disease research~\cite{EuropeanPlatformRare}, however, the process of the manual
-data curation is slow and
+Such standardized data are the basis of registries, on which much of rare
+disease research depends~\cite{EuropeanPlatformRare}. Manual curation of
+these data is slow and
 resource-intensive~\cite{shenlMSeqDRPMDVRExpertCurated2026,paolidOpportunitiesChallengesAutomated2026}.
 Routine clinical data could complement registries, as pursued by the German
 Medical Informatics
@@ -53,7 +53,7 @@ rules~\cite{sonjhDeepPhenotypingElectronic2018,deisserothcaClinPhenExtractsPrior
 Later tools used machine learning, often combined with dictionaries in
 hybrid systems. Transformer models are neural networks that use an
 attention mechanism to represent each word in the context of the whole
-text~\cite{vaswaniAttentionAllYou2017}; models such as BERT (Bidirectional
+text~\cite{vaswaniAttentionAllYou2017}. Models such as BERT (Bidirectional
 Encoder Representations from Transformers) are pre-trained on large text
 corpora and then fine-tuned for specific tasks such as phenotype
 recognition~\cite{devlinBERTPretrainingDeep2019,luolPhenoTaggerHybridMethod2021a,fengyPhenoBERTCombinedDeep2023}.

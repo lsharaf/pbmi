@@ -50,7 +50,7 @@ of up to 10,024 individuals.
 
 Eight studies focused on a single disease or disease group, such as Jeune
 syndrome, Dravet syndrome or dystrophic epidermolysis bullosa. The others
-addressed rare (genetic) diseases in general. Seventeen studies processed
+addressed rare (genetic) diseases in general. 17 studies processed
 texts derived from electronic health records (EHRs) or other clinical
 documents, three of them in combination with published case reports, and two
 relied exclusively on published case reports. Evaluations on general medical literature, such as abstracts, were not extracted, as our focus is on unstructured clinical texts. 
@@ -95,8 +95,6 @@ $\rho = 0.23$, $p = 0.55$; Fig.~\ref{fig:f1dist}b). The largest test set
 achieved an F1 of 0.82, the second largest 0.44, and test sets of fewer
 than 70 texts yielded values between 0.26 and 0.87.
 \input{fig_combined}
-% \input{fig_sample}
-% \input{fig_boxplot}
 
 
 The reference annotations were established differently across datasets
@@ -111,7 +109,7 @@ study. Fig.~\ref{fig:dumbbell} compares each selected model with the best
 comparator evaluated in the same study. The selected ML model outperformed
 the comparator in six studies, by 0.004 to 0.29 F1, where the largest
 differences were found for LLM pipelines with ontology grounding compared
-with rule-based tools (Garcia et al. \cite{garciaImprovingAutomatedDeep2025}: $+0.29$; Cai et al. \cite{caiBridgingClinicalNarratives2026}: $+0.22$). In
+with rule-based tools (Garcia et al.~\cite{garciaImprovingAutomatedDeep2025}: $+0.29$; Cai et al. \cite{caiBridgingClinicalNarratives2026}: $+0.22$). In
 three studies, the comparator performed similarly or better: the
 rule-based union ensemble in Liu et al. \cite{liuEnsemblesNaturalLanguage2019} \ ($-0.002$), PhenoTagger compared
 with GPT-4 without in-context examples in Groza et al.\cite{grozaEvaluationGPTModels2024} \ ($-0.17$), and the
@@ -152,10 +150,10 @@ on PubMed).
 \subsubsection{Transformer Models}
 Three studies used transformer models for the mapping
 (Fig.~\ref{fig:methods}). Two reported direct accuracy metrics (Yang et
-al.~\cite{yangEnhancingPhenotypeRecognition2024}, Zhai et al.~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026} (PhenoRareAI)) and one evaluated the mapping indirectly (Bataille
+al.~\cite{yangEnhancingPhenotypeRecognition2024}, Zhai et al. (PhenoRareAI)~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026}) and one evaluated the mapping indirectly (Bataille
 et al.~\cite{batailleChallengesOntologyBasedConcept2026}). The highest F1 overall (0.87) was reported for a fine-tuned BERT model on
 clinical notes, although the published F1 does not match the reported
-precision and recall (Table~\ref{tab:accuracy}); on a second corpus of
+precision and recall (Table~\ref{tab:accuracy}). On a second corpus of
 clinical abstracts, fine-tuned GPT models performed
 better~\cite{yangEnhancingPhenotypeRecognition2024}. PhenoRareAI integrated dictionary matching, the
 PhenoPro extractor and the LLM HuatuoGPT2 for phrase extraction and
@@ -193,10 +191,10 @@ data~\cite{yangEnhancingPhenotypeRecognition2024}.
 \subsubsection{LLMs With Ontology Grounding}
 Four studies linked the LLM output to the ontology
 (Fig.~\ref{fig:methods}): three reported direct accuracy metrics
-(BioCreative VIII~\cite{weissenbacherAutomaticGeneticPhenotype2025a},
-RAG-HPO~\cite{garciaImprovingAutomatedDeep2025} and
-LEAP~\cite{caiBridgingClinicalNarratives2026}) and one evaluated the
-mapping indirectly (DeepRare~\cite{zhaoAgenticSystemRare2026}). The
+(Weissenbacher et al. (BioCreative VIII)~\cite{weissenbacherAutomaticGeneticPhenotype2025a},
+Garcia et al. (RAG-HPO)~\cite{garciaImprovingAutomatedDeep2025} and
+Cai et al. (LEAP)~\cite{caiBridgingClinicalNarratives2026}) and one evaluated the
+mapping indirectly (Zhao et al. (DeepRare)~\cite{zhaoAgenticSystemRare2026}). The
 pipelines used the ontology in two ways. With \textit{retrieval support}, candidate HPO terms were retrieved from
 the ontology and passed to the LLM, which selected the identifier from
 these candidates and returned it as part of its output. With \textit{matching},
@@ -211,7 +209,7 @@ stems. It reached an F1 of 0.82 for normalization, close to the
 inter-annotator agreement of 0.84, compared with 0.76 for the best system
 without an LLM~\cite{weissenbacherAutomaticGeneticPhenotype2025a}.
 LEAP matched the extracted phrases to the ontology by embedding
-similarity; its best variants reached an F1 of 0.71 on published case
+similarity. Its best variants reached an F1 of 0.71 on published case
 reports (L12FT) and 0.72 on real-world EHRs (L6FT, end-to-end
 evaluation). In an ablation study, removing the ontology matching and
 letting the LLM generate identifiers reduced the F1 on real-world EHRs to
@@ -242,7 +240,7 @@ reference~\cite{zhaoAgenticSystemRare2026}.
 \subsection{Downstream and Clinical Utility}
 \label{sec:downstream}
 Eight studies assessed downstream tasks without evaluating the mapping
-itself (Table~\ref{tab:downstream}, Appendix).
+itself.
 
 \textit{Genetic diagnosis:} Two studies used automatically mapped
 phenotypes for genetic diagnosis, Parikh et
@@ -253,10 +251,14 @@ decision support tool Fabric GEM. In both, automated extraction produced
 far more HPO terms than manual curation (median 340 vs.\ 15 and mean 177
 vs.\ 4 terms per patient). In Parikh et al., an estimated 21\,\% of the
 NLP terms were false positives, and unfiltered terms could replace manual
-curation in 9 of 12 test cases, rising to 11 of 12 after filtering. In De
-La Vega et al., causal gene ranks did not differ significantly between
+curation in 9 of 12 test cases, rising to 11 of 12 after filtering. 
+The
+main limitation was therefore over-extraction, not the missed terms. In
+De La Vega et al., causal gene ranks did not differ significantly between
 NLP-derived and manual terms, and even randomized terms kept 98\,\% of
-causal genes among the top 10 candidates.
+causal genes among the top 10 candidates. The diagnostic tool thus
+tolerated noisy phenotypes, so that good downstream performance did not
+indicate accurate mapping.
 
 \textit{Patient identification and similarity:} Three studies used mapped
 phenotypes to compare or identify patients. Chen
@@ -267,10 +269,11 @@ al.\ identified patients with a specific rare disease among controls in
 two studies. For NPHP1-related ciliopathy, the best classifier reached a
 sensitivity of 86\,\% at 90\,\% specificity (AUROC 0.96), and 10 of 40
 reviewed false-positive controls had phenotypes of the ciliopathy
-spectrum~\cite{faviezPerformanceClinicalUtility2024}. For Jeune syndrome,
-enriching the UMLS with French expressions increased the sensitivity at
-90\,\% specificity from 49\,\% to 95\,\%, and 27 of 39 reviewed false
-positives had other rare genetic skeletal
+spectrum. In 4 of 5 missed patients, relevant French terms were missing
+from the UMLS~\cite{faviezPerformanceClinicalUtility2024}. For Jeune
+syndrome, enriching the UMLS with French expressions increased the
+sensitivity at 90\,\% specificity from 49\,\% to 95\,\%, and 27 of 39
+reviewed false positives had other rare genetic skeletal
 disorders~\cite{faviezEnhancingRareDisease2025}.
 
 \textit{Phenotype characterization and coding:} Three studies used mapped
@@ -282,11 +285,11 @@ skeletal terms detected (34 to 67) and increased their occurrences
 evaluated. Lo Barco et al.~\cite{lobarcoNaturalHistoryRare2024} found that
 in children with Dravet syndrome, 76 of 174 mapped concepts were more
 prevalent than in both control cohorts, and their chronology matched the
-known natural history of the disease. In a paediatric epilepsy cohort, Magielski
-et al.~\cite{magielskiClinicalGeneticSpectrum2024} showed that mapped
-phenotypes revealed conditions that were under-coded in ICD-10: the ratio
-of ICD-coded to NLP-identified cases was 0.74 for speech apraxia, 0.52 for
-aphasia and 0.12 for stuttering.
+known natural history of the disease. In a paediatric epilepsy cohort,
+Magielski et al.~\cite{magielskiClinicalGeneticSpectrum2024} showed that
+mapped phenotypes revealed conditions that were under-coded in ICD-10: the
+ratio of ICD-coded to NLP-identified cases was 0.74 for speech apraxia,
+0.52 for aphasia and 0.12 for stuttering.
 
 Apart from the estimated false-positive rate reported by Parikh
 et al.~\cite{parikhDatadrivenArchitectureUsing2021}, none of the downstream
@@ -294,7 +297,6 @@ studies systematically quantified the errors of the mapping step. Two
 described individual extraction errors found during the review of
 misclassified
 patients~\cite{faviezPerformanceClinicalUtility2024,faviezEnhancingRareDisease2025}.
-
 
 \subsection{Strengths, Limitations and Sources of Error}
 Table~\ref{tab:synthesis} summarizes the strengths and limitations of each

@@ -2,7 +2,7 @@
 \label{sec:methods}
 
 \subsection{Literature Search}
-This systematic review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines~\cite{pagePRISMA2020Statement2021}. The web-based collaboration software Covidence (Veritas Health Innovation, Melbourne, Australia) was used to streamline and manage the review process, from study screening to data extraction ~\cite{covidence2026}.
+This systematic review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines~\cite{pagePRISMA2020Statement2021}. The web-based collaboration software Covidence (Veritas Health Innovation, Melbourne, Australia) was used to manage the review process, from study screening to data extraction~\cite{covidence2026}.
 After identifying the topic of interest, a preliminary research question was formulated. A literature search was conducted in the PubMed database on 3 November 2026. The search strategy combined Medical Subject Headings (MeSH) and free-text terms related to rare diseases, machine learning and natural language processing, and standardized clinical terminologies and phenotype extraction. The full search string is provided
 in Appendix~\ref{app:search}. The search results were restricted to articles published within the last ten years. Based on the findings of the literature search, the preliminary research question was refined and subsequently finalized.
 
@@ -32,7 +32,7 @@ matching and transformer-based models such as BERT; and (3) approaches
 based on large language models (LLMs). Purely dictionary- and rule-based
 tools without a learned component were excluded. Where the learned component of an established or commercial NLP system
 was not described in the publication, eligibility was decided by
-consensus, and such studies are reported as borderline cases.
+consensus, and such studies are evaluated as borderline cases.
 
 Studies were excluded if they did not address rare diseases, 
 did not employ an eligible methodological approach, or did not 
@@ -46,10 +46,9 @@ phenotypic features were considered ineligible.
 Only publications written in English or German were considered eligible. 
 Review articles were excluded, and publications for which the 
 full text could not be retrieved were not considered for further 
-assessment. Duplicate records were removed. If a preprint and 
-a subsequently published version of the same study were 
-available, only the published version was considered for 
-inclusion.
+assessment, and duplicate records were also removed. If a record was a preprint, the full text of a subsequently published
+version was retrieved and assessed instead. Preprints without a
+peer-reviewed version were excluded.
 
 \subsection{Study screening and data extraction}
 
@@ -57,7 +56,7 @@ Study screening was conducted in two stages using Covidence:
 title and abstract screening, followed by full-text screening. 
 Initially, a calibration exercise was performed in which 
 23 articles were screened independently by all four reviewers. 
-The subsequent discussion of discrepancies served to refine 
+The subsequent discussion of discrepancies to refine 
 the inclusion and exclusion criteria and establish a common 
 understanding of their application among the reviewers. 
 The remaining articles were distributed among the four 
@@ -94,7 +93,8 @@ As in the screening process, data from each included study
 were independently extracted by two of the four reviewers. 
 Throughout study screening and data extraction, disagreements 
 between reviewers were resolved through discussion until 
-consensus was reached. 
+consensus was reached. The complete data extraction template is provided in 
+Appendix~\ref{app:data_extraction}.
 
 % ============================================================
 % METHODS – add after the data extraction paragraph
@@ -103,11 +103,18 @@ consensus was reached.
 For each study with direct accuracy metrics, one result was selected for
 Table~\ref{tab:accuracy} according to three hierarchical rules: (1)
 evaluations on clinical texts were preferred over evaluations on published
-case reports; (2) the study's primary evaluation of the complete mapping
-task was used, at the mention level if several levels were reported; and
+case reports, (2) the study's primary evaluation of the complete mapping
+task was used, at the mention level if several levels were reported, and
 (3) among the ML models evaluated under these conditions, the
 best-performing model was selected, excluding settings in which the model
-had access to the reference annotations. As comparator, the best-performing
+had access to the reference annotations. 
+% NEU:
+At the mention level, each occurrence of a phenotype in the text is
+evaluated separately, whereas at the document level only the set of
+concepts assigned to a document is compared with the reference,
+regardless of how often or where they occur.
+% ENDE NEU
+As comparator, the best-performing
 other method reported by the same study on the same test data and at the
 same evaluation level was selected, excluding variants of the selected
 model. All other extracted results are reported in
@@ -115,12 +122,10 @@ Table~\ref{tab:variants}. As the studies differed in tasks, reference
 standards and matching criteria, results were synthesized narratively and
 not pooled.
 
-Results were grouped by method family (Fig.~\ref{fig:methods}); sources
-of error, text source and language were synthesized across families.
+Results were grouped by method family (Fig.~\ref{fig:methods}). Sources
+of error, text source and language were analysed across families.
 The F1-scores of the selected results were summarized descriptively
 (median, interquartile range, mean and standard deviation), and their
 association with the size of the test data was explored using
 Spearman's rank correlation.
 All statistics were computed in Python (version 3.14.3) using NumPy, pandas and SciPy.
-The complete data extraction template is provided in 
-Appendix~\ref{app:data_extraction}.
