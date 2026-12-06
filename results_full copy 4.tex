@@ -4,7 +4,7 @@
 % ------------------------------------------------------------
 \subsection{Study Selection}
 
-The PubMed search, finalized on 3 November 2026, achieved 230 results.
+The PubMed search, finalized on 3 November 2026, returned 230 records
 (Fig.~\ref{fig:prisma}).\input{fig_prisma} After removal of three duplicates, 227 titles and
 abstracts were screened, and 151 papers were excluded for not meeting our previously established criteria. The 76 remaining
 papers were screened in full text. The screening resulted in the exclusion of 57 papers, since 16 did not study a rare disease, 13 used no
@@ -17,7 +17,7 @@ A few papers discussing HPO concept recognition tools were excluded at the
 full-text stage. ClinPhen was excluded because its mapping relies
 exclusively on dictionaries and hand-crafted
 rules~\cite{deisserothcaClinPhenExtractsPrioritizes2019a}, PhenoTagger
-because it was evaluated literature rather than clinical
+because it was evaluated on literature rather than clinical
 text~\cite{luolPhenoTaggerHybridMethod2021a}, and PhenoBERT because the focus was not on rare diseases~\cite{fengyPhenoBERTCombinedDeep2023}.
 
 A study was borderline when it came to the ML criteria, since De La Vega et
@@ -41,7 +41,7 @@ phenotypes for a downstream task and assessed only its outcome.
 
 The number of patients or cases was reported in 14 of the 19 studies. These studies included a median of 111
 individuals with a (suspected) rare disease (interquartile range 58--197, overall
-range 24--1,652, with 3,306 in total). Five papers included fewer than 100 patientsand only
+range 24--1,652, with 3,306 in total). Five papers included fewer than 100 patients and only
 one more than 500. Studies with direct accuracy metrics included a median
 of 112 patients or cases (range 102--1,652), studies assessing only
 downstream utility a median of 56 (range 24--193). Three case-control
@@ -54,7 +54,7 @@ addressed rare (genetic) diseases in general. Seventeen studies processed
 texts derived from electronic health records (EHRs) or other clinical
 documents, three of them in combination with published case reports, and two
 relied exclusively on published case reports. Evaluations on general medical literature, such as abstracts, were not extracted, as our focus is on unstructured clinical texts. 
-When it comes to the language of the text sources, most studies used English, six analysed French and two Chinese records. 
+Most studies analysed English texts, six French and two Chinese records.
 All six French studies originated from the same clinical data warehouse (Necker Children's
 Hospital, Paris). The Human Phenotype Ontology (HPO) was the target terminology in 17
 studies, often combined with the UMLS. Disease-level terminologies (Orphanet,
@@ -71,11 +71,11 @@ study before 2024 used an LLM, but from 2024 on, LLMs were part of a lot of new 
 \subsection{Accuracy of Mapping}
 \label{sec:accuracy}
 Nine studies reported precision, recall or F1-scores for phenotype
-recognition or normalization, two further studies evaluated the mapping
+recognition or normalization. Two further studies evaluated the mapping
 indirectly and are reported with their method family.
 
 For each study with direct metrics, one result was selected according to
-predefined rules (Table~\ref{tab:accuracy}), all further model variants,
+predefined rules (Table~\ref{tab:accuracy}). All further model variants,
 datasets and comparators are listed in Table~\ref{tab:variants}. Because
 the studies differed in their tasks, reference standards and matching
 criteria, the results were not combined in a meta-analysis but are
@@ -87,7 +87,7 @@ the UMLS, accuracy was assessed only indirectly or through downstream
 tasks, and no study evaluated mapping to further codings such as
 ORPHAcodes, SNOMED~CT or ICD-11.
 
-The F1-scores of the in Table~\ref{tab:accuracy} chosen models ranged from 0.264 to 0.872 (median
+The F1-scores of the models selected in Table~\ref{tab:accuracy} ranged from 0.264 to 0.872 (median
 0.632, IQR 0.440--0.780; mean $0.594 \pm 0.228$; Fig.~\ref{fig:f1dist}a).
 The size of the test data ranged from 39 to 966 texts and was not
 associated with the F1-score of the selected model (Spearman correlation
@@ -109,7 +109,7 @@ Cai et al.\ was based on the dataset of Garcia et al.~\cite{garciaImprovingAutom
 Comparisons with baseline methods are therefore reported within each
 study. Fig.~\ref{fig:dumbbell} compares each selected model with the best
 comparator evaluated in the same study. The selected ML model outperformed
-the comparator in six studies, by 0.004 to 0.29 F1, the largest
+the comparator in six studies, by 0.004 to 0.29 F1, where the largest
 differences were found for LLM pipelines with ontology grounding compared
 with rule-based tools (Garcia et al. \cite{garciaImprovingAutomatedDeep2025}: $+0.29$; Cai et al. \cite{caiBridgingClinicalNarratives2026}: $+0.22$). In
 three studies, the comparator performed similarly or better: the
@@ -166,18 +166,18 @@ integrated system reached the highest overall micro F1 in that study
 with the BERT model performed better (0.21 vs.\
 0.15)~\cite{zhaiPhenoRareAIPhenotypebasedIntelligent2026}.
 
-Bataille et al. ~\cite{batailleChallengesOntologyBasedConcept2026} evaluated the mapping without a complete reference
-standard: in French reports of patients with dystrophic epidermolysis
-bullosa, 84\,\% of the mapped phenotypes with phenotypic semantic types
-were correct in a manually reviewed sample of 300 (68\,\% without this
-restriction).
-
+Bataille et al.~\cite{batailleChallengesOntologyBasedConcept2026} evaluated
+the mapping without a complete reference standard: in French reports of
+patients with dystrophic epidermolysis bullosa, 84\,\% of the manually
+reviewed mappings were correct among concepts belonging to phenotypic
+semantic types, compared with 68\,\% among concepts outside these
+semantic types, with 300 mappings evaluated in each group.
 
 % ------------------------------------------------------------
 \subsubsection{LLMs Assigning Identifiers Without Ontology Lookup}
 One study prompted LLMs to return HPO identifiers from their own
 knowledge, without looking them up in the
-ontology(Groza et al., 2024~\cite{grozaEvaluationGPTModels2024}). Without in-context examples, GPT-3.5 and GPT-4 reached a
+ontology ~\cite{grozaEvaluationGPTModels2024}. Without in-context examples, GPT-3.5 and GPT-4 reached a
 mention-level F1 of at most 0.44 on clinical examination notes, below the
 PhenoTagger baseline of 0.61. When the
 prompt contained the labels and identifiers of all HPO concepts occurring
@@ -222,10 +222,10 @@ BERT-based recognition model reduced it to
 \textit{Retrieval support:} RAG-HPO retrieves the 20 most similar HPO terms
 for each extracted phrase and lets the LLM select one of them. With the
 same LLM (LLaMA-3 70B), retrieval support raised the F1 from 0.10 without
-RAG-HPO to 0.64 with it, with LLaMA-3.1 70B, RAG-HPO achieved an F1 of
+RAG-HPO to 0.64 with it. With LLaMA-3.1 70B, RAG-HPO achieved an F1 of
 0.78 on 112 case reports~\cite{garciaImprovingAutomatedDeep2025}. When Cai
-et al.~\cite{caiBridgingClinicalNarratives2026} re-evaluated it on the same
-cases, LEAP reached the higher F1, and RAG-HPO returned invalid HPO
+et al.~\cite{caiBridgingClinicalNarratives2026} re-evaluated it on an external dataset derived from Garcia et al.\cite{garciaImprovingAutomatedDeep2025}
+, LEAP reached the higher F1, and RAG-HPO returned invalid HPO
 identifiers in 10.6\,\% of predictions on the case reports and in
 18.8\,\% on real-world EHRs, whereas LEAP returned none.
 
@@ -282,7 +282,7 @@ skeletal terms detected (34 to 67) and increased their occurrences
 evaluated. Lo Barco et al.~\cite{lobarcoNaturalHistoryRare2024} found that
 in children with Dravet syndrome, 76 of 174 mapped concepts were more
 prevalent than in both control cohorts, and their chronology matched the
-known natural history of the disease. In a paediatric cohort, Magielski
+known natural history of the disease. In a paediatric epilepsy cohort, Magielski
 et al.~\cite{magielskiClinicalGeneticSpectrum2024} showed that mapped
 phenotypes revealed conditions that were under-coded in ICD-10: the ratio
 of ICD-coded to NLP-identified cases was 0.74 for speech apraxia, 0.52 for

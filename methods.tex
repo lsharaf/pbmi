@@ -30,7 +30,9 @@ learning approaches, including conditional random fields, convolutional
 and recurrent neural networks (e.g., biGRU-CRF), embedding-based concept
 matching and transformer-based models such as BERT; and (3) approaches
 based on large language models (LLMs). Purely dictionary- and rule-based
-tools without a learned component were excluded.
+tools without a learned component were excluded. Where the learned component of an established or commercial NLP system
+was not described in the publication, eligibility was decided by
+consensus, and such studies are reported as borderline cases.
 
 Studies were excluded if they did not address rare diseases, 
 did not employ an eligible methodological approach, or did not 
@@ -119,6 +121,6 @@ The F1-scores of the selected results were summarized descriptively
 (median, interquartile range, mean and standard deviation), and their
 association with the size of the test data was explored using
 Spearman's rank correlation.
-
+All statistics were computed in Python (version 3.14.3) using NumPy, pandas and SciPy.
 The complete data extraction template is provided in 
 Appendix~\ref{app:data_extraction}.

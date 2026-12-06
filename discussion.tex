@@ -28,7 +28,8 @@ Although the review addressed standardized terminologies in general, all nine st
 
 % CHANGED: "between between" -> "between"
 The main methodological difference between dictionary- and ML-based approaches is the expression generalization. While dictionary-based approaches identify phenotypic expressions by matching clinical text against terminology labels, ML can generalize beyond the same expressions. The cost of this advantage is the possibility of recognizing expressions that should not have been mapped to a particular phenotype.
-This leads to a precision-recall trade-off, meaning while ML methods achieved higher recall, they simultaneously achieved lower precision, without necessarily resulting in a higher overall F1-score.
+In two studies, learned models achieved higher recall but lower
+precision, without necessarily resulting in a higher overall F1-score.
 % CHANGED: Liu et al. is not about limited training data; typos "approached", "assembles"
 In one study, simple rule-based combinations of established systems performed as well as or better than an ML-based ensemble~\cite{liuEnsemblesNaturalLanguage2019}.
 % CHANGED: "depends the" -> "depends on the"; "this studies" -> "these studies"
@@ -49,7 +50,8 @@ LLMs can recognize and interpret complex clinical expressions but can simultaneo
 % NEW: Cai ablation as strongest evidence (to-do #9)
 The clearest evidence for this division of labour came from an ablation study in which removing either component, the LLM-based extraction or the ontology matching, markedly reduced performance~\cite{caiBridgingClinicalNarratives2026} (Section~\ref{sec:accuracy}).
 % NEW: RAG-HPO original vs. independent re-evaluation
-Although RAG can improve mapping performance, it does not always prevent invalid identifiers: RAG-HPO produced almost no invalid identifiers in its original evaluation but 10--19\,\% in an independent re-evaluation~\cite{garciaImprovingAutomatedDeep2025,caiBridgingClinicalNarratives2026}. Results reported by the developers of a method may therefore overestimate its performance, and shared evaluations such as BioCreative provide more reliable comparisons.
+Although RAG can improve mapping performance, it does not always prevent invalid identifiers: RAG-HPO produced almost no invalid identifiers in its original evaluation but 10--19\,\% in an independent re-evaluation~\cite{garciaImprovingAutomatedDeep2025,caiBridgingClinicalNarratives2026}. The differences between the original and subsequent evaluations of RAG-HPO highlight the importance of independent validation, as reported performance may depend on the implementation and evaluation conditions. Shared benchmarks such as BioCreative may therefore facilitate more
+reliable comparisons between methods.
 Explicit ontology matching, as implemented in LEAP~\cite{caiBridgingClinicalNarratives2026}, addresses this limitation by selecting identifiers directly from the ontology. This still does not guarantee the semantic correctness of the identifiers. Its performance depends on terminology coverage, the quality of the retrieval or embedding-based matching mechanism, and the availability of appropriate candidate concepts.
 
 % CHANGED: heading was plain text in braces -> \subsection
@@ -66,7 +68,7 @@ Assigning an ontologically related concept and assigning an unrelated concept ar
 
 % CHANGED: "If Liu et al." -> "Whereas"; "a higher F1-scores" -> "higher F1-scores";
 %          "It can be concluded ... might" -> "This suggests ... may"; \cite spacing
-It would appear that the performance of phenotyping is not affected merely by the methodological strategy, but depends also on the characteristics of the clinical texts as well as of the training and testing datasets. Even though there may be more explicit descriptions of phenotypes present in published case reports than in clinical texts, the outcome of this review showed no consistently inferior performance on the latter. Whereas Liu et al.~\cite{liuEnsemblesNaturalLanguage2019} found that higher F1-scores were reached when mapping phenotypes on the published case report abstracts compared to clinical texts, Cai et al.~\cite{caiBridgingClinicalNarratives2026} showed that both could have equivalent performance. Moreover, individual phenotyping systems of Liu et al.\ seemed to work better with datasets targeted during their design and development.
+It would appear that the performance of phenotyping is not affected merely by the methodological strategy, but depends also on the characteristics of the clinical texts as well as of the training and testing datasets. Even though there may be more explicit descriptions of phenotypes present in published case reports than in clinical texts, the outcome of this review showed no consistently inferior performance on clinical texts. Whereas Liu et al.~\cite{liuEnsemblesNaturalLanguage2019} found that higher F1-scores were reached when mapping phenotypes on the published case report abstracts compared to clinical texts, Cai et al.~\cite{caiBridgingClinicalNarratives2026} showed that both could have equivalent performance. Moreover, individual phenotyping systems of Liu et al.\ seemed to work better with datasets targeted during their design and development.
 % NEW: NCR on two datasets (to-do #8)
 The same tool can also reach very different results on different datasets: NCR reached an F1-score of 0.78 on one corpus of clinical notes~\cite{yangEnhancingPhenotypeRecognition2024} but only 0.26 on clinical reports whose reference findings were recorded independently of the text~\cite{arbabiIdentifyingClinicalTerms2019}.
 This suggests that the applicability of phenotyping methods to specific types of texts, and the way the reference standard was created, may matter more than the method itself.
@@ -83,7 +85,7 @@ Furthermore, the context in which phenotypes are described in the clinical data 
 The existence of differing reference standards and methods of assessment also affects the interpretation of the reported mapping performance. First, some of the phenotypes that served as reference data for mapping in Arbabi et al.~\cite{arbabiIdentifyingClinicalTerms2019} were not necessarily documented in the clinical texts used as input for the model. Second, the error analysis carried out by Weissenbacher et al.~\cite{weissenbacherAutomaticGeneticPhenotype2025a} revealed errors in the annotation of phenotypes, which led to apparent mapping errors. Third, differences between mention-level and document-level assessment and different matching criteria restrict performance comparison.
 
 % CHANGED: figure reference added; \cite for Yang
-Finally, the relatively small and rather specialized datasets do not allow for generalization of results. There was no statistically significant relationship between the size of the test dataset and the F1-score (Fig.~\ref{fig:f1dist}b). However, this finding should be interpreted cautiously due to the limited number of observations and the heterogeneity of the evaluation conditions. Furthermore, the available evidence regarding the influence of training dataset size on mapping performance was limited. Although Yang et al.~\cite{yangEnhancingPhenotypeRecognition2024} reported improved phenotype recognition and normalization with a larger fine-tuning dataset, further investigations are needed to establish whether this relationship applies to other methodological approaches.
+Finally, the relatively small and rather specialized datasets do not allow for generalization of results. There was no statistically significant relationship between the size of the test dataset and the F1-score (Fig.~\ref{fig:f1dist}b). However, this finding should be interpreted cautiously due to the limited number of observations and the heterogeneity of the evaluation conditions. Furthermore, the available evidence regarding the influence of training dataset size on mapping performance was limited. Although Yang et al.~\cite{yangEnhancingPhenotypeRecognition2024} reported improved phenotype recognition and normalization with a larger fine-tuning dataset, differences in the training configurations limit conclusions regarding the independent effect of training dataset size.
 Independent validation of the performance results on different institutions and diseases is necessary to establish the generalizability of the reported mapping performance.
 
 % ------------------------------------------------------------
@@ -105,7 +107,7 @@ However, downstream application assessment cannot be used in place of an evaluat
 % NEW: comparison with previous reviews
 \subsection{Comparison With Previous Reviews}
 
-Kersloot et al.\ found that studies of mapping clinical text to ontology concepts used heterogeneous tasks and datasets and rarely validated their methods externally~\cite{kerslootNaturalLanguageProcessing2020}. For rare diseases, this situation has largely not changed, since most datasets came from a single centre, five of the 14 studies reporting patient numbers included fewer than 100 individuals, and all six French studies used the same clinical data warehouse. A recent review of NLP for rare diseases focused on diagnostic utility~\cite{kimsApplyingNaturalLanguage2026}. The present review adds that the accuracy of the mapping step itself was reported in only half of the studies, and that the way LLM output is linked to the ontology determines whether these models improve on established tools.
+Kersloot et al.\ found that studies of mapping clinical text to ontology concepts used heterogeneous tasks and datasets and rarely validated their methods externally~\cite{kerslootNaturalLanguageProcessing2020}. For rare diseases, this situation has largely not changed, since most datasets came from a single centre, five of the 14 studies reporting patient numbers included fewer than 100 individuals, and all six French studies used the same clinical data warehouse. A recent review of NLP for rare diseases focused on diagnostic utility~\cite{kimsApplyingNaturalLanguage2026}. The present review adds that the accuracy of the mapping step itself was reported in fewer than half of the studies, and that the way LLM output is linked to the ontology determines whether these models improve on established tools.
 
 % ------------------------------------------------------------
 % MOVED: limitations now before Future Research, so that the Discussion ends with the outlook
@@ -160,6 +162,28 @@ the direct comparability of the included studies. No formal
 risk-of-bias assessment was conducted; differences in reference
 standards and evaluation conditions were reported descriptively
 instead.
+
+Two included studies were borderline with respect to the ML criterion.
+Magielski et al.\ used cTAKES, whose standard pipeline includes
+machine-learned components for sentence detection, part-of-speech
+tagging and chunking~\cite{savovaMayoClinicalText2010}, but did not
+describe which components were
+applied~\cite{magielskiClinicalGeneticSpectrum2024}; De La Vega et al.\
+used a commercial NLP system whose method is not
+described~\cite{delavegaArtificialIntelligenceEnables2021}. Both were
+retained by consensus and contributed only to the downstream evidence;
+excluding them would not change any of the accuracy results and would
+reduce the number of studies on downstream utility from eight to six.
+
+The included evidence was also less independent than the number of
+studies suggests. Two studies evaluated different partitions of the same
+BioCreative~VIII
+corpus~\cite{grozaEvaluationGPTModels2024,weissenbacherAutomaticGeneticPhenotype2025a},
+the external test set of one study was derived from the dataset of
+another~\cite{garciaImprovingAutomatedDeep2025,caiBridgingClinicalNarratives2026},
+all six French studies used the same clinical data warehouse, and two of
+them used the same enriched
+terminology~\cite{faviezEnrichingUMLSBasedPhenotyping2022,faviezEnhancingRareDisease2025}.
 
 The selection of one representative result per study
 provided a structured overview of the reported performance
